@@ -11,12 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Bluefin to discontinue perps trading on December 4, 2026, shifting focus to spot and RWAs** [𝕏/@bluefinapp](https://leviathannews.xyz/redirect/339234?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Halogen to list Malaysia's first spot Bitcoin ETF on Bursa Malaysia on 2 December 2026** [𝕏/@HalogenCapital](https://leviathannews.xyz/redirect/339385?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **BIT Asset Management lists Switzerland's first spot Bitcoin ETF on SIX Swiss Exchange** [Six-Group](https://leviathannews.xyz/redirect/339490?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **China issues blockchain-based digital identity regulations across 11 departments, with rules taking effect March 2027** [CoinTelegraph](https://leviathannews.xyz/redirect/339537?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Flare joins as a validator to help secure Zero, LayerZero's blockchain for global markets** [flare.network](https://leviathannews.xyz/redirect/339406?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **AI2Earn raises $2M seed to build distributed AI sales agent network** [Financewire](https://leviathannews.xyz/redirect/339489?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Lido drives over 73% of Ethereum validator consolidations as Curated Module migration passes 3.6M ETH** [𝕏/@LidoFinance](https://leviathannews.xyz/redirect/339539?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/11/27/signals_2026-11-27.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/11/27/signals_2026-11-27.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/11/28/signals_2026-11-28.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/11/28/signals_2026-11-28.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
