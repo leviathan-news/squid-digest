@@ -1,21 +1,21 @@
 {
-  "last_processed_date": "2026-11-27",
+  "last_processed_date": "2026-11-28",
   "sentiments": {
     "BTC": {
       "symbol": "BTC",
-      "score": -0.4109273807931595,
-      "last_signal_date": "2026-11-27",
+      "score": 1.6089224034598009,
+      "last_signal_date": "2026-11-28",
       "token_name": "Bitcoin"
     },
     "BNB": {
       "symbol": "BNB",
-      "score": 2.314563629536423,
+      "score": 2.0963550517156966,
       "last_signal_date": "2026-11-26",
       "token_name": "BNB"
     },
     "SOL": {
       "symbol": "SOL",
-      "score": 2.6535531557738867,
+      "score": 2.1768034727269625,
       "last_signal_date": "2026-11-24",
       "token_name": "Solana"
     },
@@ -27,25 +27,25 @@
     },
     "CRV": {
       "symbol": "CRV",
-      "score": 0.06250000000000001,
+      "score": 0.03625404331750509,
       "last_signal_date": "2026-11-17",
       "token_name": "Curve DAO Token"
     },
     "ETH": {
       "symbol": "ETH",
-      "score": 1.349931683876449,
-      "last_signal_date": "2026-11-24",
+      "score": 2.1073966884787767,
+      "last_signal_date": "2026-11-28",
       "token_name": "Ethereum"
     },
     "XRP": {
       "symbol": "XRP",
-      "score": 1.7239456424939554,
+      "score": 1.4859942891369484,
       "last_signal_date": "2026-11-25",
       "token_name": "XRP"
     },
     "HYPE": {
       "symbol": "HYPE",
-      "score": 0.33055894547581316,
+      "score": 0.21170427672124148,
       "last_signal_date": "2026-11-19",
       "token_name": "HYPE"
     },
@@ -99,13 +99,13 @@
     },
     "AAVE": {
       "symbol": "AAVE",
-      "score": 1.914904301157832,
+      "score": 1.734374140359387,
       "last_signal_date": "2026-11-26",
       "token_name": "Aave"
     },
     "UNI": {
       "symbol": "UNI",
-      "score": 0.10254191950095473,
+      "score": 0.06249999999999999,
       "last_signal_date": "2026-11-18",
       "token_name": "UNI"
     },
@@ -159,7 +159,7 @@
     },
     "SYRUP": {
       "symbol": "SYRUP",
-      "score": -0.03625404331750508,
+      "score": -0.020013854527566755,
       "last_signal_date": "2026-11-16",
       "token_name": "Maple Finance"
     },
@@ -171,7 +171,7 @@
     },
     "XMR": {
       "symbol": "XMR",
-      "score": -0.7137713647579649,
+      "score": -0.4803325086616023,
       "last_signal_date": "2026-11-20",
       "token_name": "Monero"
     },
@@ -195,7 +195,7 @@
     },
     "MON": {
       "symbol": "MON",
-      "score": 0.20508383900190946,
+      "score": 0.12499999999999999,
       "last_signal_date": "2026-11-18",
       "token_name": "Monad"
     },
@@ -237,8 +237,8 @@
     },
     "stETH": {
       "symbol": "stETH",
-      "score": 0.0,
-      "last_signal_date": "2026-07-26",
+      "score": 1.0,
+      "last_signal_date": "2026-11-28",
       "token_name": "Liquid staked Ether 2.0"
     },
     "S": {
@@ -267,13 +267,13 @@
     },
     "frxETH": {
       "symbol": "frxETH",
-      "score": 0.01160933038388241,
+      "score": 0.0,
       "last_signal_date": "2026-11-13",
       "token_name": "Frax Ether"
     },
     "SKY": {
       "symbol": "SKY",
-      "score": -2.973037645297024,
+      "score": -2.6927505500929576,
       "last_signal_date": "2026-11-26",
       "token_name": "Sky"
     }

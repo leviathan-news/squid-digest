@@ -1,5 +1,5 @@
 {
-  "cash": 17650.497778189194,
+  "cash": 14431.964227370241,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -201,14 +201,6 @@
       "entry_date": "2026-11-12T20:50:57.150037",
       "entry_signal": "SENTIMENT_LONG"
     },
-    "BTC": {
-      "symbol": "BTC",
-      "token_name": "Bitcoin",
-      "quantity": -0.04412740433687477,
-      "entry_price": 61602.88735004715,
-      "entry_date": "2026-11-14T18:45:27.752073",
-      "entry_signal": "SENTIMENT_SHORT"
-    },
     "SYRUP": {
       "symbol": "SYRUP",
       "token_name": "Maple Finance",
@@ -220,8 +212,8 @@
     "SKY": {
       "symbol": "SKY",
       "token_name": "Sky",
-      "quantity": -36937.664130101555,
-      "entry_price": 0.05146764107494771,
+      "quantity": -45985.195452428336,
+      "entry_price": 0.050653797883638975,
       "entry_date": "2026-11-17T21:47:40.528816",
       "entry_signal": "SENTIMENT_SHORT"
     },
@@ -252,9 +244,17 @@
     "ETH": {
       "symbol": "ETH",
       "token_name": "Ethereum",
-      "quantity": 0.6028653909181388,
-      "entry_price": 1682.2742744625991,
+      "quantity": 0.6971424955869825,
+      "entry_price": 1677.2216535288933,
       "entry_date": "2026-11-24T23:01:51.775314",
+      "entry_signal": "SENTIMENT_LONG"
+    },
+    "BTC": {
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "quantity": 0.01476698153552192,
+      "entry_price": 59287.25301233074,
+      "entry_date": "2026-11-28T20:56:41.953420",
       "entry_signal": "SENTIMENT_LONG"
     }
   },
@@ -4254,6 +4254,54 @@
       "signal_type": "SENTIMENT_LONG",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-11-28T20:56:41.953420",
+      "symbol": "ETH",
+      "token_name": "Ethereum",
+      "action": "BUY",
+      "quantity": 0.0942771046688437,
+      "price": 1644.9121091802494,
+      "value": 155.07755108823483,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-11-28T20:56:41.953420",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "COVER",
+      "quantity": 0.04412740433687477,
+      "price": 59287.25301233074,
+      "value": 2616.1925856977155,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": 102.18293271676339,
+      "entry_price": 61602.88735004715
+    },
+    {
+      "date": "2026-11-28T20:56:41.953420",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "BUY",
+      "quantity": 0.01476698153552192,
+      "price": 59287.25301233074,
+      "value": 875.4937705249043,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-11-28T20:56:41.953420",
+      "symbol": "SKY",
+      "token_name": "Sky",
+      "action": "SHORT",
+      "quantity": 9047.531322326777,
+      "price": 0.04733118253320092,
+      "value": 428.2303564919014,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -5416,6 +5464,10 @@
     [
       "2026-11-27T21:59:08.869610",
       7689.127492574647
+    ],
+    [
+      "2026-11-28T20:56:41.953420",
+      8818.709570483814
     ]
   ]
 }
