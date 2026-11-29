@@ -1,5 +1,5 @@
 {
-  "cash": -1239.5650768399432,
+  "cash": -1028.8709691535676,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -180,8 +180,8 @@
     "BNB": {
       "symbol": "BNB",
       "token_name": "BNB",
-      "quantity": -0.7469112531849325,
-      "entry_price": 566.4038160258827,
+      "quantity": -1.1274068633497718,
+      "entry_price": 562.1284669493617,
       "entry_date": "2026-11-19T21:39:29.476349",
       "entry_signal": "SENTIMENT_SHORT"
     },
@@ -3286,6 +3286,18 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-11-29T21:19:20.925113",
+      "symbol": "BNB",
+      "token_name": "BNB",
+      "action": "SHORT",
+      "quantity": 0.3804956101648394,
+      "price": 553.7359750224141,
+      "value": 210.69410768637573,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -4452,6 +4464,10 @@
     [
       "2026-11-28T20:56:41.953420",
       5779.859576917608
+    ],
+    [
+      "2026-11-29T21:19:20.925113",
+      5760.327196208973
     ]
   ]
 }
