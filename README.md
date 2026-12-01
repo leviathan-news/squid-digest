@@ -11,11 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Woori Bank plans cross-border stablecoin payment pilot with BNB Chain, starting with Brazil and Hong Kong routes** [𝕏/@BNBCHAIN](https://leviathannews.xyz/redirect/339608?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Zcash draft would close Sapling privacy pool to new deposits, keep withdrawals open** [Cryptoslate](https://leviathannews.xyz/redirect/339908?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Sam Altman calls for limits on how smart superintelligence can get relative to humans** [𝕏/@sama](https://leviathannews.xyz/redirect/340210?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **CIRG member says rumors of AI labs breaking cryptography are exaggerated or outright false** [𝕏/@247Wire](https://leviathannews.xyz/redirect/339740?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization** [Coindesk](https://leviathannews.xyz/redirect/339879?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Variant partner Li Jin says consumer tech and crypto fell short of early visions, drawing lessons for AI** [Lisnewsletter](https://leviathannews.xyz/redirect/340116?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/11/29/signals_2026-11-29.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/11/29/signals_2026-11-29.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/01/signals_2026-12-01.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/01/signals_2026-12-01.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
