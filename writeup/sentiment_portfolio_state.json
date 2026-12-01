@@ -1,5 +1,5 @@
 {
-  "cash": 13879.744130576539,
+  "cash": 15562.420883684139,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -236,8 +236,8 @@
     "XMR": {
       "symbol": "XMR",
       "token_name": "Monero",
-      "quantity": -1.8068190273848734,
-      "entry_price": 448.80115276500794,
+      "quantity": -6.108766713390972,
+      "entry_price": 408.1968312801224,
       "entry_date": "2026-11-20T21:07:40.930574",
       "entry_signal": "SENTIMENT_SHORT"
     },
@@ -4314,6 +4314,18 @@
       "signal_type": "SENTIMENT_LONG",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-01T03:53:46.470779",
+      "symbol": "XMR",
+      "token_name": "Monero",
+      "action": "SHORT",
+      "quantity": 4.301947686006099,
+      "price": 391.143006824843,
+      "value": 1682.6767531076011,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -5484,6 +5496,10 @@
     [
       "2026-11-29T21:19:20.925113",
       8894.640667545005
+    ],
+    [
+      "2026-12-01T03:53:46.470779",
+      7964.671267557528
     ]
   ]
 }
