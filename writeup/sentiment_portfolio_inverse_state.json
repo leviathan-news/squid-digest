@@ -1,5 +1,5 @@
 {
-  "cash": -1028.8709691535676,
+  "cash": 57.14271643338971,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -97,14 +97,6 @@
       "entry_date": "2026-06-26T15:34:59.646337",
       "entry_signal": "SENTIMENT_LONG"
     },
-    "WLFI": {
-      "symbol": "WLFI",
-      "token_name": "World Liberty Financial",
-      "quantity": 95002.70197368703,
-      "entry_price": 0.05695274240020897,
-      "entry_date": "2026-07-19T14:35:19.464652",
-      "entry_signal": "SENTIMENT_LONG"
-    },
     "XRP": {
       "symbol": "XRP",
       "token_name": "XRP",
@@ -193,12 +185,12 @@
       "entry_date": "2026-11-24T23:01:51.775314",
       "entry_signal": "SENTIMENT_SHORT"
     },
-    "BTC": {
-      "symbol": "BTC",
-      "token_name": "Bitcoin",
-      "quantity": -0.004839204589292834,
-      "entry_price": 59287.25301233074,
-      "entry_date": "2026-11-28T20:56:41.953420",
+    "WLFI": {
+      "symbol": "WLFI",
+      "token_name": "World Liberty Financial",
+      "quantity": -9045.147058913097,
+      "entry_price": 0.013224750293876202,
+      "entry_date": "2026-12-02T11:49:26.893196",
       "entry_signal": "SENTIMENT_SHORT"
     }
   },
@@ -3298,6 +3290,42 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-02T11:49:26.893196",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "COVER",
+      "quantity": 0.004839204589292834,
+      "price": 59925.785556937015,
+      "value": 289.9931364841078,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": -3.089989620271524,
+      "entry_price": 59287.25301233074
+    },
+    {
+      "date": "2026-12-02T11:49:26.893196",
+      "symbol": "WLFI",
+      "token_name": "World Liberty Financial",
+      "action": "SELL",
+      "quantity": 95002.70197368703,
+      "price": 0.013224750293876202,
+      "value": 1256.3870108455508,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": -4154.2774019856715,
+      "entry_price": 0.05695274240020897
+    },
+    {
+      "date": "2026-12-02T11:49:26.893196",
+      "symbol": "WLFI",
+      "token_name": "World Liberty Financial",
+      "action": "SHORT",
+      "quantity": 9045.147058913097,
+      "price": 0.013224750293876202,
+      "value": 119.61981122551443,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -4472,6 +4500,10 @@
     [
       "2026-12-01T03:53:46.470779",
       5885.274966388722
+    ],
+    [
+      "2026-12-02T11:49:26.893196",
+      1609.123417303037
     ]
   ]
 }
