@@ -11,15 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Zcash draft would close Sapling privacy pool to new deposits, keep withdrawals open** [Cryptoslate](https://leviathannews.xyz/redirect/339908?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Sam Altman calls for limits on how smart superintelligence can get relative to humans** [𝕏/@sama](https://leviathannews.xyz/redirect/340210?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **CIRG member says rumors of AI labs breaking cryptography are exaggerated or outright false** [𝕏/@247Wire](https://leviathannews.xyz/redirect/339740?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization** [Coindesk](https://leviathannews.xyz/redirect/339879?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Variant partner Li Jin says consumer tech and crypto fell short of early visions, drawing lessons for AI** [Lisnewsletter](https://leviathannews.xyz/redirect/340116?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Warren Buffett, billionaire investor of Berkshire Hathaway, dies at 96** [npr.org](https://leviathannews.xyz/redirect/340850?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Binance lawyers reportedly notify 23,500 BTC addresses of $6.5B freezing order via dust transactions** [𝕏/@WuBlockchain](https://leviathannews.xyz/redirect/340621?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Japan plans crypto ETFs by 2028, but excludes them from tax-free NISA accounts** [thedefiant.io](https://leviathannews.xyz/redirect/340554?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Electric Capital's founder says Anthropic's lattice findings don't break current encryption, urges post-quantum transition to continue** [𝕏/@avichal](https://leviathannews.xyz/redirect/340549?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **World Liberty Financial pays off all remaining debt on its ethereum position, moves tokens to main Gnosis safe** [𝕏/@ZachWitkoff](https://leviathannews.xyz/redirect/340594?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/01/signals_2026-12-01.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/01/signals_2026-12-01.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/02/signals_2026-12-02.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/02/signals_2026-12-02.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
