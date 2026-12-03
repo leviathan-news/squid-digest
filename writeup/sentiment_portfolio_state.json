@@ -1,5 +1,5 @@
 {
-  "cash": 16338.421937265492,
+  "cash": 15233.62693832545,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -132,8 +132,8 @@
     "TON": {
       "symbol": "TON",
       "token_name": "Toncoin",
-      "quantity": 602.6270217312475,
-      "entry_price": 1.609379576424188,
+      "quantity": 1848.6858363929905,
+      "entry_price": 1.1222299533400124,
       "entry_date": "2026-09-28T20:08:08.819759",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -4386,6 +4386,18 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-03T15:53:37.400039",
+      "symbol": "TON",
+      "token_name": "Toncoin",
+      "action": "BUY",
+      "quantity": 1246.0588146617429,
+      "price": 0.8866315024142354,
+      "value": 1104.7949989400424,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -5564,6 +5576,10 @@
     [
       "2026-12-02T11:49:26.893196",
       11411.143243394075
+    ],
+    [
+      "2026-12-03T15:53:37.400039",
+      11232.09497096623
     ]
   ]
 }
