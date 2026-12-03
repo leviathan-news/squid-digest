@@ -11,15 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Warren Buffett, billionaire investor of Berkshire Hathaway, dies at 96** [npr.org](https://leviathannews.xyz/redirect/340850?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Binance lawyers reportedly notify 23,500 BTC addresses of $6.5B freezing order via dust transactions** [𝕏/@WuBlockchain](https://leviathannews.xyz/redirect/340621?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Japan plans crypto ETFs by 2028, but excludes them from tax-free NISA accounts** [thedefiant.io](https://leviathannews.xyz/redirect/340554?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Electric Capital's founder says Anthropic's lattice findings don't break current encryption, urges post-quantum transition to continue** [𝕏/@avichal](https://leviathannews.xyz/redirect/340549?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **World Liberty Financial pays off all remaining debt on its ethereum position, moves tokens to main Gnosis safe** [𝕏/@ZachWitkoff](https://leviathannews.xyz/redirect/340594?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **FalconX explores new funding round ahead of potential U.S. IPO** [archive.ph](https://leviathannews.xyz/redirect/341367?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Alpaca wins FINRA approval to custody and clear tokenized stocks in regulated brokerage framework** [alpaca.markets](https://leviathannews.xyz/redirect/341190?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle post joint statement supporting transition to post-quantum cryptography** [𝕏/@Cloudflare](https://leviathannews.xyz/redirect/341418?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **EU regulators say AI companies may face direct financial supervision over systemic cyber risk** [Reuters](https://leviathannews.xyz/redirect/341487?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **ApeChain halts operations after $9.87M exploit creates 268 million unbacked APE tokens and allows attacker to drain Ethereum reserves** [CoinTelegraph](https://leviathannews.xyz/redirect/341486?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/02/signals_2026-12-02.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/02/signals_2026-12-02.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/03/signals_2026-12-03.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/03/signals_2026-12-03.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
