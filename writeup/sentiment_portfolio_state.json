@@ -1,5 +1,5 @@
 {
-  "cash": 15233.62693832545,
+  "cash": 12112.450025938582,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -132,8 +132,8 @@
     "TON": {
       "symbol": "TON",
       "token_name": "Toncoin",
-      "quantity": 1848.6858363929905,
-      "entry_price": 1.1222299533400124,
+      "quantity": 2287.1700407621865,
+      "entry_price": 1.0567447006664532,
       "entry_date": "2026-09-28T20:08:08.819759",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -204,8 +204,8 @@
     "SKY": {
       "symbol": "SKY",
       "token_name": "Sky",
-      "quantity": -45985.195452428336,
-      "entry_price": 0.050653797883638975,
+      "quantity": -77629.43275819391,
+      "entry_price": 0.04711400798910814,
       "entry_date": "2026-11-17T21:47:40.528816",
       "entry_signal": "SENTIMENT_SHORT"
     },
@@ -244,18 +244,18 @@
     "WLFI": {
       "symbol": "WLFI",
       "token_name": "World Liberty Financial",
-      "quantity": 128287.82135284018,
-      "entry_price": 0.013224750293876202,
+      "quantity": 170210.0772416858,
+      "entry_price": 0.012307589682165991,
       "entry_date": "2026-12-02T11:49:26.893196",
       "entry_signal": "SENTIMENT_LONG"
     },
     "BTC": {
       "symbol": "BTC",
       "token_name": "Bitcoin",
-      "quantity": -0.049946039433944954,
-      "entry_price": 59925.785556937015,
-      "entry_date": "2026-12-02T11:49:26.893196",
-      "entry_signal": "SENTIMENT_SHORT"
+      "quantity": 0.027395522012831977,
+      "entry_price": 47951.97012546678,
+      "entry_date": "2026-12-04T21:29:57.961903",
+      "entry_signal": "SENTIMENT_LONG"
     }
   },
   "trades": [
@@ -4398,6 +4398,66 @@
       "signal_type": "SENTIMENT_LONG",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-04T21:29:57.961903",
+      "symbol": "TON",
+      "token_name": "Toncoin",
+      "action": "BUY",
+      "quantity": 438.4842043691961,
+      "price": 0.7806534346552082,
+      "value": 342.3042001828692,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-04T21:29:57.961903",
+      "symbol": "WLFI",
+      "token_name": "World Liberty Financial",
+      "action": "BUY",
+      "quantity": 41922.25588884562,
+      "price": 0.009500953106622181,
+      "value": 398.3013873237378,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-04T21:29:57.961903",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "COVER",
+      "quantity": 0.049946039433944954,
+      "price": 47951.97012546678,
+      "value": 2395.010990821914,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": 598.044657714991,
+      "entry_price": 59925.785556937015
+    },
+    {
+      "date": "2026-12-04T21:29:57.961903",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "BUY",
+      "quantity": 0.027395522012831977,
+      "price": 47951.97012546678,
+      "value": 1313.6692531308865,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-04T21:29:57.961903",
+      "symbol": "SKY",
+      "token_name": "Sky",
+      "action": "SHORT",
+      "quantity": 31644.237305765575,
+      "price": 0.0419700088278178,
+      "value": 1328.1089190725424,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -5580,6 +5640,10 @@
     [
       "2026-12-03T15:53:37.400039",
       11232.09497096623
+    ],
+    [
+      "2026-12-04T21:29:57.961903",
+      12122.633281104445
     ]
   ]
 }

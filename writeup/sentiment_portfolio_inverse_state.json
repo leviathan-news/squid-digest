@@ -1,5 +1,5 @@
 {
-  "cash": 0.0,
+  "cash": 100.15117395900421,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -188,8 +188,8 @@
     "WLFI": {
       "symbol": "WLFI",
       "token_name": "World Liberty Financial",
-      "quantity": -9045.147058913097,
-      "entry_price": 0.013224750293876202,
+      "quantity": -10807.245980044872,
+      "entry_price": 0.01261759292757865,
       "entry_date": "2026-12-02T11:49:26.893196",
       "entry_signal": "SENTIMENT_SHORT"
     },
@@ -200,6 +200,14 @@
       "entry_price": 346.84231969064405,
       "entry_date": "2026-12-03T15:53:37.400039",
       "entry_signal": "SENTIMENT_LONG"
+    },
+    "BTC": {
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "quantity": -0.0017394395792677503,
+      "entry_price": 47951.97012546678,
+      "entry_date": "2026-12-04T21:29:57.961903",
+      "entry_signal": "SENTIMENT_SHORT"
     }
   },
   "trades": [
@@ -3346,6 +3354,30 @@
       "signal_type": "SENTIMENT_LONG",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-04T21:29:57.961903",
+      "symbol": "WLFI",
+      "token_name": "World Liberty Financial",
+      "action": "SHORT",
+      "quantity": 1762.0989211317763,
+      "price": 0.009500953106622181,
+      "value": 16.741619218902542,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-04T21:29:57.961903",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "SHORT",
+      "quantity": 0.0017394395792677503,
+      "price": 47951.97012546678,
+      "value": 83.40955474010167,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -4528,6 +4560,10 @@
     [
       "2026-12-03T15:53:37.400039",
       1642.4768797899856
+    ],
+    [
+      "2026-12-04T21:29:57.961903",
+      1539.4186045606036
     ]
   ]
 }
