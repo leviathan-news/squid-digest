@@ -11,15 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Pangram raises $50m Series A led by a16z to build AI detection tools** [𝕏/@max_spero_](https://leviathannews.xyz/redirect/341947?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Polygon launches native post-quantum signature verification on devnet, with Amoy testnet and mainnet to follow** [𝕏/@0xPolygon](https://leviathannews.xyz/redirect/342077?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Nikita Bier joins Starknet as advisor to prepare consumers for post-quantum transition** [𝕏/@nikitabier](https://leviathannews.xyz/redirect/342078?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Ark Invest sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle** [The Block](https://leviathannews.xyz/redirect/342482?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Bitcoin developers make post-quantum signatures a top priority, targeting draft proposals by January 2027** [𝕏/@TheBlueMatt](https://leviathannews.xyz/redirect/342050?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **OpenAI researcher Dan Roberts says rumor of a proof that BPQ=P is fake** [𝕏/@danintheory](https://leviathannews.xyz/redirect/342770?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Anthropic and OpenAI find weaknesses in internet cryptography, urge faster shift to post-quantum standards** [Anthropic](https://leviathannews.xyz/redirect/342942?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Espresso Systems unveils Practical Quantum Safe Bitcoin, confirms it was behind unusual mainnet transaction** [𝕏/@EspressoSys](https://leviathannews.xyz/redirect/342766?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Ethereum approval drain hits 72 wallets for ~$162k through unverified 0x proxy contract** [𝕏/@ZknprGh](https://leviathannews.xyz/redirect/342906?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Usdt flips ETH in market cap** [Coinmarketcap](https://leviathannews.xyz/redirect/342757?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/04/signals_2026-12-04.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/04/signals_2026-12-04.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/05/signals_2026-12-05.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/05/signals_2026-12-05.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
