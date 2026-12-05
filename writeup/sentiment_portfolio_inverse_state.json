@@ -1,5 +1,5 @@
 {
-  "cash": 100.15117395900421,
+  "cash": -135.01028203491416,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -177,27 +177,19 @@
       "entry_date": "2026-11-19T21:39:29.476349",
       "entry_signal": "SENTIMENT_SHORT"
     },
-    "ETH": {
-      "symbol": "ETH",
-      "token_name": "Ethereum",
-      "quantity": -0.2512387474822833,
-      "entry_price": 1682.2742744625991,
-      "entry_date": "2026-11-24T23:01:51.775314",
-      "entry_signal": "SENTIMENT_SHORT"
-    },
     "WLFI": {
       "symbol": "WLFI",
       "token_name": "World Liberty Financial",
-      "quantity": -10807.245980044872,
-      "entry_price": 0.01261759292757865,
+      "quantity": -12784.244114055868,
+      "entry_price": 0.01178684841268746,
       "entry_date": "2026-12-02T11:49:26.893196",
       "entry_signal": "SENTIMENT_SHORT"
     },
     "XMR": {
       "symbol": "XMR",
       "token_name": "Monero",
-      "quantity": 0.16475128088278412,
-      "entry_price": 346.84231969064405,
+      "quantity": 0.3237977090760205,
+      "entry_price": 298.45540768462496,
       "entry_date": "2026-12-03T15:53:37.400039",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -207,6 +199,14 @@
       "quantity": -0.0017394395792677503,
       "entry_price": 47951.97012546678,
       "entry_date": "2026-12-04T21:29:57.961903",
+      "entry_signal": "SENTIMENT_SHORT"
+    },
+    "NEAR": {
+      "symbol": "NEAR",
+      "token_name": "NEAR",
+      "quantity": -44.83720826952661,
+      "entry_price": 2.780501117051088,
+      "entry_date": "2026-12-05T21:18:10.756688",
       "entry_signal": "SENTIMENT_SHORT"
     }
   },
@@ -3378,6 +3378,54 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-05T21:18:10.756688",
+      "symbol": "XMR",
+      "token_name": "Monero",
+      "action": "BUY",
+      "quantity": 0.1590464281932364,
+      "price": 248.33290055564547,
+      "value": 39.49646083624158,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-05T21:18:10.756688",
+      "symbol": "ETH",
+      "token_name": "Ethereum",
+      "action": "COVER",
+      "quantity": 0.2512387474822833,
+      "price": 1332.0374472050673,
+      "value": 334.6594198352992,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": 87.99306180235106,
+      "entry_price": 1682.2742744625991
+    },
+    {
+      "date": "2026-12-05T21:18:10.756688",
+      "symbol": "NEAR",
+      "token_name": "NEAR",
+      "action": "SHORT",
+      "quantity": 44.83720826952661,
+      "price": 2.780501117051088,
+      "value": 124.66990767887103,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-05T21:18:10.756688",
+      "symbol": "WLFI",
+      "token_name": "World Liberty Financial",
+      "action": "SHORT",
+      "quantity": 1976.9981340109955,
+      "price": 0.00724558953917138,
+      "value": 14.324516998751406,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -4564,6 +4612,10 @@
     [
       "2026-12-04T21:29:57.961903",
       1539.4186045606036
+    ],
+    [
+      "2026-12-05T21:18:10.756688",
+      1791.9710512185602
     ]
   ]
 }
