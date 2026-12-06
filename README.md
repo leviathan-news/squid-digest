@@ -11,15 +11,13 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **OpenAI researcher Dan Roberts says rumor of a proof that BPQ=P is fake** [𝕏/@danintheory](https://leviathannews.xyz/redirect/342770?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Anthropic and OpenAI find weaknesses in internet cryptography, urge faster shift to post-quantum standards** [Anthropic](https://leviathannews.xyz/redirect/342942?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Espresso Systems unveils Practical Quantum Safe Bitcoin, confirms it was behind unusual mainnet transaction** [𝕏/@EspressoSys](https://leviathannews.xyz/redirect/342766?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Ethereum approval drain hits 72 wallets for ~$162k through unverified 0x proxy contract** [𝕏/@ZknprGh](https://leviathannews.xyz/redirect/342906?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Usdt flips ETH in market cap** [Coinmarketcap](https://leviathannews.xyz/redirect/342757?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Cap to launch V2 in January 2027 with fixed-rate loans and orderly exit queue** [𝕏/@capapp](https://leviathannews.xyz/redirect/342428?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Altman: AI could deliver 1,000 years of science in one year
+According to Sam Altman, we’re still thinking too small with AI. He expects demand to soar, and frontier science will need huge amounts of compute.** [𝕏/@a16z](https://leviathannews.xyz/redirect/343098?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/05/signals_2026-12-05.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/05/signals_2026-12-05.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/06/signals_2026-12-06.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/06/signals_2026-12-06.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
