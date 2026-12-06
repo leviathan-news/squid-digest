@@ -1,5 +1,5 @@
 {
-  "cash": -135.01028203491416,
+  "cash": -93.14464010604887,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -196,8 +196,8 @@
     "BTC": {
       "symbol": "BTC",
       "token_name": "Bitcoin",
-      "quantity": -0.0017394395792677503,
-      "entry_price": 47951.97012546678,
+      "quantity": -0.0026380220594408223,
+      "entry_price": 47488.305194658366,
       "entry_date": "2026-12-04T21:29:57.961903",
       "entry_signal": "SENTIMENT_SHORT"
     },
@@ -3426,6 +3426,18 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-06T21:18:28.943784",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "SHORT",
+      "quantity": 0.0008985824801730719,
+      "price": 46590.76139655175,
+      "value": 41.86564192886529,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -4616,6 +4628,10 @@
     [
       "2026-12-05T21:18:10.756688",
       1791.9710512185602
+    ],
+    [
+      "2026-12-06T21:18:28.943784",
+      1618.4267031984748
     ]
   ]
 }

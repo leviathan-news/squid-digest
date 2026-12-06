@@ -1,0 +1,4 @@
+# 🎙️ SQUID Digest — Video Script — December 06, 2026
+> Draft — read time ≈ 1 min
+
+GM Fam, and welcome to SQUID Digest. First up, Cap is lining up V2 for January 2027, and the pitch is fixed-rate loans plus an orderly exit queue. Fixed rates and a calm way out the door — imagine that. Next, Sam Altman says we're still thinking too small with AI. He expects demand to soar, and frontier science will need huge amounts of compute. A thousand years of science in one year, if the machines get their juice. Meanwhile, the takeaway is simple: the compute race is the science race now, and everybody's pretending they're not sweating. Cap wants to fix your rate before the future shows up with a bill. And Altman wants to spend that bill on breakthroughs. Two headlines, one mood: build the rails before the train. And that's all the news that's fit to ink. Squids, we'll see you on the next tide.

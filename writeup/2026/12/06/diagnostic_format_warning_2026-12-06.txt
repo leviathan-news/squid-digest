@@ -1,0 +1,30 @@
+Signal Format Validation Warning
+=================================
+
+Warning: LLM response doesn't match expected signal format (**$SYMBOL Token: SIGNAL** - reason). Response length: 119 chars. First 500 chars: No actionable signals from the current headlines — neither story maps to a tracked token with a genuine price catalyst.
+
+Refusal detected: LLM explicitly refused to generate signals
+
+Expected format examples:
+**$BTC Bitcoin: STRONG BUY** - reason
+**$ETH Ethereum: WEAK BUY** - reason
+
+Actual LLM Response:
+No actionable signals from the current headlines — neither story maps to a tracked token with a genuine price catalyst.
+
+News items sent (2):
+[1] Cap to launch V2 in January 2027 with fixed-rate loans and orderly exit queue - https://leviathannews.xyz/redirect/342428?utm_medium=api&utm_source=leviathan_api&utm_campaign=news&skip_landing=true
+[2] Altman: AI could deliver 1,000 years of science in one year
+According to Sam Altman, we’re still thinking too small with AI. He expects demand to soar, and frontier science will need huge amounts of compute. - https://leviathannews.xyz/redirect/343098?utm_medium=api&utm_source=leviathan_api&utm_campaign=news&skip_landing=true
+
+Token list sent (50 tokens):
+$BTC Bitcoin - 6365 news articles (TVL: $369,000,000)
+$ETH Ethereum - 3034 news articles (TVL: $68,433,138)
+$BNB BNB - 2553 news articles (TVL: $81,240,000,000)
+$SOL Solana - 1386 news articles (TVL: $800,000,000,000)
+$XRP XRP - 930 news articles (TVL: $636,416,718)
+$AVAX Avalanche - 578 news articles (TVL: $7,215,000,000)
+$AAVE AAVE - 548 news articles (TVL: $2,513,181,375)
+$HYPE HYPE - 440 news articles (TVL: $12,000,000,000)
+$SQUID Leviathan Points - 346 news articles (TVL: $100,000)
+$NEAR NE...
