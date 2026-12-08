@@ -1,5 +1,5 @@
 {
-  "cash": 10183.133129426173,
+  "cash": 11352.868433130488,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -108,8 +108,8 @@
     "XRP": {
       "symbol": "XRP",
       "token_name": "XRP",
-      "quantity": 1386.3675123242492,
-      "entry_price": 1.464266315260201,
+      "quantity": 2507.942307200112,
+      "entry_price": 1.1611453625064105,
       "entry_date": "2026-08-22T13:45:12.748484",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -233,14 +233,6 @@
       "entry_date": "2026-12-02T11:49:26.893196",
       "entry_signal": "SENTIMENT_LONG"
     },
-    "BTC": {
-      "symbol": "BTC",
-      "token_name": "Bitcoin",
-      "quantity": 0.03780921356736929,
-      "entry_price": 47577.0560104454,
-      "entry_date": "2026-12-04T21:29:57.961903",
-      "entry_signal": "SENTIMENT_LONG"
-    },
     "NEAR": {
       "symbol": "NEAR",
       "token_name": "NEAR",
@@ -255,6 +247,14 @@
       "quantity": -0.8308207144954246,
       "entry_price": 1332.0374472050673,
       "entry_date": "2026-12-05T21:18:10.756688",
+      "entry_signal": "SENTIMENT_SHORT"
+    },
+    "BTC": {
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "quantity": -0.006009860028905826,
+      "entry_price": 46824.57810907007,
+      "entry_date": "2026-12-08T03:00:32.967484",
       "entry_signal": "SENTIMENT_SHORT"
     }
   },
@@ -4518,6 +4518,42 @@
       "signal_type": "SENTIMENT_LONG",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-08T03:00:32.967484",
+      "symbol": "XRP",
+      "token_name": "XRP",
+      "action": "BUY",
+      "quantity": 1121.5747948758628,
+      "price": 0.7864605504701866,
+      "value": 882.0743305715578,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-08T03:00:32.967484",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "SELL",
+      "quantity": 0.03780921356736929,
+      "price": 46824.57810907007,
+      "value": 1770.4004739277952,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": -28.4505976778255,
+      "entry_price": 47577.0560104454
+    },
+    {
+      "date": "2026-12-08T03:00:32.967484",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "SHORT",
+      "quantity": 0.006009860028905826,
+      "price": 46824.57810907007,
+      "value": 281.40916034807896,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -5712,6 +5748,10 @@
     [
       "2026-12-06T21:18:28.943784",
       11597.977478121478
+    ],
+    [
+      "2026-12-08T03:00:32.967484",
+      10911.458055574049
     ]
   ]
 }
