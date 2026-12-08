@@ -11,13 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Cap to launch V2 in January 2027 with fixed-rate loans and orderly exit queue** [𝕏/@capapp](https://leviathannews.xyz/redirect/342428?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Altman: AI could deliver 1,000 years of science in one year
-According to Sam Altman, we’re still thinking too small with AI. He expects demand to soar, and frontier science will need huge amounts of compute.** [𝕏/@a16z](https://leviathannews.xyz/redirect/343098?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **NSA weighs restrictions on AI cryptography research as Google, OpenAI and Anthropic pause work** [The Block](https://leviathannews.xyz/redirect/343213?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Spot bitcoin ETFs post $1.8 billion weekly outflow, second-largest on record** [The Block](https://leviathannews.xyz/redirect/343219?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Lloyds launches blockchain wallet for tokenized deposits and money market funds** [The Block](https://leviathannews.xyz/redirect/343377?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Quantum-safe bitcoin payments drop to about $1, down from as much as $200** [Coindesk](https://leviathannews.xyz/redirect/343633?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Lloyds Bank joins UK's FCA crypto register as major British lender prepares to expand into tokenized funds and digital-asset services.** [Coindesk](https://leviathannews.xyz/redirect/343210?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/06/signals_2026-12-06.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/06/signals_2026-12-06.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/08/signals_2026-12-08.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/08/signals_2026-12-08.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
