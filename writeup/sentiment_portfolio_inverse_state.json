@@ -1,5 +1,5 @@
 {
-  "cash": -216.66891008178555,
+  "cash": -92.57029463597162,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -199,6 +199,14 @@
       "quantity": -44.83720826952661,
       "entry_price": 2.780501117051088,
       "entry_date": "2026-12-05T21:18:10.756688",
+      "entry_signal": "SENTIMENT_SHORT"
+    },
+    "ETH": {
+      "symbol": "ETH",
+      "token_name": "Ethereum",
+      "quantity": -0.08674891576965853,
+      "entry_price": 1430.5494696363562,
+      "entry_date": "2026-12-09T00:07:42.073767",
       "entry_signal": "SENTIMENT_SHORT"
     }
   },
@@ -3442,6 +3450,18 @@
       "signal_type": "SENTIMENT_FLIP",
       "pnl": 1.7509266932302978,
       "entry_price": 47488.305194658366
+    },
+    {
+      "date": "2026-12-09T00:07:42.073767",
+      "symbol": "ETH",
+      "token_name": "Ethereum",
+      "action": "SHORT",
+      "quantity": 0.08674891576965853,
+      "price": 1430.5494696363562,
+      "value": 124.09861544581393,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -4640,6 +4660,10 @@
     [
       "2026-12-08T03:00:32.967484",
       2190.472447977227
+    ],
+    [
+      "2026-12-09T00:07:42.073767",
+      1989.49958425616
     ]
   ]
 }
