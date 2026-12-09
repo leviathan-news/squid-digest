@@ -11,15 +11,17 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **NSA weighs restrictions on AI cryptography research as Google, OpenAI and Anthropic pause work** [The Block](https://leviathannews.xyz/redirect/343213?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Spot bitcoin ETFs post $1.8 billion weekly outflow, second-largest on record** [The Block](https://leviathannews.xyz/redirect/343219?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Lloyds launches blockchain wallet for tokenized deposits and money market funds** [The Block](https://leviathannews.xyz/redirect/343377?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Quantum-safe bitcoin payments drop to about $1, down from as much as $200** [Coindesk](https://leviathannews.xyz/redirect/343633?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Lloyds Bank joins UK's FCA crypto register as major British lender prepares to expand into tokenized funds and digital-asset services.** [Coindesk](https://leviathannews.xyz/redirect/343210?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **EU moves to ban transactions with KuCoin
+According to Reuters, the Commission's 22nd Russia sanctions package targets KuCoin and 16 other banks and payment or crypto firms for helping** [Reuters](https://leviathannews.xyz/redirect/343883?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **DefiLlama now tracks quantum readiness by chain
+According to DefiLlama, its new tracker covers each chain's current exposure, quantum-safe proposals, when keys get exposed and proposed post-quantum schemes.** [𝕏/@0xngmi](https://leviathannews.xyz/redirect/343917?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **US finalizes 401(k) rule expanding access to crypto-linked investment funds, potentially opening a $11 trillion retirement market to digital assets** [Coindesk](https://leviathannews.xyz/redirect/344174?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **FCA and Bank of England set out 18-point roadmap to scale tokenisation in UK wholesale markets** [fca.org.uk](https://leviathannews.xyz/redirect/343691?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **ICE Futures U.S. files rule change to allow USDC as margin for crypto futures** [𝕏/@circle](https://leviathannews.xyz/redirect/343745?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/08/signals_2026-12-08.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/08/signals_2026-12-08.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/09/signals_2026-12-09.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/09/signals_2026-12-09.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)

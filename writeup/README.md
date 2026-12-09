@@ -15,18 +15,20 @@ All writeups are organized by date in folders: `YYYY/MM/DD/`
 ---
 
 <!-- DAILY_UPDATE_START -->
-## 🔥 Latest Headlines (December 08, 2026)
+## 🔥 Latest Headlines (December 09, 2026)
 
 - ***No headlines found***
 
-📊 [View Full Analysis →](writeup/2026/12/08/signals_2026-12-08.md) | 🌐 [Read on Web](https://digest.leviathannews.xyz) | 📝 [Read on GitHub](https://github.com/leviathan-news/squid-digest/blob/main/writeup/2026/12/08/signals_2026-12-08.md)
+📊 [View Full Analysis →](writeup/2026/12/09/signals_2026-12-09.md) | 🌐 [Read on Web](https://digest.leviathannews.xyz) | 📝 [Read on GitHub](https://github.com/leviathan-news/squid-digest/blob/main/writeup/2026/12/09/signals_2026-12-09.md)
 
 ---
 
 
 ## 📚 Recent Publications (Last 4 Weeks)
 
-### 📅 This Week (Dec 01 - Dec 08)
+### 📅 This Week (Dec 02 - Dec 09)
+
+[**Wednesday, December 09, 2026**](writeup/2026/12/09/signals_2026-12-09.md)
 
 [**Tuesday, December 08, 2026**](writeup/2026/12/08/signals_2026-12-08.md)
 
@@ -40,9 +42,9 @@ All writeups are organized by date in folders: `YYYY/MM/DD/`
 
 [**Wednesday, December 02, 2026**](writeup/2026/12/02/signals_2026-12-02.md)
 
-[**Tuesday, December 01, 2026**](writeup/2026/12/01/signals_2026-12-01.md)
+### 📅 Last Week (Nov 25 - Dec 01)
 
-### 📅 Last Week (Nov 24 - Nov 29)
+[**Tuesday, December 01, 2026**](writeup/2026/12/01/signals_2026-12-01.md)
 
 [**Sunday, November 29, 2026**](writeup/2026/11/29/signals_2026-11-29.md)
 
@@ -54,9 +56,9 @@ All writeups are organized by date in folders: `YYYY/MM/DD/`
 
 [**Wednesday, November 25, 2026**](writeup/2026/11/25/signals_2026-11-25.md)
 
-[**Tuesday, November 24, 2026**](writeup/2026/11/24/signals_2026-11-24.md)
+### 📅 Week of Nov 18 - Nov 24
 
-### 📅 Week of Nov 17 - Nov 22
+[**Tuesday, November 24, 2026**](writeup/2026/11/24/signals_2026-11-24.md)
 
 [**Sunday, November 22, 2026**](writeup/2026/11/22/signals_2026-11-22.md)
 
@@ -68,9 +70,9 @@ All writeups are organized by date in folders: `YYYY/MM/DD/`
 
 [**Wednesday, November 18, 2026**](writeup/2026/11/18/signals_2026-11-18.md)
 
-[**Tuesday, November 17, 2026**](writeup/2026/11/17/signals_2026-11-17.md)
+### 📅 Week of Nov 12 - Nov 17
 
-### 📅 Week of Nov 12 - Nov 16
+[**Tuesday, November 17, 2026**](writeup/2026/11/17/signals_2026-11-17.md)
 
 [**Monday, November 16, 2026**](writeup/2026/11/16/signals_2026-11-16.md)
 
