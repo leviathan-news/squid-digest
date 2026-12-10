@@ -11,17 +11,17 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **EU moves to ban transactions with KuCoin
-According to Reuters, the Commission's 22nd Russia sanctions package targets KuCoin and 16 other banks and payment or crypto firms for helping** [Reuters](https://leviathannews.xyz/redirect/343883?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **DefiLlama now tracks quantum readiness by chain
-According to DefiLlama, its new tracker covers each chain's current exposure, quantum-safe proposals, when keys get exposed and proposed post-quantum schemes.** [𝕏/@0xngmi](https://leviathannews.xyz/redirect/343917?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **US finalizes 401(k) rule expanding access to crypto-linked investment funds, potentially opening a $11 trillion retirement market to digital assets** [Coindesk](https://leviathannews.xyz/redirect/344174?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **FCA and Bank of England set out 18-point roadmap to scale tokenisation in UK wholesale markets** [fca.org.uk](https://leviathannews.xyz/redirect/343691?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **ICE Futures U.S. files rule change to allow USDC as margin for crypto futures** [𝕏/@circle](https://leviathannews.xyz/redirect/343745?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **OCC and Treasury say stablecoin illicit-finance rules will be ready before January 18 deadline** [Coindesk](https://leviathannews.xyz/redirect/344845?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Stablecoins shrank in 2026, but payments tell another story
+According to CoinDesk, stablecoin supply fell from a $314B peak in May to $285B, yet payment volume rose 45% to $482B. Wall Street's round-the-clock trading, corporate treasuries and AI agents could drive growth in 2027.** [Coindesk](https://leviathannews.xyz/redirect/344922?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Compound committee wants to take over executing DAO decisions
+According to The Defiant, Compound's Treasury Management Committee proposes holding admin control of Compound's Timelock with no fixed end date. During that time, proposals passed through the Governor couldn't be executed.** [thedefiant.io](https://leviathannews.xyz/redirect/344921?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Broadridge becomes first S&P 500 company to tokenize its own shares, giving investors blockchain-based ownership with full shareholder voting rights** [Coindesk](https://leviathannews.xyz/redirect/344422?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Bank of England and FCA approve USDC and EURC settlement in digital securities sandbox** [Circle](https://leviathannews.xyz/redirect/344352?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/09/signals_2026-12-09.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/09/signals_2026-12-09.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/10/signals_2026-12-10.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/10/signals_2026-12-10.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
