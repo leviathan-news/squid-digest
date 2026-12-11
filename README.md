@@ -11,17 +11,16 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **OCC and Treasury say stablecoin illicit-finance rules will be ready before January 18 deadline** [Coindesk](https://leviathannews.xyz/redirect/344845?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Stablecoins shrank in 2026, but payments tell another story
-According to CoinDesk, stablecoin supply fell from a $314B peak in May to $285B, yet payment volume rose 45% to $482B. Wall Street's round-the-clock trading, corporate treasuries and AI agents could drive growth in 2027.** [Coindesk](https://leviathannews.xyz/redirect/344922?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Compound committee wants to take over executing DAO decisions
-According to The Defiant, Compound's Treasury Management Committee proposes holding admin control of Compound's Timelock with no fixed end date. During that time, proposals passed through the Governor couldn't be executed.** [thedefiant.io](https://leviathannews.xyz/redirect/344921?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Broadridge becomes first S&P 500 company to tokenize its own shares, giving investors blockchain-based ownership with full shareholder voting rights** [Coindesk](https://leviathannews.xyz/redirect/344422?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Bank of England and FCA approve USDC and EURC settlement in digital securities sandbox** [Circle](https://leviathannews.xyz/redirect/344352?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Former Microsoft researcher Abdelhamid Naceri, known as Nightmare Eclipse, has died** [𝕏/@intcyberdigest](https://leviathannews.xyz/redirect/345529?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Nasdaq targets 2027 launch for tokenized stock venue with BNY and Kraken parent on board** [Coindesk](https://leviathannews.xyz/redirect/345312?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Olive opens private beta waitlist for its options trading platform** [𝕏/@olive](https://leviathannews.xyz/redirect/345184?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **EU reaches digital euro deal for offline payments, pledges to keep cash widely accepted** [Coindesk](https://leviathannews.xyz/redirect/345099?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Ethereum clears the way for a fast quantum-safe upgrade
+According to Vitalik, core devs agreed to drop non-critical upgrades from H* to speed up the move to post-quantum consensus. They also discussed "PQ-Orbit", which could make consensus quantum-safe on about the same timeline as execution.** [𝕏/@VitalikButerin](https://leviathannews.xyz/redirect/345412?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/10/signals_2026-12-10.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/10/signals_2026-12-10.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/11/signals_2026-12-11.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/11/signals_2026-12-11.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
