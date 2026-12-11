@@ -1,0 +1,4 @@
+# 🎙️ SQUID Digest — Video Script — December 11, 2026
+> Draft — read time ≈ 1 min
+
+GM Fam, and welcome to SQUID Digest. First up, some sad news out of crypto's white-hat corners: former Microsoft researcher Abdelhamid Naceri, known to many as Nightmare Eclipse, has died. Next, Nasdaq is targeting a 2027 launch for a tokenized stock venue, with BNY and Kraken's parent on board. Meanwhile, Olive has opened a private beta waitlist for its options trading platform. In Europe, the EU reached a digital euro deal covering offline payments, and pledged to keep cash widely accepted. And finally, Ethereum is clearing the way for a fast quantum-safe upgrade. According to Vitalik, core devs agreed to drop non-critical upgrades from H-star to speed up the move to post-quantum consensus, and they discussed PQ-Orbit, which could make consensus quantum-safe on roughly the same timeline as execution. And that's all the news that's fit to ink. Squids, we'll see you on the next tide.
