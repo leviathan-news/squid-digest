@@ -11,16 +11,16 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Former Microsoft researcher Abdelhamid Naceri, known as Nightmare Eclipse, has died** [𝕏/@intcyberdigest](https://leviathannews.xyz/redirect/345529?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Nasdaq targets 2027 launch for tokenized stock venue with BNY and Kraken parent on board** [Coindesk](https://leviathannews.xyz/redirect/345312?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Olive opens private beta waitlist for its options trading platform** [𝕏/@olive](https://leviathannews.xyz/redirect/345184?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **EU reaches digital euro deal for offline payments, pledges to keep cash widely accepted** [Coindesk](https://leviathannews.xyz/redirect/345099?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Ethereum clears the way for a fast quantum-safe upgrade
-According to Vitalik, core devs agreed to drop non-critical upgrades from H* to speed up the move to post-quantum consensus. They also discussed "PQ-Orbit", which could make consensus quantum-safe on about the same timeline as execution.** [𝕏/@VitalikButerin](https://leviathannews.xyz/redirect/345412?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Zcash activates quantum-resistant Bonsai payment upgrade on testnet, preparing developers for a migration that could protect 70% of its reconciled supply** [Coindesk](https://leviathannews.xyz/redirect/345946?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Anthropic no longer calls its AI self-improvement risk low
+According to Anthropic, the risk from AI automating its own R&D is now "uncertain", up from "low". Misalignment risk has also risen since August.** [Anthropic](https://leviathannews.xyz/redirect/345685?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **FDIC approves final GENIUS Act rule creating pathway for banks to issue payment stablecoins** [The Block](https://leviathannews.xyz/redirect/345938?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Perpl to wind down Monad orderbook, citing lost ecosystem support and runway** [𝕏/@perpltrade](https://leviathannews.xyz/redirect/345641?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **OpenAI launches GPT-6.3 Astra, claiming top scores on coding and video tasks** [𝕏/@OpenAI](https://leviathannews.xyz/redirect/345955?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/11/signals_2026-12-11.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/11/signals_2026-12-11.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/12/signals_2026-12-12.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/12/signals_2026-12-12.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
