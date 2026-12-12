@@ -1,5 +1,5 @@
 {
-  "cash": 9242.52013729162,
+  "cash": 11219.897222633494,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -39,14 +39,6 @@
       "quantity": 229.3906384294,
       "entry_price": 7.846151710872449,
       "entry_date": "2026-04-16T14:52:46.962064",
-      "entry_signal": "SENTIMENT_LONG"
-    },
-    "MON": {
-      "symbol": "MON",
-      "token_name": "Monad",
-      "quantity": 89175.69963196732,
-      "entry_price": 0.022201047055494288,
-      "entry_date": "2026-04-18T13:59:21.488802",
       "entry_signal": "SENTIMENT_LONG"
     },
     "rsETH": {
@@ -164,8 +156,8 @@
     "HYPE": {
       "symbol": "HYPE",
       "token_name": "HYPE",
-      "quantity": 25.13237214902935,
-      "entry_price": 74.53576433810485,
+      "quantity": 30.48094759128472,
+      "entry_price": 71.99880629181521,
       "entry_date": "2026-11-06T19:58:09.463582",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -256,6 +248,14 @@
       "entry_price": 1444.3436099610465,
       "entry_date": "2026-12-09T00:07:42.073767",
       "entry_signal": "SENTIMENT_LONG"
+    },
+    "MON": {
+      "symbol": "MON",
+      "token_name": "Monad",
+      "quantity": -273491.4686523976,
+      "entry_price": 0.006338341487249685,
+      "entry_date": "2026-12-12T06:34:05.666026",
+      "entry_signal": "SENTIMENT_SHORT"
     }
   },
   "trades": [
@@ -4626,6 +4626,42 @@
       "signal_type": "SENTIMENT_LONG",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-12T06:34:05.666026",
+      "symbol": "HYPE",
+      "token_name": "HYPE",
+      "action": "BUY",
+      "quantity": 5.34857544225537,
+      "price": 60.07791736836393,
+      "value": 321.3312734582787,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-12T06:34:05.666026",
+      "symbol": "MON",
+      "token_name": "Monad",
+      "action": "SELL",
+      "quantity": 89175.69963196732,
+      "price": 0.006338341487249685,
+      "value": 565.226036631815,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": -1414.567867104116,
+      "entry_price": 0.022201047055494288
+    },
+    {
+      "date": "2026-12-12T06:34:05.666026",
+      "symbol": "MON",
+      "token_name": "Monad",
+      "action": "SHORT",
+      "quantity": 273491.4686523976,
+      "price": 0.006338341487249685,
+      "value": 1733.4823221683384,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -5836,6 +5872,10 @@
     [
       "2026-12-11T06:36:58.307931",
       11050.904006125773
+    ],
+    [
+      "2026-12-12T06:34:05.666026",
+      9502.184803414786
     ]
   ]
 }
