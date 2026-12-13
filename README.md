@@ -11,16 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Zcash activates quantum-resistant Bonsai payment upgrade on testnet, preparing developers for a migration that could protect 70% of its reconciled supply** [Coindesk](https://leviathannews.xyz/redirect/345946?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Anthropic no longer calls its AI self-improvement risk low
-According to Anthropic, the risk from AI automating its own R&D is now "uncertain", up from "low". Misalignment risk has also risen since August.** [Anthropic](https://leviathannews.xyz/redirect/345685?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **FDIC approves final GENIUS Act rule creating pathway for banks to issue payment stablecoins** [The Block](https://leviathannews.xyz/redirect/345938?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Perpl to wind down Monad orderbook, citing lost ecosystem support and runway** [𝕏/@perpltrade](https://leviathannews.xyz/redirect/345641?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **OpenAI launches GPT-6.3 Astra, claiming top scores on coding and video tasks** [𝕏/@OpenAI](https://leviathannews.xyz/redirect/345955?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Australian crypto app Bamboo freezes withdrawals, putting A$18.5 million in customer investments at risk after a service provider's insolvency** [Coindesk](https://leviathannews.xyz/redirect/346091?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **MoonPay adds Ethena Pay to enterprise platform for USDe bank onramps and offramps** [𝕏/@moonpay](https://leviathannews.xyz/redirect/345956?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Monad proposes MIP-27 to cut ML-DSA post-quantum signature verification costs from 1.23 million gas to as little as 6,000 gas through an EVM precompile** [𝕏/@keoneHD](https://leviathannews.xyz/redirect/346029?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Hylo pauses Solana protocol after flash loan exploit drains 9.86M hyUSD from Earn Pool** [𝕏/@hylo_so](https://leviathannews.xyz/redirect/346062?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Jumper opens $JUMP claim with blue pill vesting or red pill liquid option until December 18** [𝕏/@jumperapp](https://leviathannews.xyz/redirect/346058?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/12/signals_2026-12-12.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/12/signals_2026-12-12.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/13/signals_2026-12-13.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/13/signals_2026-12-13.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
