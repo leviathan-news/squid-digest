@@ -1,5 +1,5 @@
 {
-  "cash": -175.28341468867256,
+  "cash": -917.0160118340159,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -40,14 +40,6 @@
       "entry_price": 2287.0709278818767,
       "entry_date": "2026-04-19T13:58:00.589260",
       "entry_signal": "SENTIMENT_LONG"
-    },
-    "SOL": {
-      "symbol": "SOL",
-      "token_name": "Solana",
-      "quantity": -16.068948093641108,
-      "entry_price": 81.92858625889983,
-      "entry_date": "2026-04-20T14:45:27.518127",
-      "entry_signal": "SENTIMENT_SHORT"
     },
     "weETH": {
       "symbol": "weETH",
@@ -216,6 +208,14 @@
       "entry_price": 47531.11888191611,
       "entry_date": "2026-12-12T06:34:05.666026",
       "entry_signal": "SENTIMENT_LONG"
+    },
+    "ENA": {
+      "symbol": "ENA",
+      "token_name": "Ethena",
+      "quantity": -1975.9015749554092,
+      "entry_price": 0.09912443527484938,
+      "entry_date": "2026-12-13T05:14:13.500500",
+      "entry_signal": "SENTIMENT_SHORT"
     }
   },
   "trades": [
@@ -3518,6 +3518,30 @@
       "signal_type": "SENTIMENT_FLIP",
       "pnl": 516.3731654805949,
       "entry_price": 0.025010669747634787
+    },
+    {
+      "date": "2026-12-13T05:14:13.500500",
+      "symbol": "SOL",
+      "token_name": "Solana",
+      "action": "COVER",
+      "quantity": 16.068948093641108,
+      "price": 58.348108380069576,
+      "value": 937.5927249214838,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": 378.91347505817566,
+      "entry_price": 81.92858625889983
+    },
+    {
+      "date": "2026-12-13T05:14:13.500500",
+      "symbol": "ENA",
+      "token_name": "Ethena",
+      "action": "SHORT",
+      "quantity": 1975.9015749554092,
+      "price": 0.09912443527484938,
+      "value": 195.8601277761404,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -4732,6 +4756,10 @@
     [
       "2026-12-12T06:34:05.666026",
       2538.262210582249
+    ],
+    [
+      "2026-12-13T05:14:13.500500",
+      2512.226178554797
     ]
   ]
 }

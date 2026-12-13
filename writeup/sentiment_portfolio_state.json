@@ -1,5 +1,5 @@
 {
-  "cash": 11219.897222633494,
+  "cash": 11286.698073297206,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -48,14 +48,6 @@
       "entry_price": 2357.813725407253,
       "entry_date": "2026-04-19T13:58:00.589260",
       "entry_signal": "SENTIMENT_SHORT"
-    },
-    "SOL": {
-      "symbol": "SOL",
-      "token_name": "Solana",
-      "quantity": 40.352023794934695,
-      "entry_price": 88.78715185066919,
-      "entry_date": "2026-04-20T14:45:27.518127",
-      "entry_signal": "SENTIMENT_LONG"
     },
     "weETH": {
       "symbol": "weETH",
@@ -142,14 +134,6 @@
       "token_name": "ChainLink Token",
       "quantity": -46.079921231037765,
       "entry_price": 11.444072718876674,
-      "entry_date": "2026-11-01T18:26:25.512644",
-      "entry_signal": "SENTIMENT_SHORT"
-    },
-    "ENA": {
-      "symbol": "ENA",
-      "token_name": "Ethena",
-      "quantity": -11541.096002756352,
-      "entry_price": 0.17916938093113202,
       "entry_date": "2026-11-01T18:26:25.512644",
       "entry_signal": "SENTIMENT_SHORT"
     },
@@ -255,6 +239,22 @@
       "quantity": -273491.4686523976,
       "entry_price": 0.006338341487249685,
       "entry_date": "2026-12-12T06:34:05.666026",
+      "entry_signal": "SENTIMENT_SHORT"
+    },
+    "ENA": {
+      "symbol": "ENA",
+      "token_name": "Ethena",
+      "quantity": 15497.491123215124,
+      "entry_price": 0.09912443527484938,
+      "entry_date": "2026-12-13T05:14:13.500500",
+      "entry_signal": "SENTIMENT_LONG"
+    },
+    "SOL": {
+      "symbol": "SOL",
+      "token_name": "Solana",
+      "quantity": -6.727232181318273,
+      "entry_price": 58.348108380069576,
+      "entry_date": "2026-12-13T05:14:13.500500",
       "entry_signal": "SENTIMENT_SHORT"
     }
   },
@@ -4662,6 +4662,54 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-13T05:14:13.500500",
+      "symbol": "ENA",
+      "token_name": "Ethena",
+      "action": "COVER",
+      "quantity": 11541.096002756352,
+      "price": 0.09912443527484938,
+      "value": 1144.0046237260449,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": 923.806402354573,
+      "entry_price": 0.17916938093113202
+    },
+    {
+      "date": "2026-12-13T05:14:13.500500",
+      "symbol": "ENA",
+      "token_name": "Ethena",
+      "action": "BUY",
+      "quantity": 15497.491123215124,
+      "price": 0.09912443527484938,
+      "value": 1536.1800557656904,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-13T05:14:13.500500",
+      "symbol": "SOL",
+      "token_name": "Solana",
+      "action": "SELL",
+      "quantity": 40.352023794934695,
+      "price": 58.348108380069576,
+      "value": 2354.464257741996,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": -1228.2770064206875,
+      "entry_price": 88.78715185066919
+    },
+    {
+      "date": "2026-12-13T05:14:13.500500",
+      "symbol": "SOL",
+      "token_name": "Solana",
+      "action": "SHORT",
+      "quantity": 6.727232181318273,
+      "price": 58.348108380069576,
+      "value": 392.52127241345045,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -5876,6 +5924,10 @@
     [
       "2026-12-12T06:34:05.666026",
       9502.184803414786
+    ],
+    [
+      "2026-12-13T05:14:13.500500",
+      9852.00968386805
     ]
   ]
 }
