@@ -1,5 +1,5 @@
 {
-  "cash": 11286.698073297206,
+  "cash": 11610.851595766497,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -252,8 +252,8 @@
     "SOL": {
       "symbol": "SOL",
       "token_name": "Solana",
-      "quantity": -6.727232181318273,
-      "entry_price": 58.348108380069576,
+      "quantity": -12.553614498938414,
+      "entry_price": 57.08911922883615,
       "entry_date": "2026-12-13T05:14:13.500500",
       "entry_signal": "SENTIMENT_SHORT"
     }
@@ -4710,6 +4710,18 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-15T10:50:39.556817",
+      "symbol": "SOL",
+      "token_name": "Solana",
+      "action": "SHORT",
+      "quantity": 5.826382317620141,
+      "price": 55.63547065714964,
+      "value": 324.15352246929086,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -5932,6 +5944,10 @@
     [
       "2026-12-14T04:24:43.252803",
       10004.560683273869
+    ],
+    [
+      "2026-12-15T10:50:39.556817",
+      9518.041281067368
     ]
   ]
 }
