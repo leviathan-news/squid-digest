@@ -11,14 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Bitcoin miner claims $1.1M in misplaced BTC after apparent transfer error, Galaxy's Alex Thorn says** [Coindesk](https://leviathannews.xyz/redirect/346151?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Sanctioned Russian firm A7 swapped Moscow cash for Tether's USDT in $10 billion scheme, FT reports** [The Block](https://leviathannews.xyz/redirect/346222?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Goldman Sachs drops bitcoin premium income ETF plan following NEOS acquisition** [The Block](https://leviathannews.xyz/redirect/346146?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **CoinW launches CWC utility token as it evolves into an AI-powered super app** [The Block](https://leviathannews.xyz/redirect/346150?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Polymarket launches NEX, a Rust-rebuilt exchange it says is up to 204x faster for DeFi orders** [𝕏/@devjoshstevens](https://leviathannews.xyz/redirect/346724?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Meta researchers release an agentic code-proof skill and more LEAN goodies** [research.meta.ai](https://leviathannews.xyz/redirect/346654?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Euroclear and Banque de France launch blockchain-based commercial paper issuance, targeting France's €300 billion short-term debt market** [Reuters](https://leviathannews.xyz/redirect/346863?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Cayman court strips BitMart parent board of control, appoints provisional liquidators as withdrawals stay suspended** [Coindesk](https://leviathannews.xyz/redirect/346401?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **DWF Labs leads $2.5 million pre-seed round in QMS Network to accelerate post-quantum crypto shift** [𝕏/@DWFLabs](https://leviathannews.xyz/redirect/346382?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/14/signals_2026-12-14.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/14/signals_2026-12-14.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/15/signals_2026-12-15.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/15/signals_2026-12-15.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)

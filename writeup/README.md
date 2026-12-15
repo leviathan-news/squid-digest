@@ -15,18 +15,20 @@ All writeups are organized by date in folders: `YYYY/MM/DD/`
 ---
 
 <!-- DAILY_UPDATE_START -->
-## 🔥 Latest Headlines (December 14, 2026)
+## 🔥 Latest Headlines (December 15, 2026)
 
 - ***No headlines found***
 
-📊 [View Full Analysis →](writeup/2026/12/14/signals_2026-12-14.md) | 🌐 [Read on Web](https://digest.leviathannews.xyz) | 📝 [Read on GitHub](https://github.com/leviathan-news/squid-digest/blob/main/writeup/2026/12/14/signals_2026-12-14.md)
+📊 [View Full Analysis →](writeup/2026/12/15/signals_2026-12-15.md) | 🌐 [Read on Web](https://digest.leviathannews.xyz) | 📝 [Read on GitHub](https://github.com/leviathan-news/squid-digest/blob/main/writeup/2026/12/15/signals_2026-12-15.md)
 
 ---
 
 
 ## 📚 Recent Publications (Last 4 Weeks)
 
-### 📅 This Week (Dec 08 - Dec 14)
+### 📅 This Week (Dec 08 - Dec 15)
+
+[**Tuesday, December 15, 2026**](writeup/2026/12/15/signals_2026-12-15.md)
 
 [**Monday, December 14, 2026**](writeup/2026/12/14/signals_2026-12-14.md)
 
@@ -70,7 +72,7 @@ All writeups are organized by date in folders: `YYYY/MM/DD/`
 
 [**Tuesday, November 24, 2026**](writeup/2026/11/24/signals_2026-11-24.md)
 
-### 📅 Week of Nov 17 - Nov 22
+### 📅 Week of Nov 18 - Nov 22
 
 [**Sunday, November 22, 2026**](writeup/2026/11/22/signals_2026-11-22.md)
 
@@ -81,8 +83,6 @@ All writeups are organized by date in folders: `YYYY/MM/DD/`
 [**Thursday, November 19, 2026**](writeup/2026/11/19/signals_2026-11-19.md)
 
 [**Wednesday, November 18, 2026**](writeup/2026/11/18/signals_2026-11-18.md)
-
-[**Tuesday, November 17, 2026**](writeup/2026/11/17/signals_2026-11-17.md)
 <!-- DAILY_UPDATE_END -->
 
 ---
