@@ -11,13 +11,14 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Strategy acknowledges it "over-issued $STRC," says it may have cut the dividend rate or not spent all the proceeds on $BTC** [Coindesk](https://leviathannews.xyz/redirect/347207?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Tether's gold and Bitcoin losses could drain its reserves buffer
-According to Bloomberg, paper losses could cut Tether's excess reserves by about 76%, to $1.9 billion. Tether says its buffer exceeds $6 billion.** [Bloomberg](https://leviathannews.xyz/redirect/346998?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **AI may end online anonymity, even without a real name
-According to The Economist, AI can now cheaply link scattered online clues to identify people, which could make users less candid and aid scammers.** [Economist](https://leviathannews.xyz/redirect/346933?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Euroclear and Banque de France launch blockchain-based commercial paper issuance, targeting France's €300 billion short-term debt market** [Reuters](https://leviathannews.xyz/redirect/346863?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **NantX secures FINRA approval to launch a blockchain-based US stock trading venue, allowing investors to convert traditional shares into digital assets for trading** [WSJ](https://leviathannews.xyz/redirect/346853?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Bitpanda reportedly lost over €30M in a hack and could face multimillion-euro investor lawsuits** [𝕏/@solidintel_x](https://leviathannews.xyz/redirect/347805?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **CFTC weighs wider trading hours as crypto veterans weigh in on 24/7 derivatives** [Coindesk](https://leviathannews.xyz/redirect/347662?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Leaked texts tie Lutnick to Binance's CZ
+According to Vanity Fair, Howard Lutnick sought to broker Cantor Fitzgerald deals with CZ after Trump's Commerce pick, urging secrecy "even after" confirmation.** [𝕏/@VanityFair](https://leviathannews.xyz/redirect/348200?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **MSTR's worst crash since the dot-com bust
+Michael Saylor's MSTR has crashed 90% from its peak, its biggest decline since the 2000 dot-com bubble** [𝕏/@macropaperr](https://leviathannews.xyz/redirect/348100?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Coin Center launches Project CTRL to defend privacy tools
+According to Coin Center, the new initiative will defend the freedom to build and use privacy tools, from encryption to open AI and crypto.** [projectctrl.org](https://leviathannews.xyz/redirect/347951?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
 **Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/16/signals_2026-12-16.md)
