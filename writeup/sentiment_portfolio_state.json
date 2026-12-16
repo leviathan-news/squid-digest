@@ -1,5 +1,5 @@
 {
-  "cash": 11227.284852840748,
+  "cash": 13227.012945181754,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -140,8 +140,8 @@
     "HYPE": {
       "symbol": "HYPE",
       "token_name": "HYPE",
-      "quantity": 30.48094759128472,
-      "entry_price": 71.99880629181521,
+      "quantity": 38.12461562472496,
+      "entry_price": 70.04950178412571,
       "entry_date": "2026-11-06T19:58:09.463582",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -183,14 +183,6 @@
       "quantity": 3091.8555838979014,
       "entry_price": 0.20011610808268943,
       "entry_date": "2026-11-18T21:27:02.512345",
-      "entry_signal": "SENTIMENT_LONG"
-    },
-    "BNB": {
-      "symbol": "BNB",
-      "token_name": "BNB",
-      "quantity": 4.466513662993698,
-      "entry_price": 563.263440880479,
-      "entry_date": "2026-11-19T21:39:29.476349",
       "entry_signal": "SENTIMENT_LONG"
     },
     "XMR": {
@@ -255,6 +247,14 @@
       "quantity": -12.553614498938414,
       "entry_price": 57.08911922883615,
       "entry_date": "2026-12-13T05:14:13.500500",
+      "entry_signal": "SENTIMENT_SHORT"
+    },
+    "BNB": {
+      "symbol": "BNB",
+      "token_name": "BNB",
+      "quantity": -1.3340361511525247,
+      "entry_price": 426.8123989402898,
+      "entry_date": "2026-12-16T21:47:46.762430",
       "entry_signal": "SENTIMENT_SHORT"
     }
   },
@@ -4734,6 +4734,42 @@
       "signal_type": "SENTIMENT_LONG",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-16T21:47:46.762430",
+      "symbol": "HYPE",
+      "token_name": "HYPE",
+      "action": "BUY",
+      "quantity": 7.643668033440239,
+      "price": 62.27618558588189,
+      "value": 476.0184890073972,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-16T21:47:46.762430",
+      "symbol": "BNB",
+      "token_name": "BNB",
+      "action": "SELL",
+      "quantity": 4.466513662993698,
+      "price": 426.8123989402898,
+      "value": 1906.3634114019214,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": -609.4604431555813,
+      "entry_price": 563.263440880479
+    },
+    {
+      "date": "2026-12-16T21:47:46.762430",
+      "symbol": "BNB",
+      "token_name": "BNB",
+      "action": "SHORT",
+      "quantity": 1.3340361511525247,
+      "price": 426.8123989402898,
+      "value": 569.3831699464802,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -5964,6 +6000,10 @@
     [
       "2026-12-16T06:35:38.933883",
       9739.152335609855
+    ],
+    [
+      "2026-12-16T21:47:46.762430",
+      9106.993585115248
     ]
   ]
 }
