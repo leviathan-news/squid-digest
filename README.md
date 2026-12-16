@@ -11,15 +11,17 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Polymarket launches NEX, a Rust-rebuilt exchange it says is up to 204x faster for DeFi orders** [𝕏/@devjoshstevens](https://leviathannews.xyz/redirect/346724?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Meta researchers release an agentic code-proof skill and more LEAN goodies** [research.meta.ai](https://leviathannews.xyz/redirect/346654?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Strategy acknowledges it "over-issued $STRC," says it may have cut the dividend rate or not spent all the proceeds on $BTC** [Coindesk](https://leviathannews.xyz/redirect/347207?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Tether's gold and Bitcoin losses could drain its reserves buffer
+According to Bloomberg, paper losses could cut Tether's excess reserves by about 76%, to $1.9 billion. Tether says its buffer exceeds $6 billion.** [Bloomberg](https://leviathannews.xyz/redirect/346998?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **AI may end online anonymity, even without a real name
+According to The Economist, AI can now cheaply link scattered online clues to identify people, which could make users less candid and aid scammers.** [Economist](https://leviathannews.xyz/redirect/346933?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 - **Euroclear and Banque de France launch blockchain-based commercial paper issuance, targeting France's €300 billion short-term debt market** [Reuters](https://leviathannews.xyz/redirect/346863?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Cayman court strips BitMart parent board of control, appoints provisional liquidators as withdrawals stay suspended** [Coindesk](https://leviathannews.xyz/redirect/346401?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **DWF Labs leads $2.5 million pre-seed round in QMS Network to accelerate post-quantum crypto shift** [𝕏/@DWFLabs](https://leviathannews.xyz/redirect/346382?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **NantX secures FINRA approval to launch a blockchain-based US stock trading venue, allowing investors to convert traditional shares into digital assets for trading** [WSJ](https://leviathannews.xyz/redirect/346853?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/15/signals_2026-12-15.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/15/signals_2026-12-15.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/16/signals_2026-12-16.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/16/signals_2026-12-16.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
