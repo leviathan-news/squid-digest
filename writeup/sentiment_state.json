@@ -1,10 +1,10 @@
 {
-  "last_processed_date": "2026-12-15",
+  "last_processed_date": "2026-12-16",
   "sentiments": {
     "BTC": {
       "symbol": "BTC",
-      "score": -0.26343866077260625,
-      "last_signal_date": "2026-12-15",
+      "score": -2.250713296572898,
+      "last_signal_date": "2026-12-16",
       "token_name": "Bitcoin"
     },
     "BNB": {
@@ -15,7 +15,7 @@
     },
     "SOL": {
       "symbol": "SOL",
-      "score": -0.3239588865725332,
+      "score": -0.27924375542695606,
       "last_signal_date": "2026-12-13",
       "token_name": "Solana"
     },
@@ -33,25 +33,25 @@
     },
     "ETH": {
       "symbol": "ETH",
-      "score": 2.0423456161031446,
+      "score": 1.5944779756271859,
       "last_signal_date": "2026-12-11",
       "token_name": "Ethereum"
     },
     "XRP": {
       "symbol": "XRP",
-      "score": 0.5921197923923476,
+      "score": 0.39846707132114567,
       "last_signal_date": "2026-12-08",
       "token_name": "XRP"
     },
     "HYPE": {
       "symbol": "HYPE",
-      "score": 1.8961619671407677,
+      "score": 1.5554887023625648,
       "last_signal_date": "2026-12-12",
       "token_name": "HYPE"
     },
     "ENA": {
       "symbol": "ENA",
-      "score": 1.950376558559932,
+      "score": 1.681171584675876,
       "last_signal_date": "2026-12-13",
       "token_name": "Ethena"
     },
@@ -75,7 +75,7 @@
     },
     "TON": {
       "symbol": "TON",
-      "score": 0.05127095975047737,
+      "score": 0.026936650663968054,
       "last_signal_date": "2026-12-03",
       "token_name": "Toncoin"
     },
@@ -99,7 +99,7 @@
     },
     "AAVE": {
       "symbol": "AAVE",
-      "score": 0.13145213373303738,
+      "score": 0.08012097294744264,
       "last_signal_date": "2026-12-06",
       "token_name": "AAVE"
     },
@@ -117,7 +117,7 @@
     },
     "WLFI": {
       "symbol": "WLFI",
-      "score": 0.028303864508247085,
+      "score": 0.014151932254123542,
       "last_signal_date": "2026-12-02",
       "token_name": "World Liberty Financial"
     },
@@ -135,7 +135,7 @@
     },
     "SQUID": {
       "symbol": "SQUID",
-      "score": 0.11321545803298835,
+      "score": 0.06900559460461328,
       "last_signal_date": "2026-12-06",
       "token_name": "Leviathan Points"
     },
@@ -147,7 +147,7 @@
     },
     "NEAR": {
       "symbol": "NEAR",
-      "score": 0.14501617327002034,
+      "score": 0.08411876203952225,
       "last_signal_date": "2026-12-05",
       "token_name": "NEAR"
     },
@@ -195,13 +195,13 @@
     },
     "MON": {
       "symbol": "MON",
-      "score": -0.7370604255289581,
+      "score": -0.635326054422694,
       "last_signal_date": "2026-12-13",
       "token_name": "Monad"
     },
     "CVX": {
       "symbol": "CVX",
-      "score": 0.4758475765053098,
+      "score": 0.35355339059327373,
       "last_signal_date": "2026-12-10",
       "token_name": "Convex Token"
     },
@@ -273,7 +273,7 @@
     },
     "SKY": {
       "symbol": "SKY",
-      "score": -0.038023826846287266,
+      "score": -0.020990854245367282,
       "last_signal_date": "2026-12-04",
       "token_name": "Sky"
     }
