@@ -1,5 +1,5 @@
 {
-  "cash": 13227.012945181754,
+  "cash": 12936.972822001913,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -140,8 +140,8 @@
     "HYPE": {
       "symbol": "HYPE",
       "token_name": "HYPE",
-      "quantity": 38.12461562472496,
-      "entry_price": 70.04950178412571,
+      "quantity": 42.54237243443152,
+      "entry_price": 69.59297951627461,
       "entry_date": "2026-11-06T19:58:09.463582",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -4770,6 +4770,18 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-17T18:28:04.631045",
+      "symbol": "HYPE",
+      "token_name": "HYPE",
+      "action": "BUY",
+      "quantity": 4.417756809706558,
+      "price": 65.65325699743666,
+      "value": 290.0401231798405,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -6004,6 +6016,10 @@
     [
       "2026-12-16T21:47:46.762430",
       9106.993585115248
+    ],
+    [
+      "2026-12-17T18:28:04.631045",
+      9566.58477896133
     ]
   ]
 }
