@@ -11,18 +11,16 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Bitpanda reportedly lost over €30M in a hack and could face multimillion-euro investor lawsuits** [𝕏/@solidintel_x](https://leviathannews.xyz/redirect/347805?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **CFTC weighs wider trading hours as crypto veterans weigh in on 24/7 derivatives** [Coindesk](https://leviathannews.xyz/redirect/347662?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 - **Leaked texts tie Lutnick to Binance's CZ
 According to Vanity Fair, Howard Lutnick sought to broker Cantor Fitzgerald deals with CZ after Trump's Commerce pick, urging secrecy "even after" confirmation.** [𝕏/@VanityFair](https://leviathannews.xyz/redirect/348200?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **MSTR's worst crash since the dot-com bust
-Michael Saylor's MSTR has crashed 90% from its peak, its biggest decline since the 2000 dot-com bubble** [𝕏/@macropaperr](https://leviathannews.xyz/redirect/348100?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Coin Center launches Project CTRL to defend privacy tools
-According to Coin Center, the new initiative will defend the freedom to build and use privacy tools, from encryption to open AI and crypto.** [projectctrl.org](https://leviathannews.xyz/redirect/347951?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **a16z renames $2.2 billion crypto fund Frontier, widening focus to AI, robotics and autonomous machines** [Forbes](https://leviathannews.xyz/redirect/348052?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **TeraWulf brings 168 MW AI data center online at Lake Mariner, hosting Anthropic workloads** [𝕏/@TheBlockCo](https://leviathannews.xyz/redirect/348095?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Robinhood seeks OCC national trust bank charter to expand crypto custody and fiduciary services** [The Block](https://leviathannews.xyz/redirect/348420?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Netherlands approves annual tax on unrealized crypto gains from 2029, up to 38.5% on BTC price increases** [𝕏/@CoinDesk](https://leviathannews.xyz/redirect/348096?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/16/signals_2026-12-16.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/16/signals_2026-12-16.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/17/signals_2026-12-17.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/17/signals_2026-12-17.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
