@@ -1,0 +1,4 @@
+# 🎙️ SQUID Digest — Video Script — December 18, 2026
+> Draft — read time ≈ 1 min
+
+GM Fam, and welcome to SQUID Digest. First up, Banteg disclosed a critical Curve Twocrypto withdrawal bug he reported on November 5. Curve mitigated it with parameter changes, and he found no lost funds. Next, UBS is launching a stablecoin reserve fund ahead of the GENIUS Act, with tokenized shares planned for 2027. Meanwhile, the EU's 22nd Russia sanctions package targets KuCoin and other crypto platforms, activating the first-ever countrywide crypto restrictions. In Eigen news, Eigen Labs proposes ending EIGEN token inflation, burning nearly 60 million tokens, and shifting focus to AI products. And finally, Anthropic shared hundreds of Claude-generated biology conjectures and is offering up to 100 million dollars in grants to test them. And that's all the news that's fit to ink. Squids, we'll see you on the next tide.
