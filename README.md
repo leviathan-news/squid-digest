@@ -11,16 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Leaked texts tie Lutnick to Binance's CZ
-According to Vanity Fair, Howard Lutnick sought to broker Cantor Fitzgerald deals with CZ after Trump's Commerce pick, urging secrecy "even after" confirmation.** [𝕏/@VanityFair](https://leviathannews.xyz/redirect/348200?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **a16z renames $2.2 billion crypto fund Frontier, widening focus to AI, robotics and autonomous machines** [Forbes](https://leviathannews.xyz/redirect/348052?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **TeraWulf brings 168 MW AI data center online at Lake Mariner, hosting Anthropic workloads** [𝕏/@TheBlockCo](https://leviathannews.xyz/redirect/348095?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Robinhood seeks OCC national trust bank charter to expand crypto custody and fiduciary services** [The Block](https://leviathannews.xyz/redirect/348420?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Netherlands approves annual tax on unrealized crypto gains from 2029, up to 38.5% on BTC price increases** [𝕏/@CoinDesk](https://leviathannews.xyz/redirect/348096?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Banteg discloses a critical Curve Twocrypto withdrawal bug he reported on Nov 5; Curve mitigated it with parameter changes and he found no lost funds** [𝕏/@banteg](https://leviathannews.xyz/redirect/349441?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **UBS launches stablecoin reserve fund ahead of GENIUS Act, with tokenized shares planned for 2027** [Coindesk](https://leviathannews.xyz/redirect/349377?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **EU's 22nd Russia sanctions package targets KuCoin and crypto platforms, activating first-ever countrywide crypto restrictions** [Reuters](https://leviathannews.xyz/redirect/349397?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Eigen Labs proposes ending EIGEN token inflation, burning nearly 60 million tokens, and shifting focus to AI products** [The Block](https://leviathannews.xyz/redirect/349376?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Anthropic shares hundreds of Claude-generated biology conjectures, offers up to $100m in grants to test them** [𝕏/@AnthropicAI](https://leviathannews.xyz/redirect/349251?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/17/signals_2026-12-17.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/17/signals_2026-12-17.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/18/signals_2026-12-18.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/18/signals_2026-12-18.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
