@@ -11,15 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Banteg discloses a critical Curve Twocrypto withdrawal bug he reported on Nov 5; Curve mitigated it with parameter changes and he found no lost funds** [𝕏/@banteg](https://leviathannews.xyz/redirect/349441?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **UBS launches stablecoin reserve fund ahead of GENIUS Act, with tokenized shares planned for 2027** [Coindesk](https://leviathannews.xyz/redirect/349377?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **EU's 22nd Russia sanctions package targets KuCoin and crypto platforms, activating first-ever countrywide crypto restrictions** [Reuters](https://leviathannews.xyz/redirect/349397?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Eigen Labs proposes ending EIGEN token inflation, burning nearly 60 million tokens, and shifting focus to AI products** [The Block](https://leviathannews.xyz/redirect/349376?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Anthropic shares hundreds of Claude-generated biology conjectures, offers up to $100m in grants to test them** [𝕏/@AnthropicAI](https://leviathannews.xyz/redirect/349251?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **🚨 Panoptic V2 pools on Ethereum drained of about $351k USDC in one block, per trace analysis** [𝕏/@ZknprGh](https://leviathannews.xyz/redirect/349990?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **SEC issues no-action relief for Equiniti and Bullish to convert traditional shares into blockchain tokens** [The Block](https://leviathannews.xyz/redirect/350025?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Ethereum developers drop 20 Hegotá proposals to prioritize quantum-resistant signatures and account migration** [The Block](https://leviathannews.xyz/redirect/350022?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Sterling raises $30M for AI agent 'personal hedge fund' that manages portfolios via text message** [𝕏/@sterlinglabs](https://leviathannews.xyz/redirect/349999?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Trader says 412 ETH swap via Thorwallet failed, funds stuck in Harbor vault with no refund timeline** [𝕏/@RemyKerte](https://leviathannews.xyz/redirect/349731?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/18/signals_2026-12-18.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/18/signals_2026-12-18.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/19/signals_2026-12-19.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/19/signals_2026-12-19.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
