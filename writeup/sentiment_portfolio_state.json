@@ -1,5 +1,5 @@
 {
-  "cash": 11909.476702271022,
+  "cash": 11733.861432715796,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -180,8 +180,8 @@
     "CRV": {
       "symbol": "CRV",
       "token_name": "Curve DAO Token",
-      "quantity": 10894.678127873827,
-      "entry_price": 0.15110370463560838,
+      "quantity": 12194.403780513556,
+      "entry_price": 0.1493998007840914,
       "entry_date": "2026-11-18T21:27:02.512345",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -4794,6 +4794,18 @@
       "signal_type": "SENTIMENT_LONG",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-19T17:39:31.196164",
+      "symbol": "CRV",
+      "token_name": "Curve DAO Token",
+      "action": "BUY",
+      "quantity": 1299.725652639728,
+      "price": 0.13511718353681335,
+      "value": 175.61526955522663,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -6036,6 +6048,10 @@
     [
       "2026-12-18T18:09:28.750961",
       10864.896883300837
+    ],
+    [
+      "2026-12-19T17:39:31.196164",
+      9904.02625339402
     ]
   ]
 }
