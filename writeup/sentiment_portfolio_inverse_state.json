@@ -1,5 +1,5 @@
 {
-  "cash": -1252.8748829479111,
+  "cash": -875.3976236424426,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -207,6 +207,14 @@
       "quantity": -2541.94999083086,
       "entry_price": 0.09910866297590766,
       "entry_date": "2026-12-13T05:14:13.500500",
+      "entry_signal": "SENTIMENT_SHORT"
+    },
+    "LINK": {
+      "symbol": "LINK",
+      "token_name": "ChainLink Token",
+      "quantity": -47.42097086995825,
+      "entry_price": 7.960133510142975,
+      "entry_date": "2026-12-20T17:47:59.425661",
       "entry_signal": "SENTIMENT_SHORT"
     }
   },
@@ -3594,6 +3602,18 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-20T17:47:59.425661",
+      "symbol": "LINK",
+      "token_name": "ChainLink Token",
+      "action": "SHORT",
+      "quantity": 47.42097086995825,
+      "price": 7.960133510142975,
+      "value": 377.4772593054686,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -4840,6 +4860,10 @@
     [
       "2026-12-19T17:39:31.196164",
       2640.227036473603
+    ],
+    [
+      "2026-12-20T17:47:59.425661",
+      2350.9397828283895
     ]
   ]
 }

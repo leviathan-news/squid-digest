@@ -1,21 +1,21 @@
 {
-  "last_processed_date": "2026-12-19",
+  "last_processed_date": "2026-12-20",
   "sentiments": {
     "BTC": {
       "symbol": "BTC",
-      "score": -3.5286478706698685,
-      "last_signal_date": "2026-12-17",
+      "score": -2.041598560268447,
+      "last_signal_date": "2026-12-20",
       "token_name": "Bitcoin"
     },
     "BNB": {
       "symbol": "BNB",
-      "score": -0.7429971445684742,
+      "score": -0.6095068271022377,
       "last_signal_date": "2026-12-16",
       "token_name": "BNB"
     },
     "SOL": {
       "symbol": "SOL",
-      "score": -1.0984037679192846,
+      "score": -0.9948502855211363,
       "last_signal_date": "2026-12-18",
       "token_name": "Solana"
     },
@@ -27,31 +27,31 @@
     },
     "CRV": {
       "symbol": "CRV",
-      "score": 0.9516951530106196,
+      "score": 0.8619728212469777,
       "last_signal_date": "2026-12-18",
       "token_name": "Curve DAO Token"
     },
     "ETH": {
       "symbol": "ETH",
-      "score": -0.5598883968315438,
+      "score": -0.5328430734914665,
       "last_signal_date": "2026-12-19",
       "token_name": "Ethereum"
     },
     "XRP": {
       "symbol": "XRP",
-      "score": 0.06071710008641813,
+      "score": 0.033518556753048795,
       "last_signal_date": "2026-12-08",
       "token_name": "XRP"
     },
     "HYPE": {
       "symbol": "HYPE",
-      "score": 1.691078128138858,
-      "last_signal_date": "2026-12-16",
+      "score": 0.3872511782835202,
+      "last_signal_date": "2026-12-20",
       "token_name": "HYPE"
     },
     "ENA": {
       "symbol": "ENA",
-      "score": 0.6895622452125048,
+      "score": 0.48759413963998305,
       "last_signal_date": "2026-12-13",
       "token_name": "Ethena"
     },
@@ -69,8 +69,8 @@
     },
     "LINK": {
       "symbol": "LINK",
-      "score": 0.0,
-      "last_signal_date": "2026-10-30",
+      "score": 2.0,
+      "last_signal_date": "2026-12-20",
       "token_name": "ChainLink Token"
     },
     "TON": {
@@ -195,13 +195,13 @@
     },
     "MON": {
       "symbol": "MON",
-      "score": -0.2605902125178843,
+      "score": -0.18426510638223953,
       "last_signal_date": "2026-12-13",
       "token_name": "Monad"
     },
     "CVX": {
       "symbol": "CVX",
-      "score": 0.08005541811026702,
+      "score": 0.04879432388473187,
       "last_signal_date": "2026-12-10",
       "token_name": "Convex Token"
     },

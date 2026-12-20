@@ -1,0 +1,4 @@
+# 🎙️ SQUID Digest — Video Script — December 20, 2026
+> Draft — read time ≈ 1 min
+
+GM Fam, and welcome to SQUID Digest. First up, Velo has suspended its bridge after roughly 829.2 million VELO moved without authorization from a partner's Stellar account. That's not a rounding error, folks. Next, Kalshi is partnering with five Native American tribes to launch a prediction-markets consortium. Meanwhile, IOTA EVM is back online in withdrawal-only mode after December's exploits, with a permanent shutdown locked in for January 31, 2027. So, a farewell tour with no encore. In other news, Sam Altman posted about the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q. Yes, the AI guy is doing number theory now, because why not. And finally, USDAI is migrating fully to Chainlink CCIP and deprecating LayerZero after a security review. Cross-chain loyalty is a beautiful thing. And that's all the news that's fit to ink. Squids, we'll see you on the next tide.

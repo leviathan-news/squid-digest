@@ -1,5 +1,5 @@
 {
-  "cash": 11733.861432715796,
+  "cash": 7958.789890890472,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -129,14 +129,6 @@
       "entry_date": "2026-10-09T18:49:47.325825",
       "entry_signal": "SENTIMENT_SHORT"
     },
-    "LINK": {
-      "symbol": "LINK",
-      "token_name": "ChainLink Token",
-      "quantity": -46.079921231037765,
-      "entry_price": 11.444072718876674,
-      "entry_date": "2026-11-01T18:26:25.512644",
-      "entry_signal": "SENTIMENT_SHORT"
-    },
     "HYPE": {
       "symbol": "HYPE",
       "token_name": "HYPE",
@@ -244,8 +236,8 @@
     "SOL": {
       "symbol": "SOL",
       "token_name": "Solana",
-      "quantity": -12.553614498938414,
-      "entry_price": 57.08911922883615,
+      "quantity": -15.03056973549726,
+      "entry_price": 57.624377919692435,
       "entry_date": "2026-12-13T05:14:13.500500",
       "entry_signal": "SENTIMENT_SHORT"
     },
@@ -256,6 +248,14 @@
       "entry_price": 426.8123989402898,
       "entry_date": "2026-12-16T21:47:46.762430",
       "entry_signal": "SENTIMENT_SHORT"
+    },
+    "LINK": {
+      "symbol": "LINK",
+      "token_name": "ChainLink Token",
+      "quantity": 446.94245995496306,
+      "entry_price": 7.960133510142975,
+      "entry_date": "2026-12-20T17:47:59.425661",
+      "entry_signal": "SENTIMENT_LONG"
     }
   },
   "trades": [
@@ -4806,6 +4806,42 @@
       "signal_type": "SENTIMENT_LONG",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-20T17:47:59.425661",
+      "symbol": "LINK",
+      "token_name": "ChainLink Token",
+      "action": "COVER",
+      "quantity": 46.079921231037765,
+      "price": 7.960133510142975,
+      "value": 366.80232513593245,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": 160.53964431217292,
+      "entry_price": 11.444072718876674
+    },
+    {
+      "date": "2026-12-20T17:47:59.425661",
+      "symbol": "LINK",
+      "token_name": "ChainLink Token",
+      "action": "BUY",
+      "quantity": 446.94245995496306,
+      "price": 7.960133510142975,
+      "value": 3557.721652593236,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-20T17:47:59.425661",
+      "symbol": "SOL",
+      "token_name": "Solana",
+      "action": "SHORT",
+      "quantity": 2.476955236558845,
+      "price": 60.337156561405564,
+      "value": 149.4524359038444,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -6052,6 +6088,10 @@
     [
       "2026-12-19T17:39:31.196164",
       9904.02625339402
+    ],
+    [
+      "2026-12-20T17:47:59.425661",
+      11078.79900460832
     ]
   ]
 }
