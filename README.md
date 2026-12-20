@@ -11,15 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **🚨 Panoptic V2 pools on Ethereum drained of about $351k USDC in one block, per trace analysis** [𝕏/@ZknprGh](https://leviathannews.xyz/redirect/349990?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **SEC issues no-action relief for Equiniti and Bullish to convert traditional shares into blockchain tokens** [The Block](https://leviathannews.xyz/redirect/350025?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Ethereum developers drop 20 Hegotá proposals to prioritize quantum-resistant signatures and account migration** [The Block](https://leviathannews.xyz/redirect/350022?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Sterling raises $30M for AI agent 'personal hedge fund' that manages portfolios via text message** [𝕏/@sterlinglabs](https://leviathannews.xyz/redirect/349999?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Trader says 412 ETH swap via Thorwallet failed, funds stuck in Harbor vault with no refund timeline** [𝕏/@RemyKerte](https://leviathannews.xyz/redirect/349731?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Velo suspends bridge after ~829.2M VELO moved without authorization from a partner's Stellar account** [𝕏/@veloprotocol](https://leviathannews.xyz/redirect/350226?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Kalshi partners with five Native American tribes to launch prediction-markets consortium** [The Block](https://leviathannews.xyz/redirect/350205?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **IOTA EVM reopens in withdrawal-only mode after December exploits, with permanent shutdown set for January 31, 2027** [𝕏/@iota](https://leviathannews.xyz/redirect/350244?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Sam Altman posts on the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q** [𝕏/@sama](https://leviathannews.xyz/redirect/350223?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **USDAI to migrate fully to Chainlink CCIP, deprecate LayerZero after security review** [𝕏/@USDai_Official](https://leviathannews.xyz/redirect/350238?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/19/signals_2026-12-19.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/19/signals_2026-12-19.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/20/signals_2026-12-20.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/20/signals_2026-12-20.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
