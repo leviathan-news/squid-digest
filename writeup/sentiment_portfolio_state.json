@@ -1,5 +1,5 @@
 {
-  "cash": 7958.789890890472,
+  "cash": 7294.243235462255,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -148,8 +148,8 @@
     "AAVE": {
       "symbol": "AAVE",
       "token_name": "Aave",
-      "quantity": 10.72765215857127,
-      "entry_price": 114.01811890427268,
+      "quantity": 18.013625469145484,
+      "entry_price": 104.79252930184408,
       "entry_date": "2026-11-12T20:50:57.150037",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -4842,6 +4842,18 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-21T21:44:13.724094",
+      "symbol": "AAVE",
+      "token_name": "Aave",
+      "action": "BUY",
+      "quantity": 7.285973310574214,
+      "price": 91.20904333587838,
+      "value": 664.5466554282167,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -6092,6 +6104,10 @@
     [
       "2026-12-20T17:47:59.425661",
       11078.79900460832
+    ],
+    [
+      "2026-12-21T21:44:13.724094",
+      11892.783491327875
     ]
   ]
 }
