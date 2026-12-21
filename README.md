@@ -11,15 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Velo suspends bridge after ~829.2M VELO moved without authorization from a partner's Stellar account** [𝕏/@veloprotocol](https://leviathannews.xyz/redirect/350226?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Kalshi partners with five Native American tribes to launch prediction-markets consortium** [The Block](https://leviathannews.xyz/redirect/350205?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **IOTA EVM reopens in withdrawal-only mode after December exploits, with permanent shutdown set for January 31, 2027** [𝕏/@iota](https://leviathannews.xyz/redirect/350244?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Sam Altman posts on the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q** [𝕏/@sama](https://leviathannews.xyz/redirect/350223?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **USDAI to migrate fully to Chainlink CCIP, deprecate LayerZero after security review** [𝕏/@USDai_Official](https://leviathannews.xyz/redirect/350238?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Metis reports unauthorized METIS minting on Andromeda, bridge still suspended as reserve shortfall assessed** [𝕏/@MetisL2](https://leviathannews.xyz/redirect/350261?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million** [The Block](https://leviathannews.xyz/redirect/350452?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Kai Finance pauses protocol after exploit drains an estimated $448k from five vaults** [𝕏/@kai_finance_sui](https://leviathannews.xyz/redirect/350396?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Senate confirms SEC and CFTC commissioners as crypto and prediction markets oversight looms** [The Block](https://leviathannews.xyz/redirect/350451?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **OpenAI and Anthropic float paid access to unreleased frontier AI models** [Axios](https://leviathannews.xyz/redirect/350694?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/20/signals_2026-12-20.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/20/signals_2026-12-20.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/21/signals_2026-12-21.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/21/signals_2026-12-21.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
