@@ -11,15 +11,19 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Metis reports unauthorized METIS minting on Andromeda, bridge still suspended as reserve shortfall assessed** [𝕏/@MetisL2](https://leviathannews.xyz/redirect/350261?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million** [The Block](https://leviathannews.xyz/redirect/350452?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Kai Finance pauses protocol after exploit drains an estimated $448k from five vaults** [𝕏/@kai_finance_sui](https://leviathannews.xyz/redirect/350396?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Senate confirms SEC and CFTC commissioners as crypto and prediction markets oversight looms** [The Block](https://leviathannews.xyz/redirect/350451?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **OpenAI and Anthropic float paid access to unreleased frontier AI models** [Axios](https://leviathannews.xyz/redirect/350694?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **SEC scraps 20-year-old stock trading rule, opening the door to onchain markets
+Rules 611 & 610(e) repealed: The SEC rescinded both 2005 Reg NMS rules, set to take effect 180 days after Federal Register publication while keeping best-execution duties and NBBO safeguards.
+Boost for tokenized stocks: Venues can compete on settlement speed, custody, and AMMs alongside price, smoothing retail integrations for firms like Securitize and Superstate as Nasdaq (Q2 2027) and NYSE build tokenized equity venues.
+Pushback ahead: Citadel Securities called the repeal "fatally flawed," and TD Securities warns legal challenges could push implementation past mid-2027.** [Coindesk](https://leviathannews.xyz/redirect/350973?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Notional Finance is shutting down after seven years, citing products that couldn't reach a large enough market** [𝕏/@NotionalFinance](https://leviathannews.xyz/redirect/351075?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **OpenAI introduced GPT-6.2 Cyber, its top model for finding exploits, writing patches, and red-teaming fixes, and is expanding its Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol to defenders.** [𝕏/@OpenAI](https://leviathannews.xyz/redirect/350964?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **$244B manager VanEck launches tokenised money market fund
+VanEck and Superstate unveiled VAULT on Ethereum with State Street custody, offering GENIUS Act-compliant reserves ($1K min, 0.20% fee, USDC).** [Coindesk](https://leviathannews.xyz/redirect/351359?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Curve pauses new borrows on selected llamalend markets via emergency DAO, says no funds at risk** [𝕏/@CurveFinance](https://leviathannews.xyz/redirect/351200?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/21/signals_2026-12-21.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/21/signals_2026-12-21.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/22/signals_2026-12-22.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/22/signals_2026-12-22.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
