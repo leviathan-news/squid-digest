@@ -11,19 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **SEC scraps 20-year-old stock trading rule, opening the door to onchain markets
-Rules 611 & 610(e) repealed: The SEC rescinded both 2005 Reg NMS rules, set to take effect 180 days after Federal Register publication while keeping best-execution duties and NBBO safeguards.
-Boost for tokenized stocks: Venues can compete on settlement speed, custody, and AMMs alongside price, smoothing retail integrations for firms like Securitize and Superstate as Nasdaq (Q2 2027) and NYSE build tokenized equity venues.
-Pushback ahead: Citadel Securities called the repeal "fatally flawed," and TD Securities warns legal challenges could push implementation past mid-2027.** [Coindesk](https://leviathannews.xyz/redirect/350973?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Notional Finance is shutting down after seven years, citing products that couldn't reach a large enough market** [𝕏/@NotionalFinance](https://leviathannews.xyz/redirect/351075?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **OpenAI introduced GPT-6.2 Cyber, its top model for finding exploits, writing patches, and red-teaming fixes, and is expanding its Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol to defenders.** [𝕏/@OpenAI](https://leviathannews.xyz/redirect/350964?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **$244B manager VanEck launches tokenised money market fund
-VanEck and Superstate unveiled VAULT on Ethereum with State Street custody, offering GENIUS Act-compliant reserves ($1K min, 0.20% fee, USDC).** [Coindesk](https://leviathannews.xyz/redirect/351359?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Curve pauses new borrows on selected llamalend markets via emergency DAO, says no funds at risk** [𝕏/@CurveFinance](https://leviathannews.xyz/redirect/351200?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Zcash jumps over 15% to $690 after Anthropic research note on making it quantum-resistant** [𝕏/@TheBlockCo](https://leviathannews.xyz/redirect/351632?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Keyring Research discloses 'zero-day flaw' affecting almost all tokenised assets on-chain** [𝕏/@flipdazed](https://leviathannews.xyz/redirect/351739?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Attacker loses 41.6 ETH in failed Curve attack; Egorov says it failed before the Emergency DAO cut crvUSD borrow limits to zero** [𝕏/@newmichwill](https://leviathannews.xyz/redirect/352042?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Paribu hot wallet hacked for ~$13.58M; attacker swapped most stolen assets for 6,719 ETH ($10.18M)** [𝕏/@lookonchain](https://leviathannews.xyz/redirect/351939?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Cloudflare launches Autonomous WAF to detect agentic scanning and stateful attacks across requests over time** [blog.cloudflare](https://leviathannews.xyz/redirect/351662?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/22/signals_2026-12-22.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/22/signals_2026-12-22.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/23/signals_2026-12-23.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/23/signals_2026-12-23.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
