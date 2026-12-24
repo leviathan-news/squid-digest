@@ -1,5 +1,5 @@
 {
-  "cash": 7294.243235462255,
+  "cash": 2492.035141311315,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -100,8 +100,8 @@
     "DOGE": {
       "symbol": "DOGE",
       "token_name": "Dogecoin",
-      "quantity": -36625.90634949364,
-      "entry_price": 0.08110341540280501,
+      "quantity": -44706.7544923796,
+      "entry_price": 0.07535504451541128,
       "entry_date": "2026-09-02T17:10:55.636093",
       "entry_signal": "SENTIMENT_SHORT"
     },
@@ -233,28 +233,28 @@
       "entry_date": "2026-12-13T05:14:13.500500",
       "entry_signal": "SENTIMENT_LONG"
     },
-    "SOL": {
-      "symbol": "SOL",
-      "token_name": "Solana",
-      "quantity": -15.03056973549726,
-      "entry_price": 57.624377919692435,
-      "entry_date": "2026-12-13T05:14:13.500500",
-      "entry_signal": "SENTIMENT_SHORT"
-    },
-    "BNB": {
-      "symbol": "BNB",
-      "token_name": "BNB",
-      "quantity": -1.3340361511525247,
-      "entry_price": 426.8123989402898,
-      "entry_date": "2026-12-16T21:47:46.762430",
-      "entry_signal": "SENTIMENT_SHORT"
-    },
     "LINK": {
       "symbol": "LINK",
       "token_name": "ChainLink Token",
       "quantity": 446.94245995496306,
       "entry_price": 7.960133510142975,
       "entry_date": "2026-12-20T17:47:59.425661",
+      "entry_signal": "SENTIMENT_LONG"
+    },
+    "BNB": {
+      "symbol": "BNB",
+      "token_name": "BNB",
+      "quantity": 4.312516921776362,
+      "entry_price": 457.94437772749825,
+      "entry_date": "2026-12-24T19:32:28.369361",
+      "entry_signal": "SENTIMENT_LONG"
+    },
+    "SOL": {
+      "symbol": "SOL",
+      "token_name": "Solana",
+      "quantity": 28.713088099627583,
+      "entry_price": 59.77539071982312,
+      "entry_date": "2026-12-24T19:32:28.369361",
       "entry_signal": "SENTIMENT_LONG"
     }
   },
@@ -4854,6 +4854,66 @@
       "signal_type": "SENTIMENT_LONG",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-24T19:32:28.369361",
+      "symbol": "BNB",
+      "token_name": "BNB",
+      "action": "COVER",
+      "quantity": 1.3340361511525247,
+      "price": 457.94437772749825,
+      "value": 610.9143551055297,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": -41.53118515904953,
+      "entry_price": 426.8123989402898
+    },
+    {
+      "date": "2026-12-24T19:32:28.369361",
+      "symbol": "BNB",
+      "token_name": "BNB",
+      "action": "BUY",
+      "quantity": 4.312516921776362,
+      "price": 457.94437772749825,
+      "value": 1974.8928781821826,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-24T19:32:28.369361",
+      "symbol": "SOL",
+      "token_name": "Solana",
+      "action": "COVER",
+      "quantity": 15.03056973549726,
+      "price": 59.77539071982312,
+      "value": 898.4581786808972,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": -32.33094789431152,
+      "entry_price": 57.624377919692435
+    },
+    {
+      "date": "2026-12-24T19:32:28.369361",
+      "symbol": "SOL",
+      "token_name": "Solana",
+      "action": "BUY",
+      "quantity": 28.713088099627583,
+      "price": 59.77539071982312,
+      "value": 1716.3360599279424,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-24T19:32:28.369361",
+      "symbol": "DOGE",
+      "token_name": "Dogecoin",
+      "action": "SHORT",
+      "quantity": 8080.84814288596,
+      "price": 0.049300936077649245,
+      "value": 398.39337774561136,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -6116,6 +6176,10 @@
     [
       "2026-12-23T19:37:05.678374",
       10426.23798710303
+    ],
+    [
+      "2026-12-24T19:32:28.369361",
+      10752.152632649517
     ]
   ]
 }

@@ -1,22 +1,22 @@
 {
-  "last_processed_date": "2026-12-23",
+  "last_processed_date": "2026-12-24",
   "sentiments": {
     "BTC": {
       "symbol": "BTC",
-      "score": -1.5169019006345643,
-      "last_signal_date": "2026-12-20",
+      "score": -0.24436826068571804,
+      "last_signal_date": "2026-12-24",
       "token_name": "Bitcoin"
     },
     "BNB": {
       "symbol": "BNB",
-      "score": -0.25,
-      "last_signal_date": "2026-12-16",
+      "score": 1.8317624759209554,
+      "last_signal_date": "2026-12-24",
       "token_name": "BNB"
     },
     "SOL": {
       "symbol": "SOL",
-      "score": -0.5492018839596423,
-      "last_signal_date": "2026-12-18",
+      "score": 1.5919445684263591,
+      "last_signal_date": "2026-12-24",
       "token_name": "Solana"
     },
     "STETH": {
@@ -27,13 +27,13 @@
     },
     "CRV": {
       "symbol": "CRV",
-      "score": 0.6283695400694618,
+      "score": 0.5980162455836191,
       "last_signal_date": "2026-12-23",
       "token_name": "Curve DAO Token"
     },
     "ETH": {
       "symbol": "ETH",
-      "score": 0.5074894239139898,
+      "score": 0.4829752249430957,
       "last_signal_date": "2026-12-23",
       "token_name": "Ethereum"
     },
@@ -45,13 +45,13 @@
     },
     "HYPE": {
       "symbol": "HYPE",
-      "score": 0.2877265196954326,
+      "score": 0.23603223696719136,
       "last_signal_date": "2026-12-20",
       "token_name": "HYPE"
     },
     "ENA": {
       "symbol": "ENA",
-      "score": 0.12808569479877926,
+      "score": 0.07429798924140286,
       "last_signal_date": "2026-12-13",
       "token_name": "Ethena"
     },
@@ -69,7 +69,7 @@
     },
     "LINK": {
       "symbol": "LINK",
-      "score": 1.4859942891369484,
+      "score": 1.2190136542044754,
       "last_signal_date": "2026-12-20",
       "token_name": "ChainLink Token"
     },
@@ -87,7 +87,7 @@
     },
     "DOGE": {
       "symbol": "DOGE",
-      "score": -0.8619728212469777,
+      "score": -0.7429971445684742,
       "last_signal_date": "2026-12-21",
       "token_name": "Dogecoin"
     },
@@ -99,7 +99,7 @@
     },
     "AAVE": {
       "symbol": "AAVE",
-      "score": 0.8619728212469777,
+      "score": 0.7429971445684742,
       "last_signal_date": "2026-12-21",
       "token_name": "Aave"
     },
@@ -195,7 +195,7 @@
     },
     "MON": {
       "symbol": "MON",
-      "score": -0.048404445950819976,
+      "score": -0.028077710084173774,
       "last_signal_date": "2026-12-13",
       "token_name": "Monad"
     },
