@@ -11,15 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Zcash jumps over 15% to $690 after Anthropic research note on making it quantum-resistant** [𝕏/@TheBlockCo](https://leviathannews.xyz/redirect/351632?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Keyring Research discloses 'zero-day flaw' affecting almost all tokenised assets on-chain** [𝕏/@flipdazed](https://leviathannews.xyz/redirect/351739?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Attacker loses 41.6 ETH in failed Curve attack; Egorov says it failed before the Emergency DAO cut crvUSD borrow limits to zero** [𝕏/@newmichwill](https://leviathannews.xyz/redirect/352042?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Paribu hot wallet hacked for ~$13.58M; attacker swapped most stolen assets for 6,719 ETH ($10.18M)** [𝕏/@lookonchain](https://leviathannews.xyz/redirect/351939?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Cloudflare launches Autonomous WAF to detect agentic scanning and stateful attacks across requests over time** [blog.cloudflare](https://leviathannews.xyz/redirect/351662?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Evernode says network is compromised, will shut down and relaunch with a new token after attack** [𝕏/@EvernodeXRPL](https://leviathannews.xyz/redirect/352418?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **🚨 ButterNetwork router drained on 6 chains for at least $2.6M, with a second address exploiting the same bug minutes later** [𝕏/@ZknprGh](https://leviathannews.xyz/redirect/352537?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Hedera builder Kabila is shutting down its wallet, marketplace, and launchpad indefinitely** [𝕏/@KabilaApp](https://leviathannews.xyz/redirect/352407?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **BNB Chain, KGI Financial and Binance sign MOU to explore tokenization and digital asset services** [bnbchain.org](https://leviathannews.xyz/redirect/352509?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Stake launches fractional US healthcare real estate investing on Solana, with assets starting at $500** [𝕏/@solana](https://leviathannews.xyz/redirect/352528?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/23/signals_2026-12-23.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/23/signals_2026-12-23.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/24/signals_2026-12-24.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/24/signals_2026-12-24.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
