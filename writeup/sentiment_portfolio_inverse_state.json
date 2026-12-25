@@ -1,5 +1,5 @@
 {
-  "cash": -425.1816669679482,
+  "cash": -287.2805202191082,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -193,14 +193,6 @@
       "entry_date": "2026-12-12T06:34:05.666026",
       "entry_signal": "SENTIMENT_LONG"
     },
-    "BTC": {
-      "symbol": "BTC",
-      "token_name": "Bitcoin",
-      "quantity": 0.0006699906584601909,
-      "entry_price": 47531.11888191611,
-      "entry_date": "2026-12-12T06:34:05.666026",
-      "entry_signal": "SENTIMENT_LONG"
-    },
     "ENA": {
       "symbol": "ENA",
       "token_name": "Ethena",
@@ -231,6 +223,14 @@
       "quantity": -3.502110176474565,
       "entry_price": 59.77539071982312,
       "entry_date": "2026-12-24T19:32:28.369361",
+      "entry_signal": "SENTIMENT_SHORT"
+    },
+    "BTC": {
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "quantity": -0.002121833734555338,
+      "entry_price": 49394.63495405921,
+      "entry_date": "2026-12-25T19:22:04.909276",
       "entry_signal": "SENTIMENT_SHORT"
     }
   },
@@ -3654,6 +3654,30 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-25T19:22:04.909276",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "SELL",
+      "quantity": 0.0006699906584601909,
+      "price": 49394.63495405921,
+      "value": 33.09394399727089,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": 1.2485383602263056,
+      "entry_price": 47531.11888191611
+    },
+    {
+      "date": "2026-12-25T19:22:04.909276",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "SHORT",
+      "quantity": 0.002121833734555338,
+      "price": 49394.63495405921,
+      "value": 104.8072027515691,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -4920,6 +4944,10 @@
     [
       "2026-12-24T19:32:28.369361",
       2622.861255686257
+    ],
+    [
+      "2026-12-25T19:22:04.909276",
+      2543.335046508462
     ]
   ]
 }
