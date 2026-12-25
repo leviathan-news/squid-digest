@@ -11,15 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Evernode says network is compromised, will shut down and relaunch with a new token after attack** [𝕏/@EvernodeXRPL](https://leviathannews.xyz/redirect/352418?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **🚨 ButterNetwork router drained on 6 chains for at least $2.6M, with a second address exploiting the same bug minutes later** [𝕏/@ZknprGh](https://leviathannews.xyz/redirect/352537?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Hedera builder Kabila is shutting down its wallet, marketplace, and launchpad indefinitely** [𝕏/@KabilaApp](https://leviathannews.xyz/redirect/352407?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **BNB Chain, KGI Financial and Binance sign MOU to explore tokenization and digital asset services** [bnbchain.org](https://leviathannews.xyz/redirect/352509?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Stake launches fractional US healthcare real estate investing on Solana, with assets starting at $500** [𝕏/@solana](https://leviathannews.xyz/redirect/352528?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **AI found something hiding in a 1968 photo from space** [NY Times](https://leviathannews.xyz/redirect/352753?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Ondo says SEC cited it 10 times in final rule repealing Rule 611, and announces ETF tokenization work with Asset Management One** [𝕏/@Ondo](https://leviathannews.xyz/redirect/352732?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Nobody knows where Bitcoin goes in 2027. Draw your best guess and see what we all think together.** [bitcoin2027.app](https://leviathannews.xyz/redirect/352867?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **CertiK: Midnight's proof system avoids BN254, the curve flagged by Ethereum researchers** [𝕏/@CertiK](https://leviathannews.xyz/redirect/352731?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Onyx blocks exploit of over 6B XCN, says 99.85% kept from leaving via bridge** [𝕏/@Onyx](https://leviathannews.xyz/redirect/352865?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/24/signals_2026-12-24.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/24/signals_2026-12-24.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/25/signals_2026-12-25.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/25/signals_2026-12-25.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
