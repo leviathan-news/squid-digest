@@ -11,15 +11,15 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **AI found something hiding in a 1968 photo from space** [NY Times](https://leviathannews.xyz/redirect/352753?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Ondo says SEC cited it 10 times in final rule repealing Rule 611, and announces ETF tokenization work with Asset Management One** [𝕏/@Ondo](https://leviathannews.xyz/redirect/352732?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Nobody knows where Bitcoin goes in 2027. Draw your best guess and see what we all think together.** [bitcoin2027.app](https://leviathannews.xyz/redirect/352867?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **CertiK: Midnight's proof system avoids BN254, the curve flagged by Ethereum researchers** [𝕏/@CertiK](https://leviathannews.xyz/redirect/352731?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Onyx blocks exploit of over 6B XCN, says 99.85% kept from leaving via bridge** [𝕏/@Onyx](https://leviathannews.xyz/redirect/352865?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **AML Crypto leads investigation into 26 December hack that stole over $2M across multiple networks** [𝕏/@aml_crypto](https://leviathannews.xyz/redirect/353116?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Lido begins exiting all Launchnodes-run Ethereum validators following infrastructure compromise; no sign keys were accessed & no action required from stETH holders** [𝕏/@LidoFinance](https://leviathannews.xyz/redirect/352973?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Sifi's live swap contract exploited across 7 chains, $235k drained from wallets with unlimited approvals** [𝕏/@blockaid_](https://leviathannews.xyz/redirect/353082?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **zkLink to sunset Nova network on January 25, 2027, citing operational costs and security threats** [𝕏/@zkLink_Official](https://leviathannews.xyz/redirect/353037?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Brale launches Nx, a post-quantum protocol for stablecoin clearing across 30 blockchains** [chainwire.org](https://leviathannews.xyz/redirect/353076?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/25/signals_2026-12-25.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/25/signals_2026-12-25.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/26/signals_2026-12-26.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/26/signals_2026-12-26.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
