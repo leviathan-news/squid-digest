@@ -1,5 +1,5 @@
 {
-  "cash": -213.92300259808417,
+  "cash": 5420.13874266589,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -201,14 +201,6 @@
       "entry_date": "2026-12-05T21:18:10.756688",
       "entry_signal": "SENTIMENT_LONG"
     },
-    "ETH": {
-      "symbol": "ETH",
-      "token_name": "Ethereum",
-      "quantity": 2.2696300970098404,
-      "entry_price": 1444.3436099610465,
-      "entry_date": "2026-12-09T00:07:42.073767",
-      "entry_signal": "SENTIMENT_LONG"
-    },
     "MON": {
       "symbol": "MON",
       "token_name": "Monad",
@@ -248,6 +240,14 @@
       "entry_price": 59.77539071982312,
       "entry_date": "2026-12-24T19:32:28.369361",
       "entry_signal": "SENTIMENT_LONG"
+    },
+    "ETH": {
+      "symbol": "ETH",
+      "token_name": "Ethereum",
+      "quantity": -1.2872496499166222,
+      "entry_price": 1583.9899423455142,
+      "entry_date": "2026-12-26T18:07:04.830961",
+      "entry_signal": "SENTIMENT_SHORT"
     }
   },
   "trades": [
@@ -4930,6 +4930,30 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-26T18:07:04.830961",
+      "symbol": "ETH",
+      "token_name": "Ethereum",
+      "action": "SELL",
+      "quantity": 2.2696300970098404,
+      "price": 1583.9899423455142,
+      "value": 3595.071246508261,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": 316.94551891682795,
+      "entry_price": 1444.3436099610465
+    },
+    {
+      "date": "2026-12-26T18:07:04.830961",
+      "symbol": "ETH",
+      "token_name": "Ethereum",
+      "action": "SHORT",
+      "quantity": 1.2872496499166222,
+      "price": 1583.9899423455142,
+      "value": 2038.9904987557136,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -6200,6 +6224,10 @@
     [
       "2026-12-25T19:22:04.909276",
       10952.013705880103
+    ],
+    [
+      "2026-12-26T18:07:04.830961",
+      11988.433351854728
     ]
   ]
 }

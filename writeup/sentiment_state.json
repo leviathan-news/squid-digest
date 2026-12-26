@@ -1,21 +1,21 @@
 {
-  "last_processed_date": "2026-12-25",
+  "last_processed_date": "2026-12-26",
   "sentiments": {
     "BTC": {
       "symbol": "BTC",
-      "score": 0.7674359107557666,
+      "score": 0.7303650365125535,
       "last_signal_date": "2026-12-25",
       "token_name": "Bitcoin"
     },
     "BNB": {
       "symbol": "BNB",
-      "score": 1.743279469800705,
+      "score": 1.578929469223935,
       "last_signal_date": "2026-12-24",
       "token_name": "BNB"
     },
     "SOL": {
       "symbol": "SOL",
-      "score": 1.5150459296329486,
+      "score": 1.3722129509152712,
       "last_signal_date": "2026-12-24",
       "token_name": "Solana"
     },
@@ -27,14 +27,14 @@
     },
     "CRV": {
       "symbol": "CRV",
-      "score": 0.5416374652393399,
+      "score": 0.4668767740054156,
       "last_signal_date": "2026-12-23",
       "token_name": "Curve DAO Token"
     },
     "ETH": {
       "symbol": "ETH",
-      "score": 0.43744209048414523,
-      "last_signal_date": "2026-12-23",
+      "score": -0.6229368071332057,
+      "last_signal_date": "2026-12-26",
       "token_name": "Ethereum"
     },
     "XRP": {
@@ -45,13 +45,13 @@
     },
     "HYPE": {
       "symbol": "HYPE",
-      "score": 0.1842725346850387,
+      "score": 0.13691396709337889,
       "last_signal_date": "2026-12-20",
       "token_name": "HYPE"
     },
     "ENA": {
       "symbol": "ENA",
-      "score": 0.04101581540424132,
+      "score": 0.021548820162890774,
       "last_signal_date": "2026-12-13",
       "token_name": "Ethena"
     },
@@ -69,7 +69,7 @@
     },
     "LINK": {
       "symbol": "LINK",
-      "score": 0.9516951530106196,
+      "score": 0.7071067811865475,
       "last_signal_date": "2026-12-20",
       "token_name": "ChainLink Token"
     },
@@ -87,7 +87,7 @@
     },
     "DOGE": {
       "symbol": "DOGE",
-      "score": -0.6095068271022377,
+      "score": -0.4758475765053098,
       "last_signal_date": "2026-12-21",
       "token_name": "Dogecoin"
     },
@@ -99,7 +99,7 @@
     },
     "AAVE": {
       "symbol": "AAVE",
-      "score": 0.6095068271022377,
+      "score": 0.4758475765053098,
       "last_signal_date": "2026-12-21",
       "token_name": "Aave"
     },
@@ -195,7 +195,7 @@
     },
     "MON": {
       "symbol": "MON",
-      "score": -0.015500152635954861,
+      "score": 0.0,
       "last_signal_date": "2026-12-13",
       "token_name": "Monad"
     },
@@ -237,8 +237,8 @@
     },
     "stETH": {
       "symbol": "stETH",
-      "score": 0.0,
-      "last_signal_date": "2026-11-28",
+      "score": -1.0,
+      "last_signal_date": "2026-12-26",
       "token_name": "Liquid staked Ether 2.0"
     },
     "S": {
