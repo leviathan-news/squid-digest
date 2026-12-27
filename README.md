@@ -11,15 +11,13 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **AML Crypto leads investigation into 26 December hack that stole over $2M across multiple networks** [𝕏/@aml_crypto](https://leviathannews.xyz/redirect/353116?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Lido begins exiting all Launchnodes-run Ethereum validators following infrastructure compromise; no sign keys were accessed & no action required from stETH holders** [𝕏/@LidoFinance](https://leviathannews.xyz/redirect/352973?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Sifi's live swap contract exploited across 7 chains, $235k drained from wallets with unlimited approvals** [𝕏/@blockaid_](https://leviathannews.xyz/redirect/353082?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **zkLink to sunset Nova network on January 25, 2027, citing operational costs and security threats** [𝕏/@zkLink_Official](https://leviathannews.xyz/redirect/353037?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Brale launches Nx, a post-quantum protocol for stablecoin clearing across 30 blockchains** [chainwire.org](https://leviathannews.xyz/redirect/353076?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Crédit Mutuel Arkéa cyberattack causes nearly €100 million in losses; nine people held in pretrial detention** [𝕏/@PoliceNationale](https://leviathannews.xyz/redirect/353253?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Paribu report: attackers used advanced AI to compress months of exploit testing into minutes in $13.6M hot wallet hack** [𝕏/@WuBlockchain](https://leviathannews.xyz/redirect/353244?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **User reports DeBank L2 wallet drained of $140 via Hi feature, suspects web2 service issue** [𝕏/@webtc_eth](https://leviathannews.xyz/redirect/353298?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/26/signals_2026-12-26.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/26/signals_2026-12-26.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/27/signals_2026-12-27.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/27/signals_2026-12-27.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
