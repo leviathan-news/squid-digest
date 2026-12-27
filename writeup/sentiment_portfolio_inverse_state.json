@@ -1,5 +1,5 @@
 {
-  "cash": -617.8846395811006,
+  "cash": -980.0303004566797,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -103,14 +103,6 @@
       "quantity": -299.4347124749786,
       "entry_price": 1.5655336493213041,
       "entry_date": "2026-09-28T20:08:08.819759",
-      "entry_signal": "SENTIMENT_SHORT"
-    },
-    "AAVE": {
-      "symbol": "AAVE",
-      "token_name": "Aave",
-      "quantity": -3.949256979600529,
-      "entry_price": 163.7982186906985,
-      "entry_date": "2026-09-29T18:39:21.222269",
       "entry_signal": "SENTIMENT_SHORT"
     },
     "AERO": {
@@ -220,8 +212,8 @@
     "BTC": {
       "symbol": "BTC",
       "token_name": "Bitcoin",
-      "quantity": -0.002121833734555338,
-      "entry_price": 49394.63495405921,
+      "quantity": -0.002472372680278491,
+      "entry_price": 49505.348975374545,
       "entry_date": "2026-12-25T19:22:04.909276",
       "entry_signal": "SENTIMENT_SHORT"
     }
@@ -3682,6 +3674,30 @@
       "signal_type": "SENTIMENT_FLIP",
       "pnl": -30.250248069155532,
       "entry_price": 1439.0550008587936
+    },
+    {
+      "date": "2026-12-27T18:29:40.853233",
+      "symbol": "AAVE",
+      "token_name": "Aave",
+      "action": "COVER",
+      "quantity": 3.949256979600529,
+      "price": 96.15330995674768,
+      "value": 379.7341304583788,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": 267.147127951996,
+      "entry_price": 163.7982186906985
+    },
+    {
+      "date": "2026-12-27T18:29:40.853233",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "SHORT",
+      "quantity": 0.0003505389457231532,
+      "price": 50175.50773571009,
+      "value": 17.588469582799732,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -4956,6 +4972,10 @@
     [
       "2026-12-26T18:07:04.830961",
       2512.280039530915
+    ],
+    [
+      "2026-12-27T18:29:40.853233",
+      2555.597638905693
     ]
   ]
 }

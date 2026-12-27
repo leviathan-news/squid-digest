@@ -1,5 +1,5 @@
 {
-  "cash": 5420.13874266589,
+  "cash": 7790.086229365723,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -145,14 +145,6 @@
       "entry_date": "2026-11-07T18:03:42.102919",
       "entry_signal": "SENTIMENT_SHORT"
     },
-    "AAVE": {
-      "symbol": "AAVE",
-      "token_name": "Aave",
-      "quantity": 18.013625469145484,
-      "entry_price": 104.79252930184408,
-      "entry_date": "2026-11-12T20:50:57.150037",
-      "entry_signal": "SENTIMENT_LONG"
-    },
     "SYRUP": {
       "symbol": "SYRUP",
       "token_name": "Maple Finance",
@@ -247,6 +239,22 @@
       "quantity": -1.2872496499166222,
       "entry_price": 1583.9899423455142,
       "entry_date": "2026-12-26T18:07:04.830961",
+      "entry_signal": "SENTIMENT_SHORT"
+    },
+    "BTC": {
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "quantity": 0.020776315166248584,
+      "entry_price": 50175.50773571009,
+      "entry_date": "2026-12-27T18:29:40.853233",
+      "entry_signal": "SENTIMENT_LONG"
+    },
+    "AAVE": {
+      "symbol": "AAVE",
+      "token_name": "Aave",
+      "quantity": -17.47563278497476,
+      "entry_price": 96.15330995674768,
+      "entry_date": "2026-12-27T18:29:40.853233",
       "entry_signal": "SENTIMENT_SHORT"
     }
   },
@@ -4954,6 +4962,42 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-27T18:29:40.853233",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "BUY",
+      "quantity": 0.020776315166248584,
+      "price": 50175.50773571009,
+      "value": 1042.4621623436567,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-27T18:29:40.853233",
+      "symbol": "AAVE",
+      "token_name": "Aave",
+      "action": "SELL",
+      "quantity": 18.013625469145484,
+      "price": 96.15330995674768,
+      "value": 1732.06971317951,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": -155.62366162836315,
+      "entry_price": 104.79252930184408
+    },
+    {
+      "date": "2026-12-27T18:29:40.853233",
+      "symbol": "AAVE",
+      "token_name": "Aave",
+      "action": "SHORT",
+      "quantity": 17.47563278497476,
+      "price": 96.15330995674768,
+      "value": 1680.3399358639797,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -6228,6 +6272,10 @@
     [
       "2026-12-26T18:07:04.830961",
       11988.433351854728
+    ],
+    [
+      "2026-12-27T18:29:40.853233",
+      10737.843531349132
     ]
   ]
 }
