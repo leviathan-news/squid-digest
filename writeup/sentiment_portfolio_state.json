@@ -1,5 +1,5 @@
 {
-  "cash": 7790.086229365723,
+  "cash": 9612.074385209338,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -68,8 +68,8 @@
     "INJ": {
       "symbol": "INJ",
       "token_name": "Injective",
-      "quantity": 219.5428399613742,
-      "entry_price": 4.986987087406817,
+      "quantity": 507.3458649894085,
+      "entry_price": 4.9543421090027575,
       "entry_date": "2026-06-20T15:15:36.745547",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -161,14 +161,6 @@
       "entry_date": "2026-11-17T21:47:40.528816",
       "entry_signal": "SENTIMENT_SHORT"
     },
-    "CRV": {
-      "symbol": "CRV",
-      "token_name": "Curve DAO Token",
-      "quantity": 12194.403780513556,
-      "entry_price": 0.1493998007840914,
-      "entry_date": "2026-11-18T21:27:02.512345",
-      "entry_signal": "SENTIMENT_LONG"
-    },
     "XMR": {
       "symbol": "XMR",
       "token_name": "Monero",
@@ -255,6 +247,14 @@
       "quantity": -17.47563278497476,
       "entry_price": 96.15330995674768,
       "entry_date": "2026-12-27T18:29:40.853233",
+      "entry_signal": "SENTIMENT_SHORT"
+    },
+    "CRV": {
+      "symbol": "CRV",
+      "token_name": "Curve DAO Token",
+      "quantity": -12849.932917389908,
+      "entry_price": 0.1293983494016978,
+      "entry_date": "2026-12-28T23:23:15.897148",
       "entry_signal": "SENTIMENT_SHORT"
     }
   },
@@ -4998,6 +4998,42 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-28T23:23:15.897148",
+      "symbol": "INJ",
+      "token_name": "Injective",
+      "action": "BUY",
+      "quantity": 287.80302502803426,
+      "price": 4.929439760361333,
+      "value": 1418.70767472546,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-28T23:23:15.897148",
+      "symbol": "CRV",
+      "token_name": "Curve DAO Token",
+      "action": "SELL",
+      "quantity": 12194.403780513556,
+      "price": 0.1293983494016978,
+      "value": 1577.9357211362778,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": -243.90577435321848,
+      "entry_price": 0.1493998007840914
+    },
+    {
+      "date": "2026-12-28T23:23:15.897148",
+      "symbol": "CRV",
+      "token_name": "Curve DAO Token",
+      "action": "SHORT",
+      "quantity": 12849.932917389908,
+      "price": 0.1293983494016978,
+      "value": 1662.7601094327974,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -6276,6 +6312,10 @@
     [
       "2026-12-27T18:29:40.853233",
       10737.843531349132
+    ],
+    [
+      "2026-12-28T23:23:15.897148",
+      10406.895574141148
     ]
   ]
 }

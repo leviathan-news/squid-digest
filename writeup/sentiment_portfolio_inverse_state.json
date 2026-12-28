@@ -1,5 +1,5 @@
 {
-  "cash": -980.0303004566797,
+  "cash": -1190.3542861859069,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -135,14 +135,6 @@
       "quantity": -7.569474968971091,
       "entry_price": 78.04767756058061,
       "entry_date": "2026-11-06T19:58:09.463582",
-      "entry_signal": "SENTIMENT_SHORT"
-    },
-    "CRV": {
-      "symbol": "CRV",
-      "token_name": "Curve DAO Token",
-      "quantity": -1625.3992937445273,
-      "entry_price": 0.17296604781343367,
-      "entry_date": "2026-11-18T21:27:02.512345",
       "entry_signal": "SENTIMENT_SHORT"
     },
     "WLFI": {
@@ -3698,6 +3690,18 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-28T23:23:15.897148",
+      "symbol": "CRV",
+      "token_name": "Curve DAO Token",
+      "action": "COVER",
+      "quantity": 1625.3992937445273,
+      "price": 0.1293983494016978,
+      "value": 210.3239857292272,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": 70.81490622851001,
+      "entry_price": 0.17296604781343367
     }
   ],
   "daily_values": [
@@ -4976,6 +4980,10 @@
     [
       "2026-12-27T18:29:40.853233",
       2555.597638905693
+    ],
+    [
+      "2026-12-28T23:23:15.897148",
+      2607.8185837164388
     ]
   ]
 }
