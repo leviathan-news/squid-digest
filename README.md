@@ -11,13 +11,18 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Crédit Mutuel Arkéa cyberattack causes nearly €100 million in losses; nine people held in pretrial detention** [𝕏/@PoliceNationale](https://leviathannews.xyz/redirect/353253?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Paribu report: attackers used advanced AI to compress months of exploit testing into minutes in $13.6M hot wallet hack** [𝕏/@WuBlockchain](https://leviathannews.xyz/redirect/353244?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **User reports DeBank L2 wallet drained of $140 via Hi feature, suspects web2 service issue** [𝕏/@webtc_eth](https://leviathannews.xyz/redirect/353298?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **SNB paper proposes Central Bank Quantum Currency
+Authors outline central banks issuing quantum tokens via commercial banks, using physics rather than maths to stop counterfeiting, though tech hurdles remain.** [snb.ch](https://leviathannews.xyz/redirect/353796?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Trump announces US strike on Cuba, threatens a far harsher attack
+Trump says the US destroyed a military facility and shipyard in Havana to eliminate Cuba’s drone and missile programme.** [Truthsocial](https://leviathannews.xyz/redirect/353471?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Swerve Finance's swUSD pool drained of 60,314 stablecoins in StableSwap invariant exploit; attacker nets 37.75 ETH** [𝕏/@exvulsec](https://leviathannews.xyz/redirect/353765?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Nomura exits crypto by selling Laser Digital to Marex
+Nomura agreed to sell its Swiss crypto subsidiary after market losses and heavy capital requirements hurt profitability, Nikkei reports.** [Bloomberg](https://leviathannews.xyz/redirect/353495?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Curve DAO unanimously approves tighter limits on the USD3/frxUSD LlamaLend market: borrow cap cut from 2.5M to 1M frxUSD, loan discount raised from 3.5% to 8%** [curve.finance](https://leviathannews.xyz/redirect/353832?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/27/signals_2026-12-27.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/27/signals_2026-12-27.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/28/signals_2026-12-28.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/28/signals_2026-12-28.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
