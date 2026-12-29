@@ -11,18 +11,16 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **SNB paper proposes Central Bank Quantum Currency
-Authors outline central banks issuing quantum tokens via commercial banks, using physics rather than maths to stop counterfeiting, though tech hurdles remain.** [snb.ch](https://leviathannews.xyz/redirect/353796?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Trump announces US strike on Cuba, threatens a far harsher attack
-Trump says the US destroyed a military facility and shipyard in Havana to eliminate Cuba’s drone and missile programme.** [Truthsocial](https://leviathannews.xyz/redirect/353471?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Swerve Finance's swUSD pool drained of 60,314 stablecoins in StableSwap invariant exploit; attacker nets 37.75 ETH** [𝕏/@exvulsec](https://leviathannews.xyz/redirect/353765?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Nomura exits crypto by selling Laser Digital to Marex
-Nomura agreed to sell its Swiss crypto subsidiary after market losses and heavy capital requirements hurt profitability, Nikkei reports.** [Bloomberg](https://leviathannews.xyz/redirect/353495?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Curve DAO unanimously approves tighter limits on the USD3/frxUSD LlamaLend market: borrow cap cut from 2.5M to 1M frxUSD, loan discount raised from 3.5% to 8%** [curve.finance](https://leviathannews.xyz/redirect/353832?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Judge halts US stock perps, says CFTC likely acted unlawfully
+A court froze approvals for Kalshi, Coinbase and Bitnomial, finding stock perpetuals are likely swaps for the SEC to regulate, not futures.** [www.courtlistener.com/recap/og-lookup](https://leviathannews.xyz/redirect/354335?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Initia to sunset its Layer 1 blockchain after $6.8 million in exploits, migrating INIT token to Ethereum** [The Block](https://leviathannews.xyz/redirect/354287?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **ZachXBT links Maine teen to Redact and Falcon extortion groups tied to ~$100M in stolen funds** [𝕏/@zachxbt](https://leviathannews.xyz/redirect/353944?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Ethena adds USA₮ as eligible mint, redeem and backing asset for USDe** [𝕏/@ethena](https://leviathannews.xyz/redirect/354055?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Kasplex to shut down EVM-L2 public nodes in March 2027, urges KAS holders to bridge assets to Kaspa L1** [𝕏/@kasplex](https://leviathannews.xyz/redirect/354206?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/28/signals_2026-12-28.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/28/signals_2026-12-28.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/29/signals_2026-12-29.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/29/signals_2026-12-29.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
