@@ -1,0 +1,4 @@
+# 🎙️ SQUID Digest — Video Script — December 29, 2026
+> Draft — read time ≈ 1 min
+
+GM Fam, and welcome to SQUID Digest. First up, a judge just pumped the brakes on US stock perpetuals, freezing approvals for Kalshi, Coinbase and Bitnomial and suggesting the CFTC probably acted unlawfully, because stock perps look a lot like swaps for the SEC to handle, not futures. Next, Initia is sunsetting its Layer 1 blockchain after six point eight million dollars in exploits, with the INIT token migrating to Ethereum. Meanwhile, ZachXBT has linked a Maine teen to the Redact and Falcon extortion groups tied to roughly one hundred million dollars in stolen funds. In other news, Ethena is adding USA₮ as an eligible mint, redeem and backing asset for USDe. And finally, Kasplex is shutting down its EVM-L2 public nodes in March 2027 and urging KAS holders to bridge assets to Kaspa L1. And that's all the news that's fit to ink. Squids, we'll see you on the next tide.
