@@ -1,5 +1,5 @@
 {
-  "cash": 9612.074385209338,
+  "cash": 9341.171466847341,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -228,16 +228,16 @@
     "ETH": {
       "symbol": "ETH",
       "token_name": "Ethereum",
-      "quantity": -1.2872496499166222,
-      "entry_price": 1583.9899423455142,
+      "quantity": -1.44974169347371,
+      "entry_price": 1584.2028956340926,
       "entry_date": "2026-12-26T18:07:04.830961",
       "entry_signal": "SENTIMENT_SHORT"
     },
     "BTC": {
       "symbol": "BTC",
       "token_name": "Bitcoin",
-      "quantity": 0.020776315166248584,
-      "entry_price": 50175.50773571009,
+      "quantity": 0.03138295635389137,
+      "entry_price": 50060.91691797095,
       "entry_date": "2026-12-27T18:29:40.853233",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -5034,6 +5034,30 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-30T23:41:13.712791",
+      "symbol": "BTC",
+      "token_name": "Bitcoin",
+      "action": "BUY",
+      "quantity": 0.010606641187642787,
+      "price": 49836.45613888093,
+      "value": 528.5974083288077,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-30T23:41:13.712791",
+      "symbol": "ETH",
+      "token_name": "Ethereum",
+      "action": "SHORT",
+      "quantity": 0.16249204355708777,
+      "price": 1585.8898954414062,
+      "value": 257.69448996681035,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -6320,6 +6344,10 @@
     [
       "2026-12-29T20:49:02.834282",
       10944.87059815047
+    ],
+    [
+      "2026-12-30T23:41:13.712791",
+      11020.134613500806
     ]
   ]
 }
