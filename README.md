@@ -11,16 +11,18 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Judge halts US stock perps, says CFTC likely acted unlawfully
-A court froze approvals for Kalshi, Coinbase and Bitnomial, finding stock perpetuals are likely swaps for the SEC to regulate, not futures.** [www.courtlistener.com/recap/og-lookup](https://leviathannews.xyz/redirect/354335?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Initia to sunset its Layer 1 blockchain after $6.8 million in exploits, migrating INIT token to Ethereum** [The Block](https://leviathannews.xyz/redirect/354287?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **ZachXBT links Maine teen to Redact and Falcon extortion groups tied to ~$100M in stolen funds** [𝕏/@zachxbt](https://leviathannews.xyz/redirect/353944?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Ethena adds USA₮ as eligible mint, redeem and backing asset for USDe** [𝕏/@ethena](https://leviathannews.xyz/redirect/354055?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Kasplex to shut down EVM-L2 public nodes in March 2027, urges KAS holders to bridge assets to Kaspa L1** [𝕏/@kasplex](https://leviathannews.xyz/redirect/354206?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Anthropic cuts off SpaceX and Tesla after Claude was secretly used to train Grok
+SpaceX engineers used Claude to train Grok in breach of Anthropic's terms. Anthropic pulled access, and SpaceX halted a Grok project involving hundreds of staff.** [www.techflowpost.com/en-US/newsletter/anthropic-cuts-off-spacex-tesla-claude-grok-distillation](https://leviathannews.xyz/redirect/354862?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Metaplanet to launch bitcoin rewards credit card with JPYC repayment, invests in card issuer Nudge** [𝕏/@TheBlockCo](https://leviathannews.xyz/redirect/354538?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Seven crypto firms knock on FCA's door as UK's tough new regime looms
+Seven firms have sought approval through the FCA's new crypto authorisation gateway, opened in September, ahead of full UK digital asset regulation in October 2027.** [www.fnlondon.com/articles](https://leviathannews.xyz/redirect/354619?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Ripe DAO winds down hightop and underscore vaults, cancels Brim launch, caps Ripe Protocol after exploits** [𝕏/@ripe_dao](https://leviathannews.xyz/redirect/354501?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **$12.34 million in ETH traced from unauthorised $TAO minting across three chains
+A cross-chain exploit of this size raises urgent security questions for institutional crypto and for token issuance controls on Ethereum, Base and Robinhood.** [𝕏/@PeckShieldAlert](https://leviathannews.xyz/redirect/354609?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/29/signals_2026-12-29.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/29/signals_2026-12-29.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/30/signals_2026-12-30.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/30/signals_2026-12-30.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
