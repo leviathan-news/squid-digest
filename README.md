@@ -11,18 +11,16 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Anthropic cuts off SpaceX and Tesla after Claude was secretly used to train Grok
-SpaceX engineers used Claude to train Grok in breach of Anthropic's terms. Anthropic pulled access, and SpaceX halted a Grok project involving hundreds of staff.** [www.techflowpost.com/en-US/newsletter/anthropic-cuts-off-spacex-tesla-claude-grok-distillation](https://leviathannews.xyz/redirect/354862?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Metaplanet to launch bitcoin rewards credit card with JPYC repayment, invests in card issuer Nudge** [𝕏/@TheBlockCo](https://leviathannews.xyz/redirect/354538?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Seven crypto firms knock on FCA's door as UK's tough new regime looms
-Seven firms have sought approval through the FCA's new crypto authorisation gateway, opened in September, ahead of full UK digital asset regulation in October 2027.** [www.fnlondon.com/articles](https://leviathannews.xyz/redirect/354619?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Ripe DAO winds down hightop and underscore vaults, cancels Brim launch, caps Ripe Protocol after exploits** [𝕏/@ripe_dao](https://leviathannews.xyz/redirect/354501?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **$12.34 million in ETH traced from unauthorised $TAO minting across three chains
-A cross-chain exploit of this size raises urgent security questions for institutional crypto and for token issuance controls on Ethereum, Base and Robinhood.** [𝕏/@PeckShieldAlert](https://leviathannews.xyz/redirect/354609?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Ethereum researcher urges Tornado Cash, RAILGUN and Privacy Pools users to evacuate over BN254 concerns** [𝕏/@drakefjustin](https://leviathannews.xyz/redirect/355311?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Fake passport, $1.2B in Bitcoin: 25-year-old North Korean busted running scam empire
+Tong Kang Ryok allegedly ran five scam groups targeting Americans and Canadians, moving 12,889 BTC in 1,154 transfers. Police seized $768K and two cars.** [https://www.reuters.com/world/asia-pacific/cambodia-detains-north-korean-12-billion-cryptocurrency-fraud-charges-2026-12-31/](https://leviathannews.xyz/redirect/355252?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **India names CoinSwitch in $5 billion probe into crypto foreign exchange and stablecoin purchases** [Coindesk](https://leviathannews.xyz/redirect/355287?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **North Korean man held in Cambodia over $1.21 billion crypto fraud and money laundering charges** [𝕏/@TheBlockCo](https://leviathannews.xyz/redirect/355229?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Iran grants central bank sole oversight of crypto trading, requires licenses for all exchanges** [𝕏/@WuBlockchain](https://leviathannews.xyz/redirect/355231?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/30/signals_2026-12-30.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/30/signals_2026-12-30.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/31/signals_2026-12-31.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/31/signals_2026-12-31.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
