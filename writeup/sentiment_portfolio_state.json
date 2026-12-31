@@ -1,5 +1,5 @@
 {
-  "cash": 9341.171466847341,
+  "cash": 9319.12724021031,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -196,8 +196,8 @@
     "ENA": {
       "symbol": "ENA",
       "token_name": "Ethena",
-      "quantity": 19473.754004606788,
-      "entry_price": 0.0985812390480693,
+      "quantity": 22574.866864242424,
+      "entry_price": 0.10182727305366199,
       "entry_date": "2026-12-13T05:14:13.500500",
       "entry_signal": "SENTIMENT_LONG"
     },
@@ -228,8 +228,8 @@
     "ETH": {
       "symbol": "ETH",
       "token_name": "Ethereum",
-      "quantity": -1.44974169347371,
-      "entry_price": 1584.2028956340926,
+      "quantity": -1.6747994941681918,
+      "entry_price": 1584.4470367763581,
       "entry_date": "2026-12-26T18:07:04.830961",
       "entry_signal": "SENTIMENT_SHORT"
     },
@@ -5058,6 +5058,30 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2026-12-31T20:33:05.530666",
+      "symbol": "ENA",
+      "token_name": "Ethena",
+      "action": "BUY",
+      "quantity": 3101.112859635636,
+      "price": 0.12221107415238358,
+      "value": 378.99033364384104,
+      "signal_type": "SENTIMENT_LONG",
+      "pnl": null,
+      "entry_price": null
+    },
+    {
+      "date": "2026-12-31T20:33:05.530666",
+      "symbol": "ETH",
+      "token_name": "Ethereum",
+      "action": "SHORT",
+      "quantity": 0.2250578006944818,
+      "price": 1586.0197065169423,
+      "value": 356.9461070068105,
+      "signal_type": "SENTIMENT_SHORT",
+      "pnl": null,
+      "entry_price": null
     }
   ],
   "daily_values": [
@@ -6348,6 +6372,10 @@
     [
       "2026-12-30T23:41:13.712791",
       11020.134613500806
+    ],
+    [
+      "2026-12-31T20:33:05.530666",
+      10847.951328781048
     ]
   ]
 }
