@@ -19,6 +19,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import List, Optional, Dict, Tuple
 
+from squid_digest.config import DIGEST_SITE_URL, get_digest_title
+
 
 def find_latest_signals_file(writeup_dir: Path) -> Optional[Path]:
     """Find the most recent signals_*.md file in the writeup directory."""
@@ -232,7 +234,6 @@ def format_recent_section(
     writeup_dir: Path
 ) -> str:
     """Format the most recent headlines section."""
-    date_str = latest_date.strftime('%B %d, %Y')
     # Calculate relative path from project root
     project_root = Path.cwd()
     try:
@@ -282,11 +283,11 @@ def format_recent_section(
     
     github_readme_url = f"{github_url}/blob/main/{relative_path}"
     
-    return f"""## 🔥 Latest Headlines ({date_str})
+    return f"""## {get_digest_title(latest_date)}
 
 {headline_bullets_text}
 
-📊 [View Full Analysis →]({relative_path}) | 🌐 [Read on Web](https://digest.leviathannews.xyz) | 📝 [Read on GitHub]({github_readme_url})
+📊 [View Full Analysis →]({relative_path}) | 🌐 [Newsletter archive]({DIGEST_SITE_URL}) | 📝 [Read on GitHub]({github_readme_url})
 
 ---
 

@@ -44,7 +44,7 @@ class ActivePrompt:
 ACTIVE_PROMPT = ActivePrompt()
 
 
-SIGNALS_MESSAGE = """You're generating trading signals for Leviathan News - the edgy crypto publication that gives traders actionable alpha. Your audience is crypto natives who want clear, actionable trading signals based on recent news.
+SIGNALS_MESSAGE = """You're generating trading signals for the Apex Sonar Daily Digest - the edgy crypto publication that gives traders actionable alpha. Your audience is crypto natives who want clear, actionable trading signals based on recent news.
 
 Tracked Tokens:
 {token_list}
@@ -89,7 +89,7 @@ Example format (notice: ONLY list tokens with signals, never mention skipped tok
 
 Be sharp, direct, and actionable. Only generate signals when there's real alpha. No fluff, no disclaimers, no fake signals."""
 
-SIGNALS_MESSAGE_FALLBACK = """You're generating trading signals for Leviathan News. Your audience is crypto traders who need actionable signals even from subtle news catalysts.
+SIGNALS_MESSAGE_FALLBACK = """You're generating trading signals for the Apex Sonar Daily Digest. Your audience is crypto traders who need actionable signals even from subtle news catalysts.
 
 Tracked Tokens:
 {token_list}
@@ -163,7 +163,7 @@ Output: **$SOL Solana: BUY** - Core devs aligning on Falcon signatures to future
 
 Output the reformatted signals now, or NO_SIGNALS if nothing extractable."""
 
-DIGEST_MESSAGE = """You're writing for Leviathan News - the edgy, irreverent crypto publication that cuts through the BS. Your audience is crypto natives who want alpha, not corporate fluff.
+DIGEST_MESSAGE = """You're writing for the Apex Sonar Daily Digest - the edgy, irreverent crypto publication that cuts through the BS. Your audience is crypto natives who want alpha, not corporate fluff.
 
 Headlines:
 {headlines}
@@ -186,17 +186,17 @@ Write a crypto analysis in this style:
 - Focus on stories readers can actually see in the top 5
 - NO CITATIONS OR SOURCE REFERENCES - don't use [1], [2], etc.
 
-Channel that Leviathan voice - sharp, contextual, and always adding value beyond the obvious."""
+Keep the voice sharp and contextual, and add value beyond the obvious."""
 
-VIDEO_SCRIPT_INTRO = "GM Fam, and welcome to SQUID Digest."
+VIDEO_SCRIPT_INTRO = "GM Fam, and welcome to the Apex Sonar Daily Digest."
 VIDEO_SCRIPT_OUTRO = "And that's all the news that's fit to ink. Squids, we'll see you on the next tide."
 
-SCRIPT_MESSAGE = f"""You're a crypto-news scriptwriter preparing a teleprompter-ready morning video script for Leviathan News.
+SCRIPT_MESSAGE = f"""You're a crypto-news scriptwriter preparing a teleprompter-ready morning video script for the Apex Sonar Daily Digest.
 
 Top Headlines:
 {{headlines}}
 
-Write a punchy, broadcast-style script in the Leviathan / crvmktcap voice.
+Write a punchy, broadcast-style script in the Apex Sonar / crvmktcap voice.
 
 Requirements:
 1. Open verbatim with: {VIDEO_SCRIPT_INTRO}

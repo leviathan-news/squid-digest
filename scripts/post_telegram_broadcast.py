@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Post a photo+caption digest summary to the Telegram broadcast channel.
 
-Sends the Squid Digest splash image with a compact caption containing
+Sends the digest splash image with a compact caption containing
 the AI blurb, market stats, top story, and links. Runs in send-digest.yml
 after Ghost publish so all URLs are live.
 
@@ -33,7 +33,9 @@ from squid_digest.config import (
     load_meta,
     save_meta,
     DEFAULT_BLURB,
-    SQUID_DIGEST_IMAGE_URL,
+    DIGEST_IMAGE_URL,
+    NEWS_SITE_URL,
+    get_digest_title,
     TELEGRAM_CHANNEL_INVITE,
     truncate_at_word,
 )
@@ -125,8 +127,7 @@ def _build_caption(date: datetime, meta: dict, content: str, digest_url: str) ->
     stats_line = _format_stats_line(stats) if stats else ""
 
     lines = [
-        f'<b>🦑 SQUID DIGEST 📰</b>',
-        f'<i>{date.strftime("%B %d, %Y")}</i>',
+        f'<b>{get_digest_title(date)}</b>',
         '',
         blurb,
     ]
@@ -141,7 +142,7 @@ def _build_caption(date: datetime, meta: dict, content: str, digest_url: str) ->
         if comment and author:
             short_comment = trim_to_sentence(comment)
             if short_comment:
-                profile_url = f"https://leviathannews.xyz/u/{author}/comments"
+                profile_url = f"{NEWS_SITE_URL}/u/{author}/comments"
                 lines.append(
                     f'💬 "{short_comment}" — <a href="{profile_url}">{author}</a>'
                 )
@@ -172,7 +173,7 @@ def _build_caption(date: datetime, meta: dict, content: str, digest_url: str) ->
         # instead of 3 to keep the result comfortably under CAPTION_LIMIT.
         over = len(caption) - CAPTION_LIMIT + 1
         blurb = truncate_at_word(blurb, len(blurb) - over)
-        lines[3] = blurb
+        lines[2] = blurb
         caption = '\n'.join(lines)
 
     return caption
@@ -207,7 +208,7 @@ def main():
     caption = _build_caption(date, meta, content, digest_url)
     print(f"Caption ({len(caption)} / {CAPTION_LIMIT} chars):")
     print(caption)
-    print(f"\nImage: {SQUID_DIGEST_IMAGE_URL}")
+    print(f"\nImage: {DIGEST_IMAGE_URL}")
 
     if args.dry_run:
         print("\n✓ Dry run complete. Remove --dry-run to post.")
@@ -229,7 +230,7 @@ def main():
     print("\nSending photo to broadcast channel...")
     try:
         result = client.send_photo(
-            photo_url=SQUID_DIGEST_IMAGE_URL,
+            photo_url=DIGEST_IMAGE_URL,
             caption=caption,
             chat_id=broadcast_id,
         )

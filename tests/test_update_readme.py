@@ -324,7 +324,9 @@ Some content here.
             date="2025-11-22"
         )
         
-        self.assertIn("Latest News Headlines", section)
+        self.assertIn("Apex Sonar Daily Digest - November 22, 2025", section)
+        self.assertIn("[Archives](https://digest.apexsonar.news)", section)
+        self.assertNotIn("/apex-sonar-daily-digest-", section)
         self.assertIn("First headline", section)
         self.assertIn("Second headline", section)
         self.assertIn("Third headline", section)

@@ -28,11 +28,20 @@ sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
 
 
+@pytest.fixture
+def offline_providers():
+    """The bundle tests supply their own headlines, model output and portfolio."""
+    with patch("digest.DeepSeekChatProvider"), patch("digest.PriceFetcher") as prices, \
+         patch("digest.generate_blurb", return_value="Daily news"):
+        prices.return_value.get_price.return_value = 100.0
+        yield
+
+
 class TestFallbackRetryPath:
     """Integration tests for the fallback retry logic in bundle_writeup."""
 
     @pytest.fixture
-    def temp_workspace(self):
+    def temp_workspace(self, offline_providers):
         """Create temporary workspace with mock data files."""
         with tempfile.TemporaryDirectory() as temp_dir:
             temp_path = Path(temp_dir)
@@ -405,7 +414,7 @@ class TestReformatPassAndSkip:
     """
 
     @pytest.fixture
-    def temp_workspace(self):
+    def temp_workspace(self, offline_providers):
         with tempfile.TemporaryDirectory() as temp_dir:
             temp_path = Path(temp_dir)
             data_dir = temp_path / ".data"
@@ -530,6 +539,11 @@ class TestReformatPassAndSkip:
                 assert meta is not None, "meta.json should be written"
                 assert meta.get("signals_status") == "reformatted", \
                     f"signals_status should be 'reformatted', got {meta.get('signals_status')}"
+                digest_date = datetime.strptime(meta["date"], "%Y-%m-%d")
+                assert meta["title"] == f"Apex Sonar Daily Digest - {digest_date:%B %d, %Y}"
+                markdown = self._read_today_signals(temp_workspace["writeup_dir"])
+                assert markdown.startswith(f"# {meta['title']}\n")
+                assert "https://apexsonar.news/redirect/" in markdown
 
                 # Verify the reformat call was made with user_message set to fallback prose
                 calls = mock_engine._call_log["with_prompt_calls"]

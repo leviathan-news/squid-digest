@@ -1,6 +1,7 @@
 """Tests for post status (published vs draft)."""
 
 import pytest
+from datetime import datetime
 from unittest.mock import Mock, patch, MagicMock
 from pathlib import Path
 import sys
@@ -23,6 +24,7 @@ class MockMarkdown2:
 sys.modules['markdown2'] = MockMarkdown2()
 
 from squid_digest.email.ghost_client import GhostEmailClient
+from squid_digest.config import get_canonical_url, get_digest_title
 
 
 class TestPostStatus:
@@ -72,7 +74,7 @@ class TestPostStatus:
                 assert initial_status == "draft", f"Post should be created as draft, got {initial_status}"
 
                 # send_email_to_members should be called to publish + send email
-                mock_send.assert_called_once_with("test-post-id", "label:subscriber")
+                mock_send.assert_called_once_with("test-post-id", "label:subscriber", newsletter_slug=None)
                 
             finally:
                 Path(temp_path).unlink()
@@ -103,3 +105,31 @@ class TestPostStatus:
             status = post_data['status']
             
             assert status == "draft", f"Default status should be draft, got {status}"
+
+    def test_create_post_sets_canonical_slug_for_workflow_drafts(self):
+        date = datetime(2026, 4, 4)
+        client = GhostEmailClient()
+        with patch.object(client, "_make_request", return_value={"posts": [{"id": "post"}]}) as request:
+            client.create_post(get_digest_title(date), "<p>Draft body</p>", status="draft")
+
+        post = request.call_args.args[2]["posts"][0]
+        assert post["title"] == "Apex Sonar Daily Digest - April 04, 2026"
+        assert get_canonical_url(date) == f"https://digest.apexsonar.news/{post['slug']}/"
+        assert post["slug"] == "apex-sonar-daily-digest-april-04-2026"
+
+    @pytest.mark.parametrize("status", ["draft", "published"])
+    def test_digest_publish_prefers_returned_path_and_preserves_published_slug(self, status, tmp_path):
+        digest_file = tmp_path / "signals_2026-04-04.md"
+        digest_file.write_text("Some digest content.")
+        client = GhostEmailClient()
+        existing = {"posts": [{"status": status, "updated_at": "2026-04-04T00:00:00Z"}]}
+        actual = {"posts": [{"url": "https://digest.leviathannews.xyz/apex-sonar-daily-digest-april-04-2026-2/"}]}
+
+        with patch.object(client, "get_members", return_value=[{"email": "test@example.invalid"}]), \
+             patch.object(client, "_make_request", side_effect=[existing, existing, existing, actual]) as request:
+            assert client.send_digest_email(str(digest_file), existing_post_id="post", newsletter_slug="test-newsletter")
+
+        updated_post = request.call_args_list[1].args[2]["posts"][0]
+        expected_slug = "apex-sonar-daily-digest-april-04-2026" if status == "draft" else None
+        assert updated_post.get("slug") == expected_slug
+        assert client.last_published_url == "https://digest.apexsonar.news/apex-sonar-daily-digest-april-04-2026-2/"

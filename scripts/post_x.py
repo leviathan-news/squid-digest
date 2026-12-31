@@ -31,6 +31,8 @@ except ImportError:
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
 from squid_digest.config import (
+    DIGEST_NAME,
+    get_digest_title,
     get_writeup_file_path,
     resolve_public_digest_url,
     load_meta,
@@ -41,6 +43,7 @@ from squid_digest.x.native import native_text as _native_text
 from squid_digest.x.policy import assignment
 
 NATIVE_DIGEST_ROOT_MAX_CHARS = 25_000
+SOURCE_REPLY_PREFIX = "Read the complete digest and archive: "
 # X accepts only one cashtag in a post. Native digests can legitimately
 # mention many assets, so retain the first for discoverability and render the
 # rest as ordinary prose rather than leaving a provider-specific token limit
@@ -66,8 +69,8 @@ def _limit_native_cashtags(text: str) -> str:
 
 def _build_native_root(date: datetime, content: str, blurb: str) -> str:
     """Build a URL-free long-form root; never silently truncate editorial text."""
-    title = f"\U0001f991 SQUID DIGEST \U0001f4f0 {date.strftime('%B %d, %Y')}"
-    body = _native_text(content)
+    title = get_digest_title(date)
+    body = _native_text(content.removeprefix(f"# {title}\n"))
     if not body:
         raise ValueError('native digest body is empty')
     parts = [title, _native_text(blurb), body]
@@ -97,11 +100,11 @@ def _tracked_digest_url(digest_url: str) -> str:
 
 
 def _build_source_reply(digest_url: str) -> str:
-    return f"Read the complete digest and archive: {_tracked_digest_url(digest_url)}"
+    return f"{SOURCE_REPLY_PREFIX}{_tracked_digest_url(digest_url)}"
 
 
 def _root_search_query(date: datetime, username: str) -> str:
-    return f'from:{username} "SQUID DIGEST" "{date.strftime("%B %d, %Y")}"'
+    return f'from:{username} ("{DIGEST_NAME}" OR "SQUID DIGEST") "{date.strftime("%B %d, %Y")}"'
 
 
 def _format_x_failure(exc: Exception) -> str:
@@ -154,11 +157,11 @@ def main():
         print(f"ERROR: {exc}")
         save_meta(date, {"tweet_status": "FAILED"})
         sys.exit(1)
-    tracked_digest_url = _tracked_digest_url(digest_url)
     source_reply = _build_source_reply(digest_url)
     # Resume the exact payload, even if the source digest or renderer changed.
     root = distribution.get('root_text', root)
     source_reply = distribution.get('reply_text', source_reply)
+    tracked_digest_url = source_reply.removeprefix(SOURCE_REPLY_PREFIX)
     print(f"Native root ({len(root)} chars / {NATIVE_DIGEST_ROOT_MAX_CHARS}):")
     print(root)
     print(f"\nExperiment: {distribution['experiment'] or 'legacy'}; arm: {distribution['arm']}")

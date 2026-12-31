@@ -4,6 +4,7 @@ import re
 import html
 from typing import List
 import markdown2
+from squid_digest.config import NEWS_SITE_URL
 
 
 def truncate_html_safely(html_content: str, max_length: int) -> str:
@@ -182,7 +183,7 @@ def _convert_tables_to_lists(html_content: str) -> str:
                 username = html.unescape(comment_match.group(2))
                 comment_text_clean = re.sub(r'<[^>]+>', '', comment_text)
                 # Wrap @username in <a> tag to prevent Telegram from auto-linking as a Telegram mention
-                profile_url = f"https://leviathannews.xyz/u/{username}/comments"
+                profile_url = f"{NEWS_SITE_URL}/u/{username}/comments"
                 comment_html = f'<blockquote>💬 <i>{comment_text_clean}</i> — <a href="{profile_url}">@{username}</a></blockquote>'
             else:
                 # Comment without byline (anonymous author)
@@ -291,7 +292,7 @@ def _convert_tables_to_lists(html_content: str) -> str:
             # This prevents issues with nested <i> tags or other HTML
             comment_text_clean = re.sub(r'<[^>]+>', '', comment_text)
             # Wrap @username in <a> tag to prevent Telegram from auto-linking as a Telegram mention
-            profile_url = f"https://leviathannews.xyz/u/{username}/comments"
+            profile_url = f"{NEWS_SITE_URL}/u/{username}/comments"
             comment_html = f'<blockquote>💬 <i>{comment_text_clean}</i> — <a href="{profile_url}">@{username}</a></blockquote>'
         else:
             # Comment without byline (anonymous author)

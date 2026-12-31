@@ -28,10 +28,10 @@ from squid_digest.email.templates import public_digest_template
 
 
 class TestEmailSubjectAndH1:
-    """Test that email subject line and H1 use squid emoji and correct format."""
+    """Test that the Ghost subject line and email H1 use the public title."""
     
     def test_send_digest_email_subject_line(self):
-        """Test that send_digest_email uses squid emoji and 'Leviathan News Daily Digest'."""
+        """Test that the Ghost title includes the Apex Sonar brand and date."""
         with patch('squid_digest.email.ghost_client.GhostEmailClient._make_request') as mock_request, \
              patch('squid_digest.email.ghost_client.GhostEmailClient.get_members') as mock_members, \
              patch('squid_digest.email.ghost_client.GhostEmailClient.send_email_to_members') as mock_send:
@@ -45,7 +45,7 @@ class TestEmailSubjectAndH1:
             
             # Create a temporary digest file
             import tempfile
-            with tempfile.NamedTemporaryFile(mode='w', suffix='.md', delete=False) as f:
+            with tempfile.NamedTemporaryFile(mode='w', suffix='_2025-01-15.md', delete=False) as f:
                 f.write("# Test Digest\n\nSome content")
                 temp_path = f.name
             
@@ -75,8 +75,7 @@ class TestEmailSubjectAndH1:
                 status = post_data['status']
                 
                 # Verify title format (via shared get_digest_title helper)
-                assert "🦑" in title, "Subject should contain squid emoji"
-                assert "Leviathan News Daily Digest" in title, "Subject should contain 'Leviathan News Daily Digest'"
+                assert title == "Apex Sonar Daily Digest - January 15, 2025"
 
                 # Post is created as draft first, then published via send_email_to_members
                 assert status == "draft", f"Post should be created as draft, got {status}"
@@ -85,23 +84,19 @@ class TestEmailSubjectAndH1:
                 Path(temp_path).unlink()
     
     def test_public_digest_template_h1(self):
-        """Test that public_digest_template uses squid emoji and correct H1."""
+        """Test that the public template includes the full title."""
         content = "<p>Test content</p>"
         date = "January 15, 2025"
         
         html = public_digest_template(content, date)
         
-        # Check that the visible title H1 (first H1) contains squid emoji and correct text
-        # Extract the first H1 tag content
         import re
         h1_matches = re.findall(r'<h1[^>]*>(.*?)</h1>', html, re.DOTALL)
         assert len(h1_matches) > 0, "Should contain at least one h1 tag"
         
         # The first H1 should be the visible post title
         first_h1 = h1_matches[0].strip()
-        assert "🦑" in first_h1, "First H1 should contain squid emoji"
-        assert "Leviathan News Daily Digest" in first_h1, "First H1 should contain 'Leviathan News Daily Digest'"
-        assert "Crypto Trading Signals" not in first_h1, "First H1 should NOT contain old 'Crypto Trading Signals'"
+        assert first_h1 == "Apex Sonar Daily Digest - January 15, 2025"
         
         # Verify there are h1 tags
         assert '<h1' in html and '</h1>' in html, "Should contain h1 tag"
@@ -141,8 +136,7 @@ class TestHTMLBlockquoteFormatting:
         assert '— @username' not in formatted, "Should not have em dash before username"
         
         # Should have correct username link (to /articles, not /comments)
-        assert 'leviathannews.xyz/u/username/articles' in formatted, "Username should link to /articles"
-        assert 'leviathannews.xyz/user/username/comments' not in formatted, "Should not link to /comments"
+        assert 'https://apexsonar.news/u/username/articles' in formatted
         
         # Should have smaller font size
         assert 'font-size: 14px' in formatted, "Blockquote should have font-size: 14px"

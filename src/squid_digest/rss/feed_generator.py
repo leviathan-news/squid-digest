@@ -5,6 +5,7 @@ from pathlib import Path
 from typing import List, Optional
 import re
 from feedgen.feed import FeedGenerator
+from squid_digest.config import DIGEST_NAME, DIGEST_SITE_URL
 from .digest_scanner import DigestFile
 
 
@@ -34,9 +35,9 @@ class RSSFeedGenerator:
         self,
         digests: List[DigestFile],
         output_path: Path,
-        feed_title: str = "Squid Digest - Crypto Trading Signals",
-        feed_description: str = "AI-powered daily crypto trading signals from Leviathan News",
-        feed_author: str = "Squid Digest",
+        feed_title: str = DIGEST_NAME,
+        feed_description: str = "AI-powered daily crypto trading signals from Apex Sonar",
+        feed_author: str = "Apex Sonar",
         feed_link: Optional[str] = None
     ) -> int:
         """
@@ -48,7 +49,7 @@ class RSSFeedGenerator:
             feed_title: RSS channel title
             feed_description: RSS channel description
             feed_author: RSS channel author
-            feed_link: RSS channel link (defaults to base_url/feed.xml)
+            feed_link: RSS channel link (defaults to the public digest site)
 
         Returns:
             Number of items added to feed
@@ -60,7 +61,7 @@ class RSSFeedGenerator:
         fg = FeedGenerator()
         fg.id(self.base_url)
         fg.title(feed_title)
-        fg.link(href=feed_link or f"{self.base_url}/feed.xml", rel='alternate')
+        fg.link(href=feed_link or DIGEST_SITE_URL, rel='alternate')
         fg.description(feed_description)
         fg.language('en-US')
         fg.author({'name': feed_author, 'email': 'squid@leviathannews.xyz'})
@@ -133,7 +134,7 @@ class RSSFeedGenerator:
         fe.category(term='ai-analysis')
 
         # Add author
-        fe.author({'name': 'Squid Digest', 'email': 'squid@leviathannews.xyz'})
+        fe.author({'name': 'Apex Sonar', 'email': 'squid@leviathannews.xyz'})
 
         return fe
 
@@ -223,4 +224,4 @@ class RSSFeedGenerator:
         if summary_parts:
             return " | ".join(summary_parts)
         else:
-            return "Daily crypto trading signals powered by AI analysis of Leviathan News"
+            return "Daily crypto trading signals powered by AI analysis of Apex Sonar"

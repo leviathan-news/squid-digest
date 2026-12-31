@@ -75,8 +75,8 @@ def test_generate_video_script_writes_wrapped_markdown(temp_workspace):
 
     content = expected_path.read_text()
     assert content.startswith(
-        "# 🎙️ SQUID Digest — Video Script — April 29, 2026\n"
-        "> Draft — read time ≈ 1 min\n\n"
+        "# Apex Sonar Daily Digest - April 29, 2026\n"
+        "> Video script draft — read time ≈ 1 min\n\n"
     )
     assert digest.VIDEO_SCRIPT_INTRO in content
     assert digest.VIDEO_SCRIPT_OUTRO in content

@@ -2,6 +2,7 @@ import os
 from typing import Dict, Any
 from pathlib import Path
 from datetime import datetime
+from urllib.parse import urlsplit, urlunsplit
 
 # Base LLM configuration
 LLM_CHAT_PROVIDER = os.getenv("LLM_CHAT_PROVIDER", "deepseek")
@@ -100,26 +101,36 @@ LLM_CHAT_CONFIG = get_llm_config()
 # --- Distribution URL helpers (single source of truth) ---
 
 TELEGRAM_CHANNEL_INVITE = "https://t.me/+8A2-Ypry6ytjYTYx"
-DEFAULT_BLURB = "Daily crypto trading signals from Leviathan News"
-SQUID_DIGEST_IMAGE_URL = "https://digest.leviathannews.xyz/content/images/2025/09/Digest-2.jpg"
+NEWS_SITE_URL = "https://apexsonar.news"
+DIGEST_SITE_URL = "https://digest.apexsonar.news"
+DIGEST_NAME = "Apex Sonar Daily Digest"
+DIGEST_IMAGE_URL = f"{NEWS_SITE_URL}/assets/story.png"
+DEFAULT_BLURB = "Daily crypto trading signals from Apex Sonar"
 
 
-def get_digest_title(date: datetime) -> str:
-    """Shared title for Ghost posts — used by draft creation, publish, and updates."""
-    return f"\U0001f991 Leviathan News Daily Digest - {date.strftime('%B %d, %Y')}"
+def get_digest_title(date: datetime | str) -> str:
+    """Return the reader-facing title for a date or its formatted display string."""
+    date_label = date if isinstance(date, str) else date.strftime("%B %d, %Y")
+    return f"{DIGEST_NAME} - {date_label}"
+
+
+def get_digest_slug(date: datetime) -> str:
+    """Return the slug assigned when creating or updating a Ghost draft."""
+    return f"apex-sonar-daily-digest-{date.strftime('%B').lower()}-{date.day:02d}-{date.year}"
 
 
 def get_canonical_url(date: datetime) -> str:
-    """Generate deterministic canonical URL for digest on Ghost CMS.
+    """Predict the canonical digest URL using the slug sent to Ghost."""
+    return f"{DIGEST_SITE_URL}/{get_digest_slug(date)}/"
 
-    This is a best-guess based on the slug pattern Ghost uses.
-    Prefer ``resolve_digest_url()`` which checks the meta JSON for
-    the actual published Ghost URL first.
-    """
-    month = date.strftime("%B").lower()
-    day = date.day
-    year = date.year
-    return f"https://digest.leviathannews.xyz/leviathan-news-daily-digest-{month}-{day}-{year}/"
+
+def get_public_ghost_url(url: str) -> str:
+    """Map the former public Ghost host to the current site, keeping the actual path."""
+    parsed = urlsplit(url)
+    if parsed.hostname == "digest.leviathannews.xyz":
+        site = urlsplit(DIGEST_SITE_URL)
+        return urlunsplit(parsed._replace(scheme=site.scheme, netloc=site.netloc))
+    return url
 
 
 def get_github_url(date: datetime) -> str:
@@ -181,9 +192,10 @@ def resolve_digest_url(date: datetime) -> str:
     For public distribution (𝕏, broadcast), use ``resolve_public_digest_url()``.
     """
     meta = load_meta(date)
+    if meta.get("published_ghost_url"):
+        return get_public_ghost_url(meta["published_ghost_url"])
     return (
-        meta.get("published_ghost_url")
-        or meta.get("draft_ghost_url")
+        meta.get("draft_ghost_url")
         or meta.get("ghost_url")  # legacy key
         or get_canonical_url(date)
     )
@@ -196,7 +208,7 @@ def resolve_public_digest_url(date: datetime) -> str:
     Falls back to the deterministic canonical URL.
     """
     meta = load_meta(date)
-    return meta.get("published_ghost_url") or get_canonical_url(date)
+    return get_public_ghost_url(meta.get("published_ghost_url") or get_canonical_url(date))
 
 
 def truncate_at_word(text: str, limit: int) -> str:
