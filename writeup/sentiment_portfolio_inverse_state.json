@@ -1,5 +1,5 @@
 {
-  "cash": -1135.0059038027084,
+  "cash": -1347.2199689263516,
   "positions": {
     "POL": {
       "symbol": "POL",
@@ -190,14 +190,6 @@
       "token_name": "BNB",
       "quantity": -0.5259939072233631,
       "entry_price": 457.94437772749825,
-      "entry_date": "2026-12-24T19:32:28.369361",
-      "entry_signal": "SENTIMENT_SHORT"
-    },
-    "SOL": {
-      "symbol": "SOL",
-      "token_name": "Solana",
-      "quantity": -3.502110176474565,
-      "entry_price": 59.77539071982312,
       "entry_date": "2026-12-24T19:32:28.369361",
       "entry_signal": "SENTIMENT_SHORT"
     },
@@ -3714,6 +3706,18 @@
       "signal_type": "SENTIMENT_SHORT",
       "pnl": null,
       "entry_price": null
+    },
+    {
+      "date": "2027-01-01T20:53:01.046765",
+      "symbol": "SOL",
+      "token_name": "Solana",
+      "action": "COVER",
+      "quantity": 3.502110176474565,
+      "price": 60.59605621467643,
+      "value": 212.2140651236431,
+      "signal_type": "SENTIMENT_FLIP",
+      "pnl": -2.8740609810072897,
+      "entry_price": 59.77539071982312
     }
   ],
   "daily_values": [
@@ -5008,6 +5012,10 @@
     [
       "2026-12-31T20:33:05.530666",
       2548.8351397420333
+    ],
+    [
+      "2027-01-01T20:53:01.046765",
+      2519.7741277840614
     ]
   ]
 }
