@@ -11,16 +11,16 @@ AI-powered daily digest generator that pulls top headlines from Leviathan News, 
 ## 📊 Latest News Headlines (December 31, 2025)
 
 ### 🔥 Top Headlines
-- **Ethereum researcher urges Tornado Cash, RAILGUN and Privacy Pools users to evacuate over BN254 concerns** [𝕏/@drakefjustin](https://leviathannews.xyz/redirect/355311?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Fake passport, $1.2B in Bitcoin: 25-year-old North Korean busted running scam empire
-Tong Kang Ryok allegedly ran five scam groups targeting Americans and Canadians, moving 12,889 BTC in 1,154 transfers. Police seized $768K and two cars.** [https://www.reuters.com/world/asia-pacific/cambodia-detains-north-korean-12-billion-cryptocurrency-fraud-charges-2026-12-31/](https://leviathannews.xyz/redirect/355252?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **India names CoinSwitch in $5 billion probe into crypto foreign exchange and stablecoin purchases** [Coindesk](https://leviathannews.xyz/redirect/355287?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **North Korean man held in Cambodia over $1.21 billion crypto fraud and money laundering charges** [𝕏/@TheBlockCo](https://leviathannews.xyz/redirect/355229?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
-- **Iran grants central bank sole oversight of crypto trading, requires licenses for all exchanges** [𝕏/@WuBlockchain](https://leviathannews.xyz/redirect/355231?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Ethereum plans to phase out legacy 0x00 validator credentials across two upgrades, warning of locked ETH for operators who fail to migrate** [blog.ethereum.org](https://leviathannews.xyz/redirect/355665?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Leviathan News evolves into Apex Sonar: same team, new name, new home at apexsonar.news** [digest.apexsonar.news](https://leviathannews.xyz/redirect/355500?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Hackers' AI agents trapped in an endless fake maze, burning their own API bills
+Open-source tool Trapman fakes a 48,384-server company network. In one test, an AI attacker went 24 layers deep, sending 146K requests to fake machines.** [𝕏/@banxing_Nox](https://leviathannews.xyz/redirect/355661?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **Crypto investor says Baseline Markets wind-down erased 99% of his crypto capital, leaving €779 and €162,199 in debt** [𝕏/@CadmusBenedict](https://leviathannews.xyz/redirect/355601?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
+- **ZachXBT says Relay Protocol appears to be exploited, marking what he calls the first of many exploits in 2027** [𝕏/@Xeer](https://leviathannews.xyz/redirect/355589?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true)
 
 ### 📈 Portfolio Performance
-**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2026/12/31/signals_2026-12-31.md)
-**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2026/12/31/signals_2026-12-31.md)
+**Buy Strategy:** $10,782.62 (+7.83%) | [Full Analysis →](writeup/2027/01/01/signals_2027-01-01.md)
+**Sell Strategy:** $7,439.99 (-25.60%) | [Full Analysis →](writeup/2027/01/01/signals_2027-01-01.md)
 
 **GitHub:** 12-31-25 | [Archives](writeup/)
 **digest.leviathannews.xyz:** 12-31-25 | [Archives](https://digest.leviathannews.xyz)
