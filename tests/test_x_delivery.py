@@ -63,6 +63,24 @@ def test_linked_arm_posts_full_root_and_one_reply(delivery):
     assert config.load_meta(date)['x_distribution']['estimated_delivery_mdollars'] == 215
 
 
+def test_legacy_reply_recovery_searches_the_stored_url(delivery):
+    setup, client = delivery
+    date = setup('linked_reply')
+    legacy_url = "https://digest.leviathannews.xyz/legacy-digest/?utm_source=x"
+    distribution = assignment(date.date(), {})
+    distribution['reply_text'] = f"Read the complete digest and archive: {legacy_url}"
+    config.save_meta(date, {'tweet_id': 'legacy-root', 'x_distribution': distribution})
+    client.search_recent.return_value = [
+        {'id': 'legacy-reply', 'referenced_tweets': [{'type': 'replied_to', 'id': 'legacy-root'}]},
+    ]
+
+    post_x.main()
+
+    assert f'url:"{legacy_url}"' in client.search_recent.call_args.args[0]
+    assert config.load_meta(date)['tweet_reply_id'] == 'legacy-reply'
+    client.post_tweet.assert_not_called()
+
+
 def test_ambiguous_create_is_never_blindly_replayed_even_with_force(delivery, monkeypatch):
     setup, client = delivery
     date = setup('no_link')

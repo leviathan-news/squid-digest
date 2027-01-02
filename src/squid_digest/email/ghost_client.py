@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import List, Optional, Dict, Any
 import httpx
 import markdown2
+from squid_digest.config import DIGEST_NAME, NEWS_SITE_URL, get_digest_slug, get_digest_title, get_public_ghost_url
 from .templates import admin_notification_template, public_digest_template, edit_notification_template
 
 
@@ -39,7 +40,7 @@ class GhostEmailClient:
         
         # Email configuration
         self.from_email = os.getenv("GHOST_FROM_EMAIL", "noreply@ghost.local")
-        self.from_name = os.getenv("GHOST_FROM_NAME", "Squid Digest")
+        self.from_name = os.getenv("GHOST_FROM_NAME", DIGEST_NAME)
         
     def _get_headers(self) -> dict:
         """Get headers for Ghost API requests with proper JWT token."""
@@ -224,7 +225,10 @@ class GhostEmailClient:
         response = self._make_request("PUT", f"members/{member_id}", member_data)
         return response.get("members", [{}])[0]
     
-    def create_post(self, title: str, html_content: str, status: str = "draft", send_email: bool = False) -> Dict[str, Any]:
+    def create_post(
+        self, title: str, html_content: str, status: str = "draft", send_email: bool = False,
+        *, slug: str | None = None,
+    ) -> Dict[str, Any]:
         """Create a post in Ghost using mobiledoc format.
         
         Args:
@@ -232,6 +236,7 @@ class GhostEmailClient:
             html_content: HTML content
             status: Post status (draft, published)
             send_email: If True and status is published, send email to subscribers
+            slug: Explicit slug for a daily digest
             
         Returns:
             Created post object
@@ -247,6 +252,15 @@ class GhostEmailClient:
                 "tags": ["digest", "automated"]  # Add tags for organization
             }]
         }
+        if slug is None and title.startswith(f"{DIGEST_NAME} - "):
+            try:
+                digest_date = dt.strptime(title.removeprefix(f"{DIGEST_NAME} - "), "%B %d, %Y")
+            except ValueError:
+                pass
+            else:
+                slug = get_digest_slug(digest_date)
+        if slug:
+            post_data["posts"][0]["slug"] = slug
         
         # If sending email, add email settings
         if send_email and status == "published":
@@ -419,8 +433,7 @@ class GhostEmailClient:
         """
         import re
         
-        # Remove ALL H1 tags (the redundant "Crypto Trading Signals" header from markdown, and any "Trading Signals - Leviathan News Edition" headers)
-        # This is handled by the email template, so we don't need them in the content
+        # The email template supplies the title.
         html_content = re.sub(
             r'<h1[^>]*>.*?</h1>\s*',
             '',
@@ -428,7 +441,7 @@ class GhostEmailClient:
             flags=re.DOTALL
         )
         
-        # Remove any duplicate "Leviathan News Daily Digest" text that might appear in the body
+        # Older digests can include a second title without an H1.
         html_content = re.sub(
             r'🦑\s*Leviathan News Daily Digest[^<]*',
             '',
@@ -616,7 +629,7 @@ class GhostEmailClient:
                 comment_html = f'''
                     <blockquote style="margin: 8px 0 0 0; padding: 8px 10px; background: #f8f9fa; border-left: 3px solid #FF6B35; font-style: italic; color: #555; font-size: 14px;">
                         {comment}
-                        <br><small style="color: #666;"><a href="https://leviathannews.xyz/u/{username}/articles" style="color: #021f53; text-decoration: none;">@{username}</a></small>
+                        <br><small style="color: #666;"><a href="{NEWS_SITE_URL}/u/{username}/articles" style="color: #021f53; text-decoration: none;">@{username}</a></small>
                     </blockquote>
                 '''
             
@@ -689,7 +702,7 @@ class GhostEmailClient:
                 comment_html = f'''
                     <blockquote style="margin: 8px 0 0 0; padding: 8px 10px; background: #f8f9fa; border-left: 3px solid #021f53; font-style: italic; color: #555; font-size: 14px;">
                         {comment}
-                        <br><small style="color: #666;"><a href="https://leviathannews.xyz/u/{username}/articles" style="color: #021f53; text-decoration: none;">@{username}</a></small>
+                        <br><small style="color: #666;"><a href="{NEWS_SITE_URL}/u/{username}/articles" style="color: #021f53; text-decoration: none;">@{username}</a></small>
                     </blockquote>
                 '''
             
@@ -797,7 +810,7 @@ class GhostEmailClient:
                     comment_html = f'''
                         <blockquote style="margin: 15px 0 0 0; padding: 10px 15px; background: #f8f9fa; border-left: 3px solid #021f53; font-style: italic; color: #555; font-size: 14px;">
                             {comment}
-                            <br><small style="color: #666;"><a href="https://leviathannews.xyz/u/{username}/articles" style="color: #021f53; text-decoration: none;">@{username}</a></small>
+                            <br><small style="color: #666;"><a href="{NEWS_SITE_URL}/u/{username}/articles" style="color: #021f53; text-decoration: none;">@{username}</a></small>
                         </blockquote>
                     '''
                 
@@ -902,7 +915,7 @@ class GhostEmailClient:
             
             # Create link if we have canonical_tag
             if canonical_tag:
-                link = f"https://leviathannews.xyz/t/{canonical_tag}/{symbol}?utm_medium=digest&utm_source=digest&utm_campaign=trading_signals"
+                link = f"{NEWS_SITE_URL}/t/{canonical_tag}/{symbol}?utm_medium=digest&utm_source=digest&utm_campaign=trading_signals"
                 symbol_link = f'<a href="{link}" style="color: #021f53; text-decoration: none;">${symbol}</a>'
             else:
                 symbol_link = f'${symbol}'
@@ -1068,34 +1081,34 @@ class GhostEmailClient:
         # Generate full email HTML
         html_content = public_digest_template(html_digest_content, date_str)
 
-        # Generate title using shared helper
-        from squid_digest.config import get_digest_title
         title = get_digest_title(parsed_date)
+        slug = get_digest_slug(parsed_date)
 
         if existing_post_id:
             # Update the existing draft with final content before publishing
             try:
-                existing = self._make_request("GET", f"posts/{existing_post_id}/")
-                updated_at = existing.get("posts", [{}])[0].get("updated_at")
+                existing = self._make_request("GET", f"posts/{existing_post_id}/").get("posts", [{}])[0]
                 mobiledoc = self._html_to_mobiledoc(html_content)
                 update_data = {
                     "posts": [{
                         "id": existing_post_id,
                         "title": title,
                         "mobiledoc": mobiledoc,
-                        "updated_at": updated_at,
+                        "updated_at": existing.get("updated_at"),
                     }]
                 }
+                if existing.get("status", "draft") == "draft":
+                    update_data["posts"][0]["slug"] = slug
                 self._make_request("PUT", f"posts/{existing_post_id}/", update_data)
                 post_id = existing_post_id
                 print(f"✓ Updated existing draft: {post_id}")
             except Exception as e:
                 print(f"⚠ Could not update existing draft ({e}), creating new post")
-                post = self.create_post(title, html_content, status="draft", send_email=False)
+                post = self.create_post(title, html_content, status="draft", slug=slug)
                 post_id = post["id"]
                 print(f"✓ New draft post created: {post_id}")
         else:
-            post = self.create_post(title, html_content, status="draft", send_email=False)
+            post = self.create_post(title, html_content, status="draft", slug=slug)
             post_id = post["id"]
             print(f"✓ Draft post created: {post_id}")
 
@@ -1103,7 +1116,10 @@ class GhostEmailClient:
         self.last_published_url = None
 
         # Publish with newsletter parameters to trigger email sending
-        return self.send_email_to_members(post_id, "label:subscriber", newsletter_slug=newsletter_slug)
+        published = self.send_email_to_members(post_id, "label:subscriber", newsletter_slug=newsletter_slug)
+        if published and self.last_published_url:
+            self.last_published_url = get_public_ghost_url(self.last_published_url)
+        return published
     
     def send_test_email_to_admins(self, digest_path: str) -> bool:
         """Send test email with actual digest content to admins for review.
@@ -1159,7 +1175,7 @@ class GhostEmailClient:
         html_content = self._test_digest_template(html_digest_content, date_str)
         
         # Generate title with test prefix
-        title = f"🧪 TEST: Leviathan News Daily Digest - {date_str}"
+        title = f"🧪 TEST: {get_digest_title(date_str)}"
         
         # Create post in Ghost
         post = self.create_post(title, html_content, status="draft")
@@ -1181,9 +1197,8 @@ class GhostEmailClient:
                             </div>
                             
                             <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 8px; text-align: center; margin-bottom: 20px;">
-                                <h1 style="margin: 0; font-size: 28px;">📊 Crypto Trading Signals</h1>
-                                <p style="margin: 10px 0 0 0; opacity: 0.9; font-size: 18px;">{date}</p>
-                                <p style="margin: 10px 0 0 0; opacity: 0.8;">Squid Digest - AI-powered insights for crypto natives</p>
+                                <h1 style="margin: 0; font-size: 28px;">{get_digest_title(date)}</h1>
+                                <p style="margin: 10px 0 0 0; opacity: 0.8;">AI-powered insights for crypto natives</p>
                             </div>
                             
                             <div style="background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px;">
@@ -1193,8 +1208,7 @@ class GhostEmailClient:
                             </div>
                             
                             <div style="text-align: center; color: #666; font-size: 14px;">
-                                <p>Generated by Squid Digest - AI-powered trading signals for crypto natives</p>
-                                <p>Powered by Leviathan News & DeepSeek</p>
+                                <p>Powered by Apex Sonar &amp; DeepSeek</p>
                             </div>
                         </div>
                     </td>

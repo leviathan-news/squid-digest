@@ -253,7 +253,7 @@ class TestDigestGeneration(unittest.TestCase):
                         # Verify file content
                         signals_file = signals_files[0]
                         content = signals_file.read_text()
-                        self.assertIn("Crypto Trading Signals", content)
+                        self.assertIn("Apex Sonar Daily Digest", content)
                         self.assertIn("## 🎯 Trading Signals", content)
                         self.assertIn("## 📈 Sentiment Portfolio", content)
                         self.assertIn("🟢 Bitcoin", content)

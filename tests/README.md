@@ -96,9 +96,9 @@ The pre-commit hooks will:
 The tests verify:
 
 ### Email Functionality
-1. ✅ Email subject line uses squid emoji (🦑) and "Leviathan News Daily Digest"
-2. ✅ H1 in email template uses squid emoji and correct text
-3. ✅ Posts are created with `status="published"` (not draft) when sending digest email
+1. ✅ Email subject line uses "Apex Sonar Daily Digest" and the issue date
+2. ✅ The email H1 matches the dated title
+3. ✅ The sender creates a draft first and publishes it in a separate step
 4. ✅ Blockquotes don't have quotes around comment text
 5. ✅ Blockquotes don't have em dashes before username
 6. ✅ Username links point to `/articles` (not `/comments`)

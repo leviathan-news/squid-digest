@@ -3,6 +3,7 @@
 Update Ghost draft with corrected content from signals markdown file.
 """
 import sys
+from datetime import datetime
 from pathlib import Path
 from dotenv import load_dotenv
 
@@ -14,6 +15,7 @@ project_root = Path(__file__).parent.parent
 sys.path.insert(0, str(project_root / "src"))
 
 from squid_digest.email import GhostEmailClient
+from squid_digest.config import get_digest_slug, get_digest_title
 
 def update_ghost_draft(signals_file: str, post_id: str = None):
     """Update or create Ghost draft from signals markdown file.
@@ -42,10 +44,10 @@ def update_ghost_draft(signals_file: str, post_id: str = None):
     html_content = client.format_digest_html(content)
     
     # Extract date from filename and use shared title
-    from squid_digest.config import get_digest_title
     date_str = signals_path.stem.split("_")[-1]  # e.g., "2025-12-06"
-    from datetime import datetime
-    title = get_digest_title(datetime.strptime(date_str, "%Y-%m-%d"))
+    digest_date = datetime.strptime(date_str, "%Y-%m-%d")
+    title = get_digest_title(digest_date)
+    slug = get_digest_slug(digest_date)
     
     # Update existing post or create new one
     if post_id:
@@ -70,6 +72,8 @@ def update_ghost_draft(signals_file: str, post_id: str = None):
                         "updated_at": updated_at
                     }]
                 }
+                if existing_post_data.get("status", "draft") == "draft":
+                    post_data["posts"][0]["slug"] = slug
                 
                 response = client._make_request("PUT", f"posts/{post_id}/", post_data)
                 updated_post = response.get("posts", [{}])[0]
@@ -83,7 +87,7 @@ def update_ghost_draft(signals_file: str, post_id: str = None):
     else:
         # Create new draft
         try:
-            post = client.create_post(title, html_content, status="draft")
+            post = client.create_post(title, html_content, status="draft", slug=slug)
             print(f"✓ Created new Ghost draft: {post.get('id', 'unknown')}")
             print(f"  URL: {client.ghost_url}/#/editor/post/{post.get('id', 'unknown')}")
             return True

@@ -136,16 +136,13 @@ def derive_post_fields(digest: dict) -> dict:
     date: datetime = digest["date"]
     meta: dict = digest["meta"]
 
-    # Title: prefer meta title (the old naming is fine for archive), else use shared helper
-    from squid_digest.config import get_digest_title
-    title = meta.get("title") or get_digest_title(date)
+    from squid_digest.config import get_digest_slug, get_digest_title
+    title = meta.get("title") or f"🦑 Leviathan News Daily Digest - {date.strftime('%B %d, %Y')}"
 
     # Slug: parse from published URL if available, else synthesise from date
-    published_url = meta.get("published_ghost_url", "")
-    if published_url:
-        slug = _extract_slug_from_url(published_url) or _slugify_date(date)
-    else:
-        slug = _slugify_date(date)
+    published_url = meta.get("published_ghost_url") or ""
+    fallback_slug = get_digest_slug(date) if title == get_digest_title(date) else _slugify_date(date)
+    slug = _extract_slug_from_url(published_url) or fallback_slug
 
     # published_at: ISO-8601 UTC noon (Ghost requires timezone)
     published_at = date.strftime("%Y-%m-%dT12:00:00.000Z")

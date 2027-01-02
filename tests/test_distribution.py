@@ -26,7 +26,7 @@ class TestBuildNativeDigestRoot:
 
     def test_contains_branding_and_full_content(self):
         root = self._build()
-        assert "SQUID DIGEST" in root
+        assert root.startswith("Apex Sonar Daily Digest - March 27, 2026\n")
         assert "Market Snapshot" in root
         assert "Full native digest analysis follows." in root
 
@@ -35,13 +35,39 @@ class TestBuildNativeDigestRoot:
         assert 'https://' not in root
         assert 'Bitcoin' in root
 
+    def test_root_renders_the_current_title_once(self):
+        title = "Apex Sonar Daily Digest - March 27, 2026"
+        root = self._build(stats_content=f"# {title}\n\n## Market Snapshot\n\nMarket update.")
+        assert root.count(title) == 1
+
     def test_source_reply_carries_the_canonical_url_with_attribution(self):
         from post_x import _build_source_reply
+        from squid_digest.config import get_canonical_url
 
-        reply = _build_source_reply('https://digest.leviathannews.xyz/example/')
+        reply = _build_source_reply(get_canonical_url(datetime(2026, 3, 7)))
         assert reply.startswith('Read the complete digest and archive: ')
+        assert 'https://digest.apexsonar.news/apex-sonar-daily-digest-march-07-2026/' in reply
         assert 'utm_source=x' in reply
         assert 'utm_campaign=squid_digest' in reply
+
+    def test_public_url_uses_published_metadata_and_never_uses_a_draft(self, monkeypatch):
+        from squid_digest import config
+
+        date = datetime(2026, 3, 7)
+        draft_url = "https://digest.leviathannews.xyz/p/preview/"
+        archived_url = "https://digest.leviathannews.xyz/leviathan-news-daily-digest-march-07-2026/"
+        assert config.DIGEST_IMAGE_URL == "https://apexsonar.news/assets/story.png"
+        monkeypatch.setattr(config, "load_meta", lambda _: {"draft_ghost_url": draft_url})
+        assert config.resolve_digest_url(date) == draft_url
+        assert config.resolve_public_digest_url(date) == config.get_canonical_url(date)
+        monkeypatch.setattr(config, "load_meta", lambda _: {"published_ghost_url": archived_url})
+        assert config.resolve_public_digest_url(date) == archived_url.replace(
+            "digest.leviathannews.xyz", "digest.apexsonar.news"
+        )
+        assert config.load_meta(date)["published_ghost_url"] == archived_url
+        assert config.resolve_digest_url(date) == config.resolve_public_digest_url(date)
+        external = "https://example.org/archive?via=digest.leviathannews.xyz#news"
+        assert config.get_public_ghost_url(external) == external
 
     def test_oversized_digest_fails_instead_of_truncating_editorial_content(self):
         from post_x import NATIVE_DIGEST_ROOT_MAX_CHARS
@@ -141,7 +167,7 @@ class TestBroadcastCaption:
 
     def test_contains_branding(self):
         caption, _ = self._build()
-        assert "SQUID DIGEST" in caption
+        assert caption.startswith("<b>Apex Sonar Daily Digest - ")
 
     def test_contains_blurb(self):
         caption, _ = self._build()
@@ -171,7 +197,7 @@ class TestBroadcastCaption:
     def test_empty_meta_still_builds(self):
         caption, limit = self._build(meta={})
         assert len(caption) <= limit
-        assert "SQUID DIGEST" in caption
+        assert caption.startswith("<b>Apex Sonar Daily Digest - ")
 
     def test_overlong_blurb_trimmed_at_word_boundary(self):
         """When the blurb alone forces the last-resort trim branch, the
@@ -192,7 +218,7 @@ class TestBroadcastCaption:
         caption, limit = self._build(meta=meta)
         assert len(caption) <= limit
 
-        blurb_line = caption.split("\n")[3]
+        blurb_line = caption.split("\n")[2]
         assert blurb_line.endswith("…")
         body = blurb_line[:-1]
         assert blurb_text.startswith(body)
@@ -226,7 +252,7 @@ class TestAgentsChatCaption:
 
     def test_contains_branding(self):
         caption, _ = self._build()
-        assert "SQUID DIGEST" in caption
+        assert caption.startswith("<b>Apex Sonar Daily Digest - ")
 
     def test_contains_blurb(self):
         caption, _ = self._build()
@@ -256,7 +282,7 @@ class TestAgentsChatCaption:
     def test_empty_meta_still_builds(self):
         caption, limit = self._build(meta={})
         assert len(caption) <= limit
-        assert "SQUID DIGEST" in caption
+        assert caption.startswith("<b>Apex Sonar Daily Digest - ")
 
     def test_contains_market_stats(self):
         caption, _ = self._build()
@@ -282,7 +308,7 @@ class TestAgentsChatCaption:
         caption, limit = self._build(meta=meta)
         assert len(caption) <= limit
 
-        blurb_line = caption.split("\n")[3]
+        blurb_line = caption.split("\n")[2]
         assert blurb_line.endswith("…")
         body = blurb_line[:-1]
         assert blurb_text.startswith(body)
@@ -409,7 +435,7 @@ class TestBroadcastCaptionQuote:
             "top_story_author": "Benthic",
         }
         caption, _ = self._build(meta)
-        assert 'href="https://leviathannews.xyz/u/Benthic/comments"' in caption
+        assert 'href="https://apexsonar.news/u/Benthic/comments"' in caption
 
     def test_quote_dropped_when_no_sentence_fits(self):
         # Long run-on with no sentence terminators in the 200-char window.
@@ -486,7 +512,7 @@ class TestAgentsChatCaptionQuote:
             "top_story_author": "Benthic",
         }
         caption, _ = self._build(meta)
-        assert 'href="https://leviathannews.xyz/u/Benthic/comments"' in caption
+        assert 'href="https://apexsonar.news/u/Benthic/comments"' in caption
 
     def test_quote_dropped_when_no_sentence_fits(self):
         long_no_punct = "this is a long ramble with no sentence terminators at all " * 5

@@ -27,6 +27,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 from squid_digest.telegram import TelegramClient, format_for_telegram
 from squid_digest.telegram.formatter import truncate_html_safely
 from squid_digest.config import (
+    get_digest_title,
     WRITEUP_DIR,
     resolve_digest_url,
     get_github_url,
@@ -87,7 +88,8 @@ def main():
 
     # Read and format content
     content = signals_file.read_text()
-    messages = format_for_telegram(content)
+    title = get_digest_title(date)
+    messages = format_for_telegram(content.removeprefix(f"# {title}\n"))
 
     if not messages:
         print("Error: No content generated from signals file")
@@ -105,7 +107,7 @@ def main():
 
     # Build full message with masthead and links at the top
     masthead = (
-        "🐙 <b>SQUID Digest</b>\n"
+        f"<b>{title}</b>\n"
         f"<i>{blurb}</i>\n"
         f'✉️ <a href="{canonical_url}">Web</a> • '
         f'⚙️ <a href="{github_url}">GitHub</a> • '

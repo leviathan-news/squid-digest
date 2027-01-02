@@ -22,7 +22,7 @@ def format_backtest_for_newsletter(buy_results: Dict, sell_results: Optional[Dic
     if sell_results is not None:
         lines.append("### Buy the News Strategy")
         lines.append("")
-        lines.append("*How would a portfolio perform if it traded daily on Leviathan News headlines?*")
+        lines.append("*How would a portfolio perform if it traded daily on Apex Sonar headlines?*")
         lines.append("")
         lines.append("*Strategy includes risk management: -20% stop loss on all positions, +20% profit-taking (50% position reduction) on all positions.*")
         lines.append("")

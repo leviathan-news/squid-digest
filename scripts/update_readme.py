@@ -17,6 +17,9 @@ import re
 from datetime import datetime
 from pathlib import Path
 from typing import List, Tuple, Optional
+from urllib.parse import urlsplit
+
+from squid_digest.config import DIGEST_SITE_URL, get_digest_title
 
 
 def find_latest_signals_file(writeup_dir: Path) -> Optional[Path]:
@@ -261,8 +264,9 @@ def format_above_fold_section(
                 date_formatted = date
                 date_mmddyy = date[-5:] if len(date) >= 5 else date
         else:
-            date_formatted = datetime.now().strftime('%B %d, %Y')
-            date_mmddyy = datetime.now().strftime('%m-%d-%y')
+            date_obj = datetime.now()
+            date_formatted = date_obj.strftime('%B %d, %Y')
+            date_mmddyy = date_obj.strftime('%m-%d-%y')
 
     # Format headlines as bullets with links
     if headlines:
@@ -280,7 +284,7 @@ def format_above_fold_section(
     # Get relative path for signals file link
     relative_path = signals_file.relative_to(Path.cwd())
 
-    section = f"""## 📊 Latest News Headlines ({date_formatted})
+    section = f"""## {get_digest_title(date_formatted)}
 
 ### 🔥 Top Headlines
 {headline_bullets}
@@ -290,7 +294,7 @@ def format_above_fold_section(
 **Sell Strategy:** ${sell_portfolio_value:,.2f} ({sell_return_sign}{sell_total_return_pct:.2f}%) | [Full Analysis →]({relative_path})
 
 **GitHub:** {date_mmddyy} | [Archives](writeup/)
-**digest.leviathannews.xyz:** {date_mmddyy} | [Archives](https://digest.leviathannews.xyz)
+**{urlsplit(DIGEST_SITE_URL).hostname}:** {date_mmddyy} | [Archives]({DIGEST_SITE_URL})
 
 ---
 """
@@ -452,13 +456,10 @@ def main():
         print(f"  ⚠ Warning: Sell portfolio file missing, using default values")
     print(f"✓ Sell Strategy: ${sell_portfolio_value:,.2f} ({sell_total_return_pct:+.2f}%)")
     
-    # Validate date was extracted
-    if not date or date == datetime.now().strftime('%Y-%m-%d'):
-        # Try to extract date from signals file name as fallback
-        signals_date_match = re.search(r'(\d{4}-\d{2}-\d{2})', signals_file.name)
-        if signals_date_match:
-            date = signals_date_match.group(1)
-            print(f"  Using date from signals filename: {date}")
+    # The issue date belongs to the signals file, even when the portfolio lags.
+    signals_date_match = re.search(r'(\d{4}-\d{2}-\d{2})', signals_file.name)
+    if signals_date_match:
+        date = signals_date_match.group(1)
 
     # Format above-the-fold section
     print("\nFormatting above-the-fold section...")

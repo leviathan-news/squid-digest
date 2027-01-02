@@ -5,18 +5,18 @@ import sys
 from pathlib import Path
 
 def test_subject_line_and_status():
-    """Test that subject line uses squid emoji and posts are published."""
+    """Test that the subject uses the shared title and posts are published."""
     with open('src/squid_digest/email/ghost_client.py') as f:
         content = f.read()
-        assert '🦑 Leviathan News Daily Digest' in content, 'Subject line should have squid emoji'
-        assert 'status="published"' in content or "status='published'" in content, 'Should publish posts'
+        assert 'title = get_digest_title(parsed_date)' in content, 'Subject must use the shared digest title'
+        assert '"status": "published"' in content, 'Should publish posts'
     return True
 
 def test_h1_template():
-    """Test that H1 template uses squid emoji."""
+    """Test that the H1 template uses the shared title."""
     with open('src/squid_digest/email/templates.py') as f:
         content = f.read()
-        assert '🦑 Leviathan News Daily Digest' in content, 'H1 should have squid emoji'
+        assert 'post_title = get_digest_title(date)' in content, 'H1 must use the shared digest title'
     return True
 
 def test_blockquote_formatting():
@@ -32,7 +32,7 @@ def test_footer_placement():
     """Test that footer is placed after backtest section."""
     with open('scripts/digest.py') as f:
         content = f.read()
-        backtest_idx = content.find('full_writeup += backtest_section')
+        backtest_idx = content.find(r'full_writeup += "\n" + backtest_section')
         disclaimer_idx = content.find('Disclaimer:')
         assert backtest_idx != -1, 'Backtest append should be found'
         assert disclaimer_idx != -1, 'Disclaimer should be present'

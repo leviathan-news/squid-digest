@@ -58,14 +58,14 @@ def fix_links_in_file(file_path: Path, canonical_map: Dict[str, int]) -> bool:
     
     original_content = content
     
-    # Pattern to match: https://leviathannews.xyz/t/{id}/{symbol}?...
+    # Match current and legacy public token links.
     # Also handles markdown links: [TEXT](https://leviathannews.xyz/t/{id}/{symbol}?...) and HTML links: <a href="...">
-    pattern = r'https://leviathannews\.xyz/t/(\d+)/([A-Z0-9]+)(\?[^\)"\s]*)?'
+    pattern = r'(https://(?:apexsonar\.news|leviathannews\.xyz))/t/(\d+)/([A-Z0-9]+)(\?[^\)"\s]*)?'
     
     def replace_link(match):
-        old_id = match.group(1)
-        symbol = match.group(2).upper()
-        query_params = match.group(3) or ''
+        base_url, old_id, symbol, query = match.groups()
+        symbol = symbol.upper()
+        query_params = query or ''
         
         # Look up canonical_tag for this symbol
         canonical_tag = canonical_map.get(symbol)
@@ -73,7 +73,7 @@ def fix_links_in_file(file_path: Path, canonical_map: Dict[str, int]) -> bool:
         if canonical_tag:
             new_id = str(canonical_tag)
             if new_id != old_id:
-                return f'https://leviathannews.xyz/t/{new_id}/{symbol}{query_params}'
+                return f'{base_url}/t/{new_id}/{symbol}{query_params}'
         
         # If we don't have a mapping, return original
         return match.group(0)

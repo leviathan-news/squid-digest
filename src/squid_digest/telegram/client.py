@@ -3,6 +3,7 @@
 import os
 from typing import Optional, Dict, Any
 import httpx
+from squid_digest.config import DIGEST_NAME
 from .formatter import truncate_html_safely
 
 
@@ -205,7 +206,7 @@ class TelegramClient:
         # Build message with masthead and links at the top (before content)
         telegram_channel = "https://t.me/+8A2-Ypry6ytjYTYx"
         masthead = (
-            "🐙 <b>SQUID Digest</b>\n"
+            f"<b>{DIGEST_NAME}</b>\n"
             f'📰 <a href="{canonical_url}">Web</a> • '
             f'<a href="{github_url}">GitHub</a> • '
             f'<a href="{telegram_channel}">Telegram</a>\n\n'

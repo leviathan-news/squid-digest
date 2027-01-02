@@ -7,6 +7,8 @@ from pathlib import Path
 from typing import Optional
 import markdown2
 
+from squid_digest.config import NEWS_SITE_URL, get_digest_title
+
 
 class SubstackClient:
     """Client for generating Substack-ready draft files.
@@ -71,7 +73,7 @@ class SubstackClient:
             flags=re.DOTALL
         )
         
-        # Remove duplicate "Leviathan News Daily Digest" text
+        # Older digests can include a second title without an H1.
         html_content = re.sub(
             r'🦑\s*Leviathan News Daily Digest[^<]*',
             '',
@@ -187,7 +189,7 @@ class SubstackClient:
             
             # Build simpler HTML for Substack
             tags_html = f'<p>🏷️ {tags}</p>' if tags else ""
-            comment_html = f'<blockquote>{comment} — <a href="https://leviathannews.xyz/u/{username}/articles">@{username}</a></blockquote>' if comment else ""
+            comment_html = f'<blockquote>{comment} — <a href="{NEWS_SITE_URL}/u/{username}/articles">@{username}</a></blockquote>' if comment else ""
             
             return f'''
             <h3>🏆 SQUID Pass Winner</h3>
@@ -272,7 +274,7 @@ class SubstackClient:
             # Build simpler HTML for Substack (format is already vertical, just clean up)
             img_html = f'<p><img src="{img_url}" alt="Story Image" /></p>' if img_url else ""
             tags_html = f'<p>🏷️ {tags}</p>' if tags else ""
-            comment_html = f'<blockquote>{comment} — <a href="https://leviathannews.xyz/u/{username}/articles">@{username}</a></blockquote>' if comment else ""
+            comment_html = f'<blockquote>{comment} — <a href="{NEWS_SITE_URL}/u/{username}/articles">@{username}</a></blockquote>' if comment else ""
             
             return f'''
             {img_html}
@@ -349,7 +351,7 @@ class SubstackClient:
             display_name = token_name_from_map if token_name_from_map else token_name
             
             if canonical_tag:
-                link = f"https://leviathannews.xyz/t/{canonical_tag}/{symbol}?utm_medium=digest&utm_source=digest&utm_campaign=trading_signals"
+                link = f"{NEWS_SITE_URL}/t/{canonical_tag}/{symbol}?utm_medium=digest&utm_source=digest&utm_campaign=trading_signals"
                 symbol_link = f'<a href="{link}">${symbol}</a>'
             else:
                 symbol_link = f'${symbol}'
@@ -407,7 +409,7 @@ class SubstackClient:
         html_content = self.format_digest_for_substack(markdown_content)
         
         # Generate title
-        title = f"🦑 Leviathan News Daily Digest - {date_str}"
+        title = get_digest_title(date_str)
         
         # Create full HTML document
         full_html = f"""<!DOCTYPE html>

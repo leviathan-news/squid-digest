@@ -19,6 +19,7 @@ from squid_digest.config import (
     SENTIMENT_STATE_FILE, SENTIMENT_PORTFOLIO_STATE_FILE,
     SENTIMENT_PORTFOLIO_INVERSE_STATE_FILE,
     get_writeup_file_path, save_meta, load_meta, DEFAULT_BLURB, generate_blurb,
+    NEWS_SITE_URL, get_digest_title,
 )
 import os
 from squid_digest.context.prompts.template import (
@@ -132,7 +133,6 @@ def generate_squid_pass_winner_section(winner_data):
     tags = winner.get('tags', [])
     top_yaps = winner.get('top_yaps', [])
     news_id = winner.get('id', '')
-    canonical_url = winner.get('canonical_url', f"https://leviathannews.xyz/news/{news_id}")
     
     # Format tags (top 3) - just emoji and tag names
     tag_links = []
@@ -141,7 +141,7 @@ def generate_squid_pass_winner_section(winner_data):
         tag_id = tag.get('id', '')
         tag_slug = tag.get('slug', '')
         if tag_name and tag_id and tag_slug:
-            tag_links.append(f'<a href="https://leviathannews.xyz/t/{tag_id}/{tag_slug}">{tag_name}</a>')
+            tag_links.append(f'<a href="{NEWS_SITE_URL}/t/{tag_id}/{tag_slug}">{tag_name}</a>')
     
     tags_str = " • ".join(tag_links) if tag_links else ""
     
@@ -153,7 +153,7 @@ def generate_squid_pass_winner_section(winner_data):
         comment_author = top_yap.get('author', {}).get('display_name', '') or ''
         if comment_text:
             if comment_author:
-                comment_author_link = f"https://leviathannews.xyz/u/{comment_author}/comments?utm_medium=digest&utm_source=digest&utm_campaign=comments"
+                comment_author_link = f"{NEWS_SITE_URL}/u/{comment_author}/comments?utm_medium=digest&utm_source=digest&utm_campaign=comments"
                 top_comment = f"💬 <i>{comment_text}</i> — <a href=\"{comment_author_link}\">@{comment_author}</a>"
             else:
                 top_comment = f"💬 <i>{comment_text}</i>"
@@ -174,7 +174,7 @@ def generate_squid_pass_winner_section(winner_data):
     section += "    <td style=\"vertical-align: center; padding: 16px;\">\n"
     section += f"      <h3 style=\"margin-top: 0; color: #FF6B35;\">🏆 SQUID Pass Winner</h3>\n"
     # Remove headline hyperlink, only link source (redirect URL with UTM codes)
-    redirect_url = f"https://leviathannews.xyz/redirect/{news_id}?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true"
+    redirect_url = f"{NEWS_SITE_URL}/redirect/{news_id}?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true"
     section += f"      {headline} - <a href=\"{redirect_url}\"><strong>{source}</strong></a>\n"
 
     if tags_str:
@@ -274,8 +274,8 @@ async def generate_video_script(engine, headline_texts, today, verbose=False):
             raise ValueError("Video script is missing the required outro line")
 
         full_script = (
-            f"# 🎙️ SQUID Digest — Video Script — {today.strftime('%B %d, %Y')}\n"
-            f"> Draft — read time ≈ 1 min\n\n"
+            f"# {get_digest_title(today)}\n"
+            f"> Video script draft — read time ≈ 1 min\n\n"
             f"{script_body}\n"
         )
         script_file.write_text(full_script)
@@ -334,7 +334,7 @@ def generate_top_stories_section(news_data, limit=5, squid_pass_winner_data=None
             tag_id = tag.get('id', '')
             tag_slug = tag.get('slug', '')
             if tag_name and tag_id and tag_slug:
-                tag_links.append(f'<a href="https://leviathannews.xyz/t/{tag_id}/{tag_slug}">{tag_name}</a>')
+                tag_links.append(f'<a href="{NEWS_SITE_URL}/t/{tag_id}/{tag_slug}">{tag_name}</a>')
         
         tags_str = " • ".join(tag_links) if tag_links else ""
         
@@ -346,7 +346,7 @@ def generate_top_stories_section(news_data, limit=5, squid_pass_winner_data=None
             comment_author = top_yap.get('author', {}).get('display_name', '') or ''
             if comment_text:
                 if comment_author:
-                    comment_author_link = f"https://leviathannews.xyz/u/{comment_author}/comments?utm_medium=digest&utm_source=digest&utm_campaign=comments"
+                    comment_author_link = f"{NEWS_SITE_URL}/u/{comment_author}/comments?utm_medium=digest&utm_source=digest&utm_campaign=comments"
                     top_comment = f"💬 <i>{comment_text}</i> — <a href=\"{comment_author_link}\">@{comment_author}</a>"
                 else:
                     top_comment = f"💬 <i>{comment_text}</i>"
@@ -363,7 +363,7 @@ def generate_top_stories_section(news_data, limit=5, squid_pass_winner_data=None
         # Content below image
         # Remove headline hyperlink, only link source (redirect URL with UTM codes)
         news_id = story.get('id', '')
-        redirect_url = f"https://leviathannews.xyz/redirect/{news_id}?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true"
+        redirect_url = f"{NEWS_SITE_URL}/redirect/{news_id}?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true"
         section += f"    <p style=\"margin: 0 0 8px 0;\">{i}. {headline} - <a href=\"{redirect_url}\"><strong>{source}</strong></a></p>\n"
 
         if tags_str:
@@ -391,7 +391,7 @@ def generate_top_stories_section(news_data, limit=5, squid_pass_winner_data=None
             tag_id = tag.get('id', '')
             tag_slug = tag.get('slug', '')
             if tag_name and tag_id and tag_slug:
-                tag_links.append(f'<a href="https://leviathannews.xyz/t/{tag_id}/{tag_slug}">{tag_name}</a>')
+                tag_links.append(f'<a href="{NEWS_SITE_URL}/t/{tag_id}/{tag_slug}">{tag_name}</a>')
 
         tags_str = " • ".join(tag_links) if tag_links else ""
 
@@ -403,7 +403,7 @@ def generate_top_stories_section(news_data, limit=5, squid_pass_winner_data=None
             comment_author = top_yap.get('author', {}).get('display_name', '') or ''
             if comment_text:
                 if comment_author:
-                    comment_author_link = f"https://leviathannews.xyz/u/{comment_author}/comments?utm_medium=digest&utm_source=digest&utm_campaign=comments"
+                    comment_author_link = f"{NEWS_SITE_URL}/u/{comment_author}/comments?utm_medium=digest&utm_source=digest&utm_campaign=comments"
                     top_comment = f"💬 <i>{comment_text}</i> — <a href=\"{comment_author_link}\">@{comment_author}</a>"
                 else:
                     top_comment = f"💬 <i>{comment_text}</i>"
@@ -418,7 +418,7 @@ def generate_top_stories_section(news_data, limit=5, squid_pass_winner_data=None
 
         # Content below image
         section += f"    <h3 style=\"margin-top: 0; color: #FF6B35;\">🏆 SQUID Pass Winner</h3>\n"
-        redirect_url = f"https://leviathannews.xyz/redirect/{news_id}?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true"
+        redirect_url = f"{NEWS_SITE_URL}/redirect/{news_id}?utm_medium=digest&utm_source=digest&utm_campaign=news&skip_landing=true"
         section += f"    <p style=\"margin: 0 0 8px 0;\">{headline} - <a href=\"{redirect_url}\"><strong>{source}</strong></a></p>\n"
 
         if tags_str:
@@ -513,7 +513,7 @@ def transform_trading_signals_markdown(trading_signals_text: str) -> str:
     Transform trading signals from AI format to new markdown format.
     
     Transforms from: **$BTC Bitcoin: STRONG BUY** - reason
-    To: 🟢 Bitcoin (<a href="https://leviathannews.xyz/t/171/BTC?utm_medium=digest&utm_source=digest&utm_campaign=trading_signals">$BTC</a>): STRONG BUY - reason
+    To: 🟢 Bitcoin (<a href="https://apexsonar.news/t/216/BTC?utm_medium=digest&utm_source=digest&utm_campaign=trading_signals">$BTC</a>): STRONG BUY - reason
     
     Args:
         trading_signals_text: Raw trading signals markdown from AI
@@ -569,7 +569,7 @@ def transform_trading_signals_markdown(trading_signals_text: str) -> str:
         
         # Create link if we have canonical_tag
         if canonical_tag:
-            link = f"https://leviathannews.xyz/t/{canonical_tag}/{symbol}?utm_medium=digest&utm_source=digest&utm_campaign=trading_signals"
+            link = f"{NEWS_SITE_URL}/t/{canonical_tag}/{symbol}?utm_medium=digest&utm_source=digest&utm_campaign=trading_signals"
             symbol_link = f'<a href="{link}">${symbol}</a>'
         else:
             symbol_link = f'${symbol}'
@@ -988,7 +988,7 @@ def generate_market_snapshot(verbose=False):
             canonical_tag = token_info.get('canonical_tag')
             
             if canonical_tag:
-                link = f"https://leviathannews.xyz/t/{canonical_tag}/{symbol}?utm_medium=digest&utm_source=digest&utm_campaign=market_snapshot"
+                link = f"{NEWS_SITE_URL}/t/{canonical_tag}/{symbol}?utm_medium=digest&utm_source=digest&utm_campaign=market_snapshot"
                 return f"• {emoji} **[{symbol}]({link})**: {price_str} ({sign}{change:.2f}%)"
             else:
                 return f"• {emoji} **{symbol}**: {price_str} ({sign}{change:.2f}%)"
@@ -1081,7 +1081,7 @@ def generate_market_snapshot(verbose=False):
             canonical_tag = token_info.get('canonical_tag')
             
             if canonical_tag:
-                link = f"https://leviathannews.xyz/t/{canonical_tag}/{symbol}?utm_medium=digest&utm_source=digest&utm_campaign=market_snapshot"
+                link = f"{NEWS_SITE_URL}/t/{canonical_tag}/{symbol}?utm_medium=digest&utm_source=digest&utm_campaign=market_snapshot"
                 return f"• {emoji} **[{symbol}]({link})**: {price_str} ({sign}{change:.1f}%)"
             else:
                 return f"• {emoji} **{symbol}**: {price_str} ({sign}{change:.1f}%)"
@@ -2170,7 +2170,8 @@ async def bundle_writeup(verbose=False):
                 top_stories_content[table_end:]
             )
     
-    full_writeup = f"""# 📊 Crypto Trading Signals - {datetime.now().strftime('%B %d, %Y')}
+    title = get_digest_title(today)
+    full_writeup = f"""# {title}
 {market_snapshot_section}
 {top_stories_header}{top_stories_content}
 ## 🎯 Trading Signals
@@ -2228,7 +2229,6 @@ async def bundle_writeup(verbose=False):
         logger.info("Trading signals generation completed successfully")
 
     # --- Generate blurb and write distribution metadata ---
-    title = f"Crypto Trading Signals - {today.strftime('%B %d, %Y')}"
     headline_texts = get_video_script_headlines(news_data)
     blurb = generate_blurb(headline_texts)
     if verbose:
